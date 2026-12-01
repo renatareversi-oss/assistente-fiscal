@@ -73,6 +73,9 @@ class Trecho:
     notas: list[str] = field(default_factory=list)
     id: str = ""
     citacao: str = ""
+    # Em normas que alteram outras (ex.: LC 190/2022 altera a LC 87/1996), o texto
+    # entre aspas é a nova redação de outra norma; aqui fica qual dispositivo ele altera.
+    altera: str | None = None
 
     def caminho(self) -> tuple:
         return (self.anexo, self.artigo, self.paragrafo, self.inciso, self.alinea, self.item)
@@ -92,6 +95,8 @@ class Montador:
         self.ultimo_nivel = None
         self.notas_pendentes: list[str] = []
         self.ids: dict[str, int] = {}
+        self.alt: dict | None = None   # posição dentro do texto citado entre aspas
+        self.alvo: str | None = None   # norma que o artigo atual está alterando
 
     # -- estrutura (livro, título, capítulo...) --
     def titulo(self, texto: str) -> None:
@@ -137,31 +142,77 @@ class Montador:
             self.notas_pendentes.append(texto)
 
     # -- texto normativo --
+    ORDEM = ["artigo", "paragrafo", "inciso", "alinea", "item"]
+
+    def _aplicar(self, ctx: dict, nivel: str, valor: str) -> dict:
+        if nivel == "artigo":
+            return dict(artigo=valor, paragrafo=None, inciso=None, alinea=None, item=None)
+        ctx = dict(ctx)
+        ctx[nivel] = valor
+        for n in self.ORDEM[self.ORDEM.index(nivel) + 1:]:
+            ctx[n] = None
+        return ctx
+
     def texto(self, texto: str, anterior: bool, url: str) -> None:
-        rotulo = self._rotulo(texto)
+        limpo = texto.lstrip("“\"'‘ ")
+        abre_citacao = limpo != texto and RE_ARTIGO.match(limpo) and self.ctx["artigo"]
+        if abre_citacao or self.alt is not None:
+            self._texto_citado(texto, limpo, bool(abre_citacao), anterior, url)
+            return
+        rotulo = self._rotulo(texto, self.ctx)
         if rotulo is None:
             self._continuacao(texto, anterior, url)
             return
         nivel, valor = rotulo
-        ctx = dict(self.ctx)
-        ordem = ["artigo", "paragrafo", "inciso", "alinea", "item"]
-        if nivel == "artigo":
-            ctx = dict(artigo=valor, paragrafo=None, inciso=None, alinea=None, item=None)
-        elif ctx["artigo"] is None and nivel != "artigo":
+        if nivel != "artigo" and self.ctx["artigo"] is None:
             # Inciso/parágrafo antes de qualquer artigo: trata como continuação.
             self._continuacao(texto, anterior, url)
             return
-        else:
-            ctx[nivel] = valor
-            for n in ordem[ordem.index(nivel) + 1:]:
-                ctx[n] = None
-            if nivel == "paragrafo":
-                ctx["inciso"] = ctx["alinea"] = ctx["item"] = None
-        self.ctx = ctx
+        self.ctx = self._aplicar(self.ctx, nivel, valor)
+        if nivel == "artigo":
+            self.alvo = self._detectar_alvo(texto)
         situacao = "redacao_anterior" if anterior else self._situacao(texto)
         self._novo(texto, situacao, url)
 
-    def _rotulo(self, t: str):
+    @staticmethod
+    def _detectar_alvo(texto: str) -> str | None:
+        if "Disposições Constitucionais Transitórias" in texto:
+            return "ADCT"
+        if "Constituição Federal" in texto:
+            return "Constituição Federal"
+        if m := re.search(r"Lei Complementar n[º°o]\s*(\d+), de \d+ de \w+ de (\d{4})", texto):
+            return f"LC {m.group(1)}/{m.group(2)}"
+        return None
+
+    def _texto_citado(self, texto, limpo, abre, anterior, url):
+        if abre:
+            self.alt = dict(artigo=None, paragrafo=None, inciso=None, alinea=None, item=None)
+        rotulo = self._rotulo(limpo, self.alt)
+        if rotulo:
+            self.alt = self._aplicar(self.alt, *rotulo)
+            situacao = "redacao_anterior" if anterior else self._situacao(limpo)
+            self._novo(texto, situacao, url, altera=self._descrever_alt())
+        else:
+            self._continuacao(texto, anterior, url)
+        if re.search(r"(\(NR\)|[”\"])\s*$", texto):
+            self.alt = None
+
+    def _descrever_alt(self) -> str:
+        a = self.alt
+        partes = [self.alvo or "norma alterada"]
+        if a["artigo"]:
+            partes.append(f"art. {a['artigo']}")
+        if a["paragrafo"]:
+            partes.append("parágrafo único" if a["paragrafo"] == "único" else f"§ {a['paragrafo']}")
+        if a["inciso"]:
+            partes.append(f"inciso {a['inciso']}")
+        if a["alinea"]:
+            partes.append(f'alínea "{a["alinea"]}"')
+        if a["item"]:
+            partes.append(f"item {a['item']}")
+        return ", ".join(partes)
+
+    def _rotulo(self, t: str, ctx: dict):
         if m := RE_ARTIGO.match(t):
             suf = f"-{m.group(3)}" if m.group(3) else ""
             return "artigo", ordinal(m.group(1)) + suf
@@ -178,12 +229,12 @@ class Montador:
             suf = f"-{m.group(2)}" if m.group(2) else ""
             return "inciso", m.group(1) + suf
         if m := RE_ALINEA.match(t):
-            if self.ctx["inciso"] is None and self.ctx["paragrafo"] is None and self.ctx["artigo"] is None:
+            if ctx["inciso"] is None and ctx["paragrafo"] is None and ctx["artigo"] is None:
                 return None
             suf = f"-{m.group(2)}" if m.group(2) else ""
             return "alinea", m.group(1) + suf
-        if (m := RE_ITEM.match(t)) and self.ctx["artigo"] is not None:
-            if self.ctx["inciso"] or self.ctx["alinea"] or self.ctx["paragrafo"] or self.ctx["item"]:
+        if (m := RE_ITEM.match(t)) and ctx["artigo"] is not None:
+            if ctx["inciso"] or ctx["alinea"] or ctx["paragrafo"] or ctx["item"]:
                 valor = m.group(1) + (f".{m.group(2)}" if m.group(2) else "") + (f"-{m.group(3)}" if m.group(3) else "")
                 return "item", valor
         return None
@@ -197,12 +248,12 @@ class Montador:
         corpo = re.sub(r"^\([^)]*\)\s*[-–—]?\s*(?=\(?\s*revog)", "", corpo, flags=re.I)
         return "revogado" if RE_REVOGADO.match(corpo) else "vigente"
 
-    def _novo(self, texto: str, situacao: str, url: str) -> None:
+    def _novo(self, texto: str, situacao: str, url: str, altera: str | None = None) -> None:
         t = Trecho(
             norma_id=self.norma["id"], estrutura=dict(self.estrutura), anexo=self.anexo,
             artigo=self.ctx["artigo"], paragrafo=self.ctx["paragrafo"], inciso=self.ctx["inciso"],
             alinea=self.ctx["alinea"], item=self.ctx["item"], situacao=situacao, texto=texto,
-            fonte_url=url,
+            fonte_url=url, altera=altera,
         )
         if self.anexo:
             t.estrutura = {"anexo": getattr(self, "anexo_titulo", self.anexo), **t.estrutura}
@@ -257,6 +308,9 @@ class Montador:
         if t.item:
             partes.append(f"item-{t.item}")
         base = ":".join(partes)
+        if t.altera:
+            slug = re.sub(r"[^\w]+", "-", t.altera.lower().replace("º", "")).strip("-")
+            base += ":altera-" + slug
         if t.situacao == "redacao_anterior":
             base += ":anterior"
         n = self.ids.get(base, 0) + 1
@@ -281,6 +335,8 @@ class Montador:
         if t.item:
             partes.append(f"item {t.item}")
         cit = ", ".join(partes)
+        if t.altera:
+            cit += f" (na parte que dá nova redação a: {t.altera})"
         if t.situacao == "redacao_anterior":
             cit += " (redação anterior)"
         return cit

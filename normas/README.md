@@ -10,10 +10,10 @@ com precisão: artigo, parágrafo, inciso, alínea e item).
 |---|---|---|---|
 | RICMS/SP (Decreto 45.490/2000) | Regulamento do ICMS de São Paulo: o "manual" detalhado de como o imposto funciona no estado | SEFAZ-SP, texto integral | processada |
 | Lei SP 6.374/1989 | Lei estadual que cria o ICMS em São Paulo; o RICMS detalha essa lei | SEFAZ-SP | processada |
-| LC 87/1996 (Lei Kandir) | Lei nacional com as regras gerais do ICMS, que todos os estados seguem | Planalto | aguardando o arquivo |
-| EC 87/2015 | Emenda à Constituição que criou o DIFAL (diferença entre a alíquota interna do estado de destino e a interestadual) nas vendas a consumidor final não contribuinte | Planalto | aguardando o arquivo |
-| LC 190/2022 | Lei que colocou as regras do DIFAL dentro da Lei Kandir | Planalto | aguardando o arquivo |
-| Convênio ICMS 236/2021 | Acordo entre os estados, no CONFAZ, com o passo a passo do DIFAL | CONFAZ | aguardando o arquivo |
+| LC 87/1996 (Lei Kandir) | Lei nacional com as regras gerais do ICMS, que todos os estados seguem | Planalto (página salva pelo navegador) | processada |
+| EC 87/2015 | Emenda à Constituição que criou o DIFAL (diferença entre a alíquota interna do estado de destino e a interestadual) nas vendas a consumidor final não contribuinte | Planalto (página salva pelo navegador) | processada |
+| LC 190/2022 | Lei que colocou as regras do DIFAL dentro da Lei Kandir | Planalto (página salva pelo navegador) | processada |
+| Convênio ICMS 236/2021 | Acordo entre os estados, no CONFAZ, com o passo a passo do DIFAL | CONFAZ (página salva pelo navegador) | processada |
 
 As datas de consulta e os endereços exatos de cada página estão em
 [`catalogo.json`](catalogo.json) e nos arquivos `originais/<id>/manifesto.json`.
@@ -47,6 +47,7 @@ tudo na memória.
 | `estrutura` | os cabeçalhos acima do trecho (livro, título, capítulo, seção...) |
 | `notas` | notas explicativas do site oficial (não são texto da norma) |
 | `fonte_url`, `data_consulta` | de onde veio e quando foi consultado |
+| `altera` | só em normas que alteram outras (EC 87/2015, LC 190/2022): qual dispositivo o texto entre aspas passou a redigir, ex.: `LC 87/1996, art. 4º, § 2º` |
 
 ### Campos de `artigos.jsonl`
 
@@ -59,6 +60,11 @@ para que a resposta possa citar o inciso exato.
 > **Importante para o RAG:** use só registros com `situacao` igual a `vigente`
 > para responder. Os registros `redacao_anterior` existem para consultas
 > históricas ("qual era a regra em 2020?").
+
+> **Qual norma citar?** A EC 87/2015 e a LC 190/2022 são normas que *alteram*
+> outras. Para dizer qual é a regra hoje, prefira citar a LC 87/1996 (texto
+> compilado, ou seja, já com todas as alterações aplicadas). Use a LC 190/2022
+> para explicar de onde veio a regra e desde quando ela vale.
 
 ## Como atualizar
 

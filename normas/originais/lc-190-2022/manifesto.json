@@ -1,0 +1,13 @@
+{
+  "norma_id": "lc-190-2022",
+  "obtido_por": "página salva manualmente pelo navegador (o site recusa acessos automáticos de fora do Brasil)",
+  "arquivos": [
+    {
+      "arquivo": "001_lcp190.htm.html.gz",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp190.htm",
+      "data_consulta": "2026-12-01",
+      "sha256": "366f5649138915a5e5a5771869af9236d17e3833c68f678cf59b56014c4cbe67",
+      "bytes": 25280
+    }
+  ]
+}
