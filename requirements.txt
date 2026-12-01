@@ -6,3 +6,4 @@ lxml>=5.0
 # precisa ser lido pela mesma versão que o criou.
 chromadb==1.5.9
 fastembed==0.9.1
+rank-bm25==0.2.2

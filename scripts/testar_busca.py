@@ -57,6 +57,20 @@ CASOS = [
     ("Optante do Simples Nacional paga diferencial de alíquota na compra de outro estado?",
      ["ricms-sp-2000:art-2:inc-VI", "ricms-sp-2000:art-2:par-5", "ricms-sp-2000:art-117",
       "lei-sp-6374-1989:art-2"]),
+    ("O crédito das operações anteriores pode ser abatido no cálculo do DIFAL?",
+     ["convenio-icms-236-2021:clausula-terceira", "lc-87-1996:art-20-A",
+      "lc-190-2022:art-1:altera-lc-87-1996-art-20-a"]),
+    ("Benefício fiscal de redução de base de cálculo vale também para o DIFAL?",
+     ["convenio-icms-236-2021:clausula-segunda:par-5"]),
+    ("Se a mercadoria for entregue em estado diferente do estado do comprador, para qual estado vai o DIFAL?",
+     ["lc-87-1996:art-11:par-7", "lc-190-2022:art-1:altera-lc-87-1996-art-11-7",
+      "lei-sp-6374-1989:art-23:par-5", "ricms-sp-2000:art-36:par-5"]),
+    ("Os estados precisam manter um portal com as informações para apurar o DIFAL?",
+     ["lc-87-1996:art-24-A", "lc-190-2022:art-1:altera-lc-87-1996-art-24-a"]),
+    ("Qual era o percentual do DIFAL devido ao estado de destino em 2017?",
+     ["ricms-sp-2000:art-35", "ec-87-2015:art-2:altera-adct-art-99"]),
+    ("Quais documentos fiscais devem acobertar as vendas com DIFAL?",
+     ["convenio-icms-236-2021:clausula-quarta"]),
 ]
 
 
@@ -77,7 +91,7 @@ def main():
             print(f"\n### {pergunta}\n    primeiro trecho esperado na posição: {pos or 'fora dos 10'}")
             for i, r in enumerate(resultados[:5], 1):
                 marca = "✔" if correto(r["id"], esperados) else " "
-                print(f"  {marca} {i}. [{r['distancia']:.3f}] {r['citacao']}")
+                print(f"  {marca} {i}. [{r['pontos']:5.2f}] {r['citacao']}")
                 print(f"       {r['texto'][:140]}")
     print(f"\nacerto@5: {acertos}/{len(CASOS)}   posição média do 1º correto: "
           f"{sum(posicoes) / len(posicoes):.1f} (11 = não achou)")
