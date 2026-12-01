@@ -1,0 +1,174 @@
+{
+  "norma_id": "lei-sp-6374-1989",
+  "obtido_por": "download automático",
+  "arquivos": [
+    {
+      "arquivo": "001_Lei001.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Lei001.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "9c541855787b66f095eedd42fda4efce045835b2632e50c585bd9fc90281ef49",
+      "bytes": 176283
+    },
+    {
+      "arquivo": "002_Lei004.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Lei004.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "7a65ee3b8a5e292d80f8ae3f95fa3b83e133dcbfb7e0c2654f735b0bd55aec2c",
+      "bytes": 157661
+    },
+    {
+      "arquivo": "003_Lei005.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Lei005.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "3ed346528f723657f41310f38fb8c9ffab5a2ec5231c38aa4563abb7eeafa784",
+      "bytes": 157065
+    },
+    {
+      "arquivo": "004_Lei006.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Lei006.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "56fc3d947944317c508f7524f79186cef3badbc6b6bad43709fa42761efd1152",
+      "bytes": 153464
+    },
+    {
+      "arquivo": "005_Lei007.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Lei007.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "144dd81c3321933c272cbfd3e197e69bf13c56398d59e473d4a9da6ade092786",
+      "bytes": 159632
+    },
+    {
+      "arquivo": "006_Lei008.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Lei008.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "d73ae1f922b8599b1f9054ab191209940a95a32242e221225eb84d5a32a96a52",
+      "bytes": 193932
+    },
+    {
+      "arquivo": "007_Lei009.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Lei009.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "54bf13be929d59b14468bc10b7485d2550752223ef96b66a2423b954acec2a47",
+      "bytes": 165851
+    },
+    {
+      "arquivo": "008_lei012.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei012.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "98fe2c5814671a5f0d9c61de83d23033aec7ce54f18f5125d18ea99b908c7da5",
+      "bytes": 158563
+    },
+    {
+      "arquivo": "009_lei016.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei016.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "0b6a3054ad35c6bdcdc95570f11f2b3c8a1aa9988ec6b30852881f8b16c0f819",
+      "bytes": 172465
+    },
+    {
+      "arquivo": "010_lei023.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei023.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "564f8a900cfee31404d8e9f20aa836b7ef1867abb26a924730074750ea7e9e67",
+      "bytes": 168375
+    },
+    {
+      "arquivo": "011_lei024.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei024.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "9d3ce466b03a9910c7bd0ec04f77ee3e4d9ac75d72307874d4d96c1de0695011",
+      "bytes": 214643
+    },
+    {
+      "arquivo": "012_lei034.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei034.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "36741d6f29feb0c1650cbdc705dc407e8017f54341e4f1b6c4fdf215a03cb818",
+      "bytes": 193365
+    },
+    {
+      "arquivo": "013_lei035.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei035.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "456e58f77d78e77b1f3c443df6d3497c52bf9b3292a5f14d3ceb75f4c3f5d111",
+      "bytes": 152969
+    },
+    {
+      "arquivo": "014_lei036.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei036.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "0168e29121cd97e303b7c2db8b728259c7924862531158b9372dac4154e6a9b4",
+      "bytes": 172820
+    },
+    {
+      "arquivo": "015_lei047.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei047.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "61cf34ddb72ca88704aa96b9bf693a03dadaca8450adf089849394339ff5a6ca",
+      "bytes": 170881
+    },
+    {
+      "arquivo": "016_lei066a.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei066a.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "52304d346c24d9c948daf73f80fbf02da4570bdeb8120cc63b010068ec6a35fc",
+      "bytes": 160137
+    },
+    {
+      "arquivo": "017_lei067.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei067.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "bb9babc6da5d7322b2d58e017db1ac52c53b0d62e62f9fc2f0f6a2cff879ef28",
+      "bytes": 159310
+    },
+    {
+      "arquivo": "018_lei071.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei071.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "dcb184cbc6d469030bc10a963a15ac577443d100394244c17785f5993ce9c9a8",
+      "bytes": 153968
+    },
+    {
+      "arquivo": "019_lei072.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei072.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "1b74c300c94b5f72389ca18f69ae10675d4fffb831e9727231ac0842d7439625",
+      "bytes": 174556
+    },
+    {
+      "arquivo": "020_lei085.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei085.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "c656f1c7b7469f6425358367b1c0406069ec1322145bc0010af46309c563ee12",
+      "bytes": 262186
+    },
+    {
+      "arquivo": "021_lei089.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei089.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "26db570912ac63a8948419e7a0f6acab8f7f20e5aee7bd3b5b08cb26173ed120",
+      "bytes": 158738
+    },
+    {
+      "arquivo": "022_lei095.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei095.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "265bf9499fa9587efb5455ea3e68678dcf45a10bd023d40dd41e58c879343656",
+      "bytes": 210142
+    },
+    {
+      "arquivo": "023_lei104.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei104.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "633898e5d77c386e1b7688f00bedacb667a9296f66e97e8aa930bb279c4211a8",
+      "bytes": 155677
+    },
+    {
+      "arquivo": "024_lei108.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei108.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "8199b449b5a86778e742880b68652bae2fab01a7c7c52bae4ffe1a79a6b8ccc3",
+      "bytes": 160205
+    }
+  ]
+}
