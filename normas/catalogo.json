@@ -1,0 +1,165 @@
+{
+  "normas": [
+    {
+      "id": "ricms-sp-2000",
+      "titulo": "Regulamento do ICMS do Estado de São Paulo (RICMS/2000)",
+      "ato": "Decreto estadual 45.490, de 30 de novembro de 2000",
+      "citacao_curta": "RICMS/SP (Decreto 45.490/2000)",
+      "esfera": "estadual (SP)",
+      "orgao_fonte": "Secretaria da Fazenda e Planejamento do Estado de São Paulo (SEFAZ-SP)",
+      "fontes": [
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/textoricms.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "68a62361b6a8738e94e04f520267e6557b78922268fc5289494b0e6c793b2424"
+        }
+      ],
+      "obtido_por": "download automático",
+      "total_trechos": 20051,
+      "total_artigos": 1211,
+      "trechos_por_situacao": {
+        "vigente": 9772,
+        "redacao_anterior": 9846,
+        "revogado": 433
+      }
+    },
+    {
+      "id": "lei-sp-6374-1989",
+      "titulo": "Lei estadual 6.374/1989 (lei do ICMS de São Paulo)",
+      "ato": "Lei estadual 6.374, de 1º de março de 1989",
+      "citacao_curta": "Lei SP 6.374/1989",
+      "esfera": "estadual (SP)",
+      "orgao_fonte": "Secretaria da Fazenda e Planejamento do Estado de São Paulo (SEFAZ-SP)",
+      "fontes": [
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Lei001.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "9c541855787b66f095eedd42fda4efce045835b2632e50c585bd9fc90281ef49"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Lei004.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "7a65ee3b8a5e292d80f8ae3f95fa3b83e133dcbfb7e0c2654f735b0bd55aec2c"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Lei005.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "3ed346528f723657f41310f38fb8c9ffab5a2ec5231c38aa4563abb7eeafa784"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Lei006.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "56fc3d947944317c508f7524f79186cef3badbc6b6bad43709fa42761efd1152"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Lei007.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "144dd81c3321933c272cbfd3e197e69bf13c56398d59e473d4a9da6ade092786"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Lei008.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "d73ae1f922b8599b1f9054ab191209940a95a32242e221225eb84d5a32a96a52"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/Lei009.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "54bf13be929d59b14468bc10b7485d2550752223ef96b66a2423b954acec2a47"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei012.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "98fe2c5814671a5f0d9c61de83d23033aec7ce54f18f5125d18ea99b908c7da5"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei016.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "0b6a3054ad35c6bdcdc95570f11f2b3c8a1aa9988ec6b30852881f8b16c0f819"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei023.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "564f8a900cfee31404d8e9f20aa836b7ef1867abb26a924730074750ea7e9e67"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei024.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "9d3ce466b03a9910c7bd0ec04f77ee3e4d9ac75d72307874d4d96c1de0695011"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei034.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "36741d6f29feb0c1650cbdc705dc407e8017f54341e4f1b6c4fdf215a03cb818"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei035.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "456e58f77d78e77b1f3c443df6d3497c52bf9b3292a5f14d3ceb75f4c3f5d111"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei036.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "0168e29121cd97e303b7c2db8b728259c7924862531158b9372dac4154e6a9b4"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei047.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "61cf34ddb72ca88704aa96b9bf693a03dadaca8450adf089849394339ff5a6ca"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei066a.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "52304d346c24d9c948daf73f80fbf02da4570bdeb8120cc63b010068ec6a35fc"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei067.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "bb9babc6da5d7322b2d58e017db1ac52c53b0d62e62f9fc2f0f6a2cff879ef28"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei071.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "dcb184cbc6d469030bc10a963a15ac577443d100394244c17785f5993ce9c9a8"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei072.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "1b74c300c94b5f72389ca18f69ae10675d4fffb831e9727231ac0842d7439625"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei085.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "c656f1c7b7469f6425358367b1c0406069ec1322145bc0010af46309c563ee12"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei089.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "26db570912ac63a8948419e7a0f6acab8f7f20e5aee7bd3b5b08cb26173ed120"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei095.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "265bf9499fa9587efb5455ea3e68678dcf45a10bd023d40dd41e58c879343656"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei104.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "633898e5d77c386e1b7688f00bedacb667a9296f66e97e8aa930bb279c4211a8"
+        },
+        {
+          "url": "https://legislacao.fazenda.sp.gov.br/Paginas/lei108.aspx",
+          "data_consulta": "2026-12-01",
+          "sha256": "8199b449b5a86778e742880b68652bae2fab01a7c7c52bae4ffe1a79a6b8ccc3"
+        }
+      ],
+      "obtido_por": "download automático",
+      "total_trechos": 2013,
+      "total_artigos": 141,
+      "trechos_por_situacao": {
+        "vigente": 1278,
+        "redacao_anterior": 706,
+        "revogado": 29
+      }
+    }
+  ]
+}

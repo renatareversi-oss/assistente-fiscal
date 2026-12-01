@@ -1,0 +1,13 @@
+{
+  "norma_id": "ricms-sp-2000",
+  "obtido_por": "download automático",
+  "arquivos": [
+    {
+      "arquivo": "001_textoricms.aspx.html.gz",
+      "url": "https://legislacao.fazenda.sp.gov.br/Paginas/textoricms.aspx",
+      "data_consulta": "2026-12-01",
+      "sha256": "68a62361b6a8738e94e04f520267e6557b78922268fc5289494b0e6c793b2424",
+      "bytes": 8117757
+    }
+  ]
+}
