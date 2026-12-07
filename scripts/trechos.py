@@ -19,9 +19,15 @@ from dataclasses import dataclass, field
 
 ROMANO = r"[IVXLC]+"
 RE_ARTIGO = re.compile(
-    r"^(?:Artigo|Arigo|Art\.)\s*(\d+(?:\.\d{3})*)\s*([º°o]|\.(?=\s))?(?:-([A-Z]{1,2}\d*)(?=[\s.,;:)\-–—]))?"
+    r"^(?:Artigo|Arigo|Art\.)\s*(\d+(?:\.\d{3})*)\s*([º°o]|\.(?=\s))?"
+    # Sufixo de letra: "10-A" ou, como às vezes no site da SEFAZ-SP, "254 - A -".
+    # Exige o segundo traço na forma com espaços para não confundir com
+    # "Artigo 5º - A empresa..." (artigo definido "A").
+    r"(?:-([A-Z]{1,2}\d*)(?=[\s.,;:)\-–—])|\s*-\s+([A-H])(?=\s+[-–—]))?"
 )
-RE_PARAGRAFO = re.compile(r"^§\s*(\d+)\s*[º°o]?(?:-([A-Z]{1,2})(?=[\s.,;:)\-–—]))?")
+RE_PARAGRAFO = re.compile(
+    r"^§\s*(\d+)\s*[º°o]?(?:-([A-Z]{1,2})(?=[\s.,;:)\-–—])|\s*-\s+([A-H])(?=\s+[-–—]))?"
+)
 RE_PARAGRAFO_UNICO = re.compile(r"^Par[áa]grafo\s+[úu]nico\b", re.I)
 RE_INCISO = re.compile(rf"^({ROMANO})(?:-([A-Z]{{1,2}}))?\s*[-–—]\s*(?=\S)")
 RE_ALINEA = re.compile(r"^([a-z])(?:-(\d+))?\)\s*")
@@ -145,13 +151,43 @@ class Montador:
     ORDEM = ["artigo", "paragrafo", "inciso", "alinea", "item"]
 
     def _aplicar(self, ctx: dict, nivel: str, valor: str) -> dict:
+        """Atualiza a posição atual com um novo rótulo.
+
+        Artigo, parágrafo e inciso têm ordem fixa. Já alínea e item mudam de
+        ordem conforme a norma: nas leis federais é "inciso > alínea > item"
+        (alínea "a", item 1); no RICMS/SP e na Lei SP 6.374 é "§ > item >
+        alínea" (item 1, alínea "a"). Por isso a ordem de alínea e item é
+        decidida pela ordem em que aparecem: quem já está aberto é o "pai";
+        o rótulo novo que ainda não está aberto vira "filho". A ordem das chaves
+        do dicionário guarda essa hierarquia (o dicionário do Python mantém a
+        ordem de inserção).
+        """
         if nivel == "artigo":
             return dict(artigo=valor, paragrafo=None, inciso=None, alinea=None, item=None)
-        ctx = dict(ctx)
-        ctx[nivel] = valor
-        for n in self.ORDEM[self.ORDEM.index(nivel) + 1:]:
-            ctx[n] = None
-        return ctx
+        if nivel in ("paragrafo", "inciso"):
+            ctx = dict(ctx)
+            ctx[nivel] = valor
+            for n in self.ORDEM[self.ORDEM.index(nivel) + 1:]:
+                ctx[n] = None
+            return dict(artigo=ctx["artigo"], paragrafo=ctx["paragrafo"], inciso=ctx["inciso"],
+                        alinea=None, item=None)
+        base = {k: ctx[k] for k in ("artigo", "paragrafo", "inciso")}
+        sub = [(k, v) for k, v in ctx.items() if k in ("alinea", "item") and v is not None]
+        abertos = [k for k, _ in sub]
+        if nivel in abertos:
+            # Irmão (ou volta a um nível acima): fecha o que estava abaixo dele.
+            sub = sub[: abertos.index(nivel)]
+        sub.append((nivel, valor))
+        novo = dict(base)
+        novo.update(sub)
+        for k in ("alinea", "item"):
+            novo.setdefault(k, None)
+        return novo
+
+    @staticmethod
+    def _subniveis(ctx: dict) -> list[str]:
+        """Alínea e item na ordem hierárquica em que estão abertos."""
+        return [k for k, v in ctx.items() if k in ("alinea", "item") and v is not None]
 
     def texto(self, texto: str, anterior: bool, url: str) -> None:
         limpo = texto.lstrip("“\"'‘ ")
@@ -206,15 +242,17 @@ class Montador:
             partes.append("parágrafo único" if a["paragrafo"] == "único" else f"§ {a['paragrafo']}")
         if a["inciso"]:
             partes.append(f"inciso {a['inciso']}")
-        if a["alinea"]:
-            partes.append(f'alínea "{a["alinea"]}"')
-        if a["item"]:
-            partes.append(f"item {a['item']}")
+        for nivel in self._subniveis(a):
+            if nivel == "alinea":
+                partes.append(f'alínea "{a["alinea"]}"')
+            else:
+                partes.append(f"item {a['item']}")
         return ", ".join(partes)
 
     def _rotulo(self, t: str, ctx: dict):
         if m := RE_ARTIGO.match(t):
-            suf = f"-{m.group(3)}" if m.group(3) else ""
+            letra = m.group(3) or m.group(4)
+            suf = f"-{letra}" if letra else ""
             return "artigo", ordinal(m.group(1)) + suf
         if m := RE_CLAUSULA.match(t):
             nome = re.sub(r"\s+", " ", m.group(1)).lower()
@@ -223,7 +261,8 @@ class Montador:
         if RE_PARAGRAFO_UNICO.match(t):
             return "paragrafo", "único"
         if m := RE_PARAGRAFO.match(t):
-            suf = f"-{m.group(2)}" if m.group(2) else ""
+            letra = m.group(2) or m.group(3)
+            suf = f"-{letra}" if letra else ""
             return "paragrafo", ordinal(m.group(1)) + suf
         if m := RE_INCISO.match(t):
             suf = f"-{m.group(2)}" if m.group(2) else ""
@@ -242,7 +281,7 @@ class Montador:
     @staticmethod
     def _situacao(texto: str) -> str:
         corpo = re.sub(
-            r"^(Art(?:igo|\.)\s*[\w.º°-]+|Cl[áa]usula\s+[\wçº°-]+|§\s*[\wº°-]+|Par[áa]grafo\s+[úu]nico|[IVXLC]+(?:-[A-Z]+)?|[a-z]\)|\d+)\s*[-–—.:)]?\s*",
+            r"^(Art(?:igo|\.)\s*[\w.º°-]+(?:\s+-\s+[A-Z](?=\s+[-–—]))?|Cl[áa]usula\s+[\wçº°-]+|§\s*[\wº°-]+(?:\s+-\s+[A-Z](?=\s+[-–—]))?|Par[áa]grafo\s+[úu]nico|[IVXLC]+(?:-[A-Z]+)?|[a-z]\)|\d+)\s*[-–—.:)]?\s*",
             "", texto, flags=re.I)
         # Artigos de anexo trazem um título entre parênteses antes do traço.
         corpo = re.sub(r"^\([^)]*\)\s*[-–—]?\s*(?=\(?\s*revog)", "", corpo, flags=re.I)
@@ -255,6 +294,7 @@ class Montador:
             alinea=self.ctx["alinea"], item=self.ctx["item"], situacao=situacao, texto=texto,
             fonte_url=url, altera=altera,
         )
+        t._sub = self._subniveis(self.ctx)
         if self.anexo:
             t.estrutura = {"anexo": getattr(self, "anexo_titulo", self.anexo), **t.estrutura}
         if self.notas_pendentes:
@@ -279,7 +319,9 @@ class Montador:
             return
         situacao = "redacao_anterior" if anterior else None
         for t in reversed(self.trechos):
-            mesmo = t.caminho() == (self.anexo, *self.ctx.values())
+            c = self.ctx
+            mesmo = t.caminho() == (self.anexo, c["artigo"], c["paragrafo"], c["inciso"],
+                                    c["alinea"], c["item"])
             if not mesmo:
                 break
             if (situacao == "redacao_anterior") == (t.situacao == "redacao_anterior"):
@@ -303,10 +345,11 @@ class Montador:
             partes.append(f"par-{t.paragrafo.replace('º', '').replace('único', 'unico')}")
         if t.inciso:
             partes.append(f"inc-{t.inciso}")
-        if t.alinea:
-            partes.append(f"ali-{t.alinea}")
-        if t.item:
-            partes.append(f"item-{t.item}")
+        for nivel in getattr(t, "_sub", ["alinea", "item"]):
+            if nivel == "alinea" and t.alinea:
+                partes.append(f"ali-{t.alinea}")
+            if nivel == "item" and t.item:
+                partes.append(f"item-{t.item}")
         base = ":".join(partes)
         if t.altera:
             slug = re.sub(r"[^\w]+", "-", t.altera.lower().replace("º", "")).strip("-")
@@ -330,10 +373,11 @@ class Montador:
             partes.append("parágrafo único" if t.paragrafo == "único" else f"§ {t.paragrafo}")
         if t.inciso:
             partes.append(f"inciso {t.inciso}")
-        if t.alinea:
-            partes.append(f'alínea "{t.alinea}"')
-        if t.item:
-            partes.append(f"item {t.item}")
+        for nivel in getattr(t, "_sub", ["alinea", "item"]):
+            if nivel == "alinea" and t.alinea:
+                partes.append(f'alínea "{t.alinea}"')
+            if nivel == "item" and t.item:
+                partes.append(f"item {t.item}")
         cit = ", ".join(partes)
         if t.altera:
             cit += f" (na parte que dá nova redação a: {t.altera})"

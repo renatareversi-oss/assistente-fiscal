@@ -83,6 +83,18 @@ python scripts/registrar_manual.py lc-87-1996 caminho/para/lcp87.htm 2026-12-01
 python scripts/processar_normas.py lc-87-1996
 ```
 
+## Como testar
+
+```bash
+pip install pytest
+python -m pytest tests/
+```
+
+Os testes conferem citações checadas à mão no site oficial (por exemplo, RICMS
+art. 52, § 2º, item 1, alínea "a"; art. 254-A; LC 87, art. 33, II, "d") e
+garantem que nenhuma norma federal tenha duas redações "vigentes" com a mesma
+citação.
+
 ## Limitações conhecidas
 
 - A divisão em trechos é automática, a partir da formatação do site. Em alguns
@@ -94,3 +106,6 @@ python scripts/processar_normas.py lc-87-1996
 - O Anexo XVIII do RICMS (energia elétrica) aparece quase todo como redação
   antiga, porque foi revogado pelo Decreto 66.373/2021, com efeitos a partir de
   1º de abril de 2022.
+- No RICMS, as "Disposições Transitórias" (DDTT) recomeçam a numeração dos
+  artigos, e hoje recebem a mesma citação do artigo do corpo com o mesmo
+  número (ex.: "art. 7º" e "Artigo 7º (DDTT)"). Ainda a corrigir.
