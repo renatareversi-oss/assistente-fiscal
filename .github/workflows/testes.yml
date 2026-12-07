@@ -1,0 +1,25 @@
+# CI (integração contínua): a cada push e a cada pull request, o GitHub
+# instala o projeto numa máquina limpa e roda todos os testes. Se algum
+# falhar, o PR mostra um X vermelho.
+name: testes
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - name: Instalar dependências
+        run: pip install -r requirements-dev.txt
+      - name: Rodar os testes
+        run: python -m pytest -q
