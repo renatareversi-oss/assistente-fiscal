@@ -36,11 +36,20 @@ PESO_SENTIDO = 0.5  # peso da busca por sentido (a de palavras tem peso 1)
 @lru_cache(maxsize=1)
 def abrir_colecao():
     """Abre o banco vetorial (Chroma) salvo em indice/chroma/."""
+    import shutil
+    import tempfile
+
     import chromadb
     from chromadb.config import Settings
 
+    # O Chroma regrava o arquivo chroma.sqlite3 só de abrir o banco. Como o
+    # índice fica no repositório, isso deixaria uma alteração de ~43 MB
+    # pendente no git a cada execução. Por isso abrimos uma cópia temporária
+    # e o original em indice/chroma/ nunca é tocado.
+    copia = Path(tempfile.mkdtemp(prefix="indice-chroma-")) / "chroma"
+    shutil.copytree(PASTA_INDICE, copia)
     cliente = chromadb.PersistentClient(
-        path=str(PASTA_INDICE), settings=Settings(anonymized_telemetry=False)
+        path=str(copia), settings=Settings(anonymized_telemetry=False)
     )
     colecao = cliente.get_collection(COLECAO)
     modelo_do_indice = (colecao.metadata or {}).get("modelo")
@@ -52,12 +61,33 @@ def abrir_colecao():
     return colecao
 
 
+@lru_cache(maxsize=1)
+def matriz_vetores():
+    """Todos os embeddings do índice numa matriz (cerca de 11 mil x 384 números, ~17 MB)."""
+    import numpy as np
+
+    dados = abrir_colecao().get(include=["embeddings"])
+    return dados["ids"], np.asarray(dados["embeddings"], dtype=np.float32)
+
+
 def buscar_sentido(pergunta: str, k: int = CANDIDATOS) -> list[str]:
-    """Devolve os ids dos k trechos mais parecidos em sentido."""
-    res = abrir_colecao().query(
-        query_embeddings=[vetorizar_pergunta(pergunta)], n_results=k, include=[]
-    )
-    return res["ids"][0]
+    """Devolve os ids dos k trechos mais parecidos em sentido.
+
+    A comparação é exata: a pergunta é comparada com TODOS os trechos. A busca
+    aproximada do Chroma (HNSW, um "atalho" que compara só com parte dos
+    vetores) perdia cerca de 30% dos 100 melhores resultados nesta base, às
+    vezes o primeiro colocado. Com 11 mil trechos a comparação exata leva poucos
+    milissegundos, então o atalho não compensa.
+    """
+    import numpy as np
+
+    ids, vetores = matriz_vetores()
+    pergunta_vetor = np.asarray(vetorizar_pergunta(pergunta), dtype=np.float32)
+    # Os vetores já vêm normalizados (comprimento 1), então o produto escalar
+    # é a similaridade de cosseno.
+    notas = vetores @ pergunta_vetor
+    melhores = np.argsort(-notas)[:k]
+    return [ids[i] for i in melhores]
 
 
 def buscar(pergunta: str, k: int = 5, normas: list[str] | None = None) -> list[dict]:
