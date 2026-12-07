@@ -1,0 +1,6 @@
+[server]
+# O app não precisa vigiar arquivos no servidor; economiza memória e CPU.
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
