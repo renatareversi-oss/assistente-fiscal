@@ -7,11 +7,11 @@ lxml>=5.0
 chromadb==1.5.9
 # Modelo de embeddings: roda direto no onnxruntime, com o tokenizador
 # SentencePiece (bem mais leve em memória que o da biblioteca fastembed).
-onnxruntime>=1.20
-sentencepiece>=0.2
-huggingface_hub>=0.25
-numpy>=1.26
+onnxruntime==1.29.0
+sentencepiece==0.2.3
+huggingface_hub==1.33.0
+numpy==2.5.3
 rank-bm25==0.2.2
 # Geração da resposta (Claude) e a tela do app
-anthropic>=2.17,<3
-streamlit>=1.50,<2
+anthropic==2.17.0
+streamlit==1.68.0
