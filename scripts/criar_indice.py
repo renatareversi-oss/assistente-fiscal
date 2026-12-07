@@ -28,9 +28,11 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
-from rag.busca import COLECAO, PASTA_INDICE  # noqa: E402
+from rag.busca import ARQUIVO_IMPRESSAO, COLECAO, PASTA_INDICE  # noqa: E402
 from rag.modelo import MODELO, vetorizar_trechos  # noqa: E402
-from rag.textos import ORDEM_ESTRUTURA, carregar_trechos, e_vazio, montar_textos  # noqa: E402
+from rag.textos import (  # noqa: E402
+    ORDEM_ESTRUTURA, carregar_trechos, e_vazio, impressao_digital, montar_textos,
+)
 
 CAMPOS = ("norma_id", "norma", "citacao", "anexo", "artigo", "paragrafo", "inciso",
           "alinea", "item", "situacao", "altera", "fonte_url", "data_consulta")
@@ -77,6 +79,8 @@ def main():
             metadatas=[metadados(t) for t in parte],
         )
     print(f"{colecao.count()} trechos gravados em {PASTA_INDICE.relative_to(RAIZ)}")
+    ARQUIVO_IMPRESSAO.write_text(impressao_digital(textos) + "\n")
+    print(f"impressão digital gravada em {ARQUIVO_IMPRESSAO.relative_to(RAIZ)}")
 
 
 if __name__ == "__main__":

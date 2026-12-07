@@ -27,6 +27,32 @@ from rag.palavras import buscar_palavras
 RAIZ = Path(__file__).resolve().parent.parent
 PASTA_INDICE = RAIZ / "indice" / "chroma"
 COLECAO = "trechos_vigentes"
+ARQUIVO_IMPRESSAO = RAIZ / "indice" / "impressao_digital.txt"
+
+
+class IndiceDesatualizado(RuntimeError):
+    """Os trechos das normas mudaram depois que o índice foi criado."""
+
+
+def conferir_indice() -> None:
+    """Confere se o índice foi criado a partir dos trechos atuais.
+
+    Se alguém reprocessar as normas (processar_normas.py) e esquecer de recriar
+    o índice (criar_indice.py), a busca por sentido e a por palavras passariam
+    a enxergar bases diferentes, sem nenhum erro visível. Aqui isso vira erro.
+    """
+    from rag.textos import impressao_digital, textos_do_indice
+
+    if not ARQUIVO_IMPRESSAO.exists():
+        raise IndiceDesatualizado(
+            f"{ARQUIVO_IMPRESSAO.relative_to(RAIZ)} não existe. Rode: python scripts/criar_indice.py"
+        )
+    gravada = ARQUIVO_IMPRESSAO.read_text().strip()
+    if gravada != impressao_digital(textos_do_indice()):
+        raise IndiceDesatualizado(
+            "Os trechos das normas mudaram depois que o índice foi criado. "
+            "Rode: python scripts/criar_indice.py"
+        )
 
 CANDIDATOS = 100  # quantos trechos cada busca traz antes da fusão
 RRF_K = 60  # constante padrão da fusão RRF
@@ -36,6 +62,7 @@ PESO_SENTIDO = 0.5  # peso da busca por sentido (a de palavras tem peso 1)
 @lru_cache(maxsize=1)
 def abrir_colecao():
     """Abre o banco vetorial (Chroma) salvo em indice/chroma/."""
+    conferir_indice()
     import shutil
     import tempfile
 

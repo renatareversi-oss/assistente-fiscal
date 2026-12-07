@@ -54,6 +54,28 @@ def e_vazio(texto: str) -> bool:
     return len(_SO_PONTOS.sub("", sem_rotulo)) < 15
 
 
+def impressao_digital(textos: dict[str, str]) -> str:
+    """Resumo (hash SHA-256) de todos os textos que vão para o índice.
+
+    Funciona como uma "impressão digital": se qualquer trecho mudar, sumir ou
+    aparecer, o resultado muda. O script criar_indice.py grava esse valor em
+    indice/impressao_digital.txt; a busca compara com o valor atual para saber
+    se o índice ficou desatualizado.
+    """
+    import hashlib
+
+    h = hashlib.sha256()
+    for id_ in sorted(textos):
+        h.update(id_.encode("utf-8") + b"\x00" + textos[id_].encode("utf-8") + b"\x00")
+    return h.hexdigest()
+
+
+def textos_do_indice() -> dict[str, str]:
+    """Os textos (com contexto) que entram no índice, na mesma regra do criar_indice.py."""
+    trechos = [t for t in carregar_trechos() if not e_vazio(t["texto"])]
+    return montar_textos(trechos)
+
+
 def _cortar(texto: str, limite: int) -> str:
     texto = " ".join(texto.split())
     return texto if len(texto) <= limite else texto[:limite].rsplit(" ", 1)[0] + " …"
