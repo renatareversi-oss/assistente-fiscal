@@ -123,6 +123,7 @@ python scripts/avaliar_busca.py -v    # os 3 primeiros resultados de cada pergun
 |---|---|---|---|---|---|
 | 07/12/2026 | e5-small completo (fp32) | 15/30 (50%) | 15/30 (50%) | 18/30 (60%) | 0,40 |
 | 07/12/2026 | e5-small quantizado (o do app, PR #21) | 15/30 (50%) | 15/30 (50%) | 16/30 (53%) | 0,42 |
+| 08/12/2026 | e5-small quantizado, base corrigida (redações antigas, DDTT, Anexo XV) | 15/30 (50%) | 16/30 (53%) | 16/30 (53%) | 0,41 |
 
 - **Acerto@3:** o trecho certo está entre os 3 primeiros resultados.
 - **Acerto@8:** entre os 8 trechos que o app entrega ao modelo de linguagem para responder.
