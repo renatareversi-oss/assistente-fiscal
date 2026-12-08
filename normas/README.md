@@ -106,6 +106,11 @@ citação.
 - O Anexo XVIII do RICMS (energia elétrica) aparece quase todo como redação
   antiga, porque foi revogado pelo Decreto 66.373/2021, com efeitos a partir de
   1º de abril de 2022.
-- No RICMS, as "Disposições Transitórias" (DDTT) recomeçam a numeração dos
-  artigos, e hoje recebem a mesma citação do artigo do corpo com o mesmo
-  número (ex.: "art. 7º" e "Artigo 7º (DDTT)"). Ainda a corrigir.
+- No RICMS, as "Disposições Transitórias" recomeçam a numeração dos artigos.
+  Elas são citadas como "art. 7º das Disposições Transitórias (DDTT)", com id
+  `ricms-sp-2000:ddtt-art-7`.
+- Em alguns artigos o site mostra a redação antiga em azul e itálico, sem a
+  marcação de "revogado". O leitor trata um parágrafo azul como redação
+  anterior só quando ele repete um dispositivo que já apareceu no mesmo artigo.
+- Quando o site publica o mesmo bloco duas vezes (o Anexo XV aparece inteiro
+  duas vezes na página), fica só a primeira cópia.

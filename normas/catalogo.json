@@ -15,11 +15,11 @@
         }
       ],
       "obtido_por": "download automático",
-      "total_trechos": 20051,
-      "total_artigos": 1213,
+      "total_trechos": 19666,
+      "total_artigos": 1251,
       "trechos_por_situacao": {
-        "vigente": 9772,
-        "redacao_anterior": 9846,
+        "vigente": 9736,
+        "redacao_anterior": 9497,
         "revogado": 433
       }
     },
@@ -153,11 +153,11 @@
         }
       ],
       "obtido_por": "download automático",
-      "total_trechos": 2013,
+      "total_trechos": 2003,
       "total_artigos": 142,
       "trechos_por_situacao": {
         "vigente": 1277,
-        "redacao_anterior": 706,
+        "redacao_anterior": 696,
         "revogado": 30
       }
     },

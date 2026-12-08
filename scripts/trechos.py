@@ -51,6 +51,19 @@ def ordinal(n: str) -> str:
     return f"{num}º" if num < 10 else n
 
 
+DDTT = " (DDTT)"
+
+
+def citar_artigo(artigo: str, unidade: str = "art.") -> str:
+    """Como citar o artigo: "art. 7º", "cláusula segunda" ou, nas Disposições
+    Transitórias do RICMS, "art. 7º das Disposições Transitórias (DDTT)"."""
+    if artigo.endswith(DDTT):
+        return f"art. {artigo[: -len(DDTT)]} das Disposições Transitórias (DDTT)"
+    if unidade == "cláusula" or not artigo[0].isdigit():
+        return f"cláusula {artigo}"
+    return f"art. {artigo}"
+
+
 def nivel_titulo(texto: str) -> str | None:
     m = RE_TITULO.match(texto)
     if not m:
@@ -189,7 +202,19 @@ class Montador:
         """Alínea e item na ordem hierárquica em que estão abertos."""
         return [k for k, v in ctx.items() if k in ("alinea", "item") and v is not None]
 
-    def texto(self, texto: str, anterior: bool, url: str) -> None:
+    def texto(self, texto: str, anterior: bool, url: str, azul: str | None = None) -> None:
+        """Processa uma linha de texto normativo.
+
+        azul: "azul_ini" (1ª linha) ou "azul" (linhas seguintes) quando o
+        parágrafo está em azul no site da SEFAZ-SP. Um parágrafo azul é tratado
+        como redação anterior só se repete a posição de um trecho em vigor que
+        já apareceu no mesmo artigo (o site mostra primeiro a redação atual e
+        depois as antigas). Senão, é texto vigente.
+        """
+        if azul == "azul_ini":
+            self._azul_antigo = self._repete_posicao(texto)
+        if azul:
+            anterior = anterior or self._azul_antigo
         limpo = texto.lstrip("“\"'‘ ")
         abre_citacao = limpo != texto and RE_ARTIGO.match(limpo) and self.ctx["artigo"]
         if abre_citacao or self.alt is not None:
@@ -209,6 +234,33 @@ class Montador:
             self.alvo = self._detectar_alvo(texto)
         situacao = "redacao_anterior" if anterior else self._situacao(texto)
         self._novo(texto, situacao, url)
+
+    _azul_antigo = False
+
+    def _em_ddtt(self, resto: str) -> bool:
+        """O artigo pertence às Disposições Transitórias do RICMS?
+
+        Elas recomeçam a numeração (há um "Artigo 7º" no corpo e outro
+        "Artigo 7º (DDTT)" no fim). O site marca quase todos com "(DDTT)";
+        os que vêm sem a marca são reconhecidos pelo título da seção.
+        """
+        if resto.lstrip().startswith("(DDTT)"):
+            return True
+        return self.anexo is None and "DISPOSIÇÕES TRANSITÓRIAS" in self.estrutura.get("titulo", "").upper()
+
+    def _repete_posicao(self, texto: str) -> bool:
+        """A linha abre um dispositivo cuja posição já tem um trecho em vigor neste artigo?"""
+        rotulo = self._rotulo(texto, self.ctx)
+        if rotulo is None or (rotulo[0] != "artigo" and self.ctx["artigo"] is None):
+            return False
+        ctx = self._aplicar(self.ctx, *rotulo)
+        alvo = (self.anexo, ctx["artigo"], ctx["paragrafo"], ctx["inciso"], ctx["alinea"], ctx["item"])
+        for t in reversed(self.trechos):
+            if t.anexo != self.anexo or t.artigo != ctx["artigo"]:
+                break
+            if t.situacao != "redacao_anterior" and t.caminho() == alvo:
+                return True
+        return False
 
     @staticmethod
     def _detectar_alvo(texto: str) -> str | None:
@@ -253,6 +305,8 @@ class Montador:
         if m := RE_ARTIGO.match(t):
             letra = m.group(3) or m.group(4)
             suf = f"-{letra}" if letra else ""
+            if self._em_ddtt(t[m.end():]):
+                suf += DDTT
             return "artigo", ordinal(m.group(1)) + suf
         if m := RE_CLAUSULA.match(t):
             nome = re.sub(r"\s+", " ", m.group(1)).lower()
@@ -337,7 +391,9 @@ class Montador:
         if t.artigo is None:
             partes.append("texto-anexo" if t.anexo else "preambulo")
         else:
-            if t.artigo[0].isdigit():
+            if t.artigo.endswith(DDTT):
+                partes.append(f"ddtt-art-{t.artigo[: -len(DDTT)].replace('º', '')}")
+            elif t.artigo[0].isdigit():
                 partes.append(f"art-{t.artigo.replace('º', '')}")
             else:
                 partes.append("clausula-" + t.artigo.replace(" ", "-"))
@@ -365,10 +421,7 @@ class Montador:
         if t.anexo:
             partes.append(f"Anexo {t.anexo}")
         if t.artigo:
-            if self.unidade_artigo == "cláusula" or not t.artigo[0].isdigit():
-                partes.append(f"cláusula {t.artigo}")
-            else:
-                partes.append(f"art. {t.artigo}")
+            partes.append(citar_artigo(t.artigo, self.unidade_artigo))
         if t.paragrafo:
             partes.append("parágrafo único" if t.paragrafo == "único" else f"§ {t.paragrafo}")
         if t.inciso:

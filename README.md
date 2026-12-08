@@ -7,6 +7,10 @@ norma usada. Foco inicial: **São Paulo**.
 - Interface: Streamlit
 - Hospedagem: Streamlit Community Cloud
 
+**Qualidade da busca (07/12/2026):** em 30 perguntas de avaliação, o trecho
+certo aparece entre os 3 primeiros resultados em **15 de 30 (50%)**. Veja
+[Qualidade da busca](#qualidade-da-busca).
+
 ## Estado atual
 
 - [x] Base de normas: textos oficiais divididos em trechos citáveis. Veja [`normas/README.md`](normas/README.md).
@@ -21,7 +25,9 @@ normas/     textos oficiais (originais e processados)
 app.py      a tela do assistente (Streamlit)
 rag/        a busca (modelo de embeddings, banco vetorial, busca por palavras) e a resposta (resposta.py)
 indice/     o banco vetorial (Chroma) já pronto, para o app não recalcular nada
-scripts/    programas que baixam e processam as normas e criam o índice
+avaliacao/  as 30 perguntas de avaliação, com trecho e resposta esperados
+scripts/    programas que baixam e processam as normas, criam o índice e medem a busca
+tests/      testes automáticos (pytest), rodados no GitHub a cada push
 ```
 
 ## Busca
@@ -97,3 +103,33 @@ ANTHROPIC_API_KEY = "sk-ant-..."
 Memória: o app usa cerca de 560 MB no pico (medido com o app rodando e com
 `python scripts/medir_memoria.py`), abaixo do limite de cerca de 1 GB do plano
 gratuito.
+
+
+## Qualidade da busca
+
+O arquivo [`avaliacao/perguntas.jsonl`](avaliacao/perguntas.jsonl) tem 30
+perguntas sobre ICMS em SP (alíquotas, fato gerador, base de cálculo, crédito,
+substituição tributária, importação, obrigações do RICMS e DIFAL). Cada uma
+traz os trechos que respondem a ela (o dispositivo da LC 87/1996 e os
+equivalentes da Lei SP 6.374/1989 e do RICMS) e uma resposta esperada, para
+avaliar a resposta do assistente mais tarde.
+
+```bash
+python scripts/avaliar_busca.py       # resumo e perguntas que erraram
+python scripts/avaliar_busca.py -v    # os 3 primeiros resultados de cada pergunta
+```
+
+| Data | Modelo | Acerto@3 | Acerto@5 | Acerto@8 | MRR |
+|---|---|---|---|---|---|
+| 07/12/2026 | e5-small completo (fp32) | 15/30 (50%) | 15/30 (50%) | 18/30 (60%) | 0,40 |
+| 07/12/2026 | e5-small quantizado (o do app, PR #21) | 15/30 (50%) | 15/30 (50%) | 16/30 (53%) | 0,42 |
+
+- **Acerto@3:** o trecho certo está entre os 3 primeiros resultados.
+- **Acerto@8:** entre os 8 trechos que o app entrega ao modelo de linguagem para responder.
+- **MRR:** média de 1/posição do primeiro trecho certo (1,0 = sempre em 1º lugar).
+
+Estas 30 perguntas são um conjunto **separado**: não as use para escolher
+pesos ou modelos (para isso existem as 18 de `scripts/testar_busca.py`),
+senão o número deixa de medir de verdade. Atualize a tabela sempre que mudar
+a busca, o modelo ou as normas.
+
