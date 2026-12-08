@@ -38,6 +38,25 @@ def linhas_do_elemento(el: Tag) -> list[str]:
     return [x for x in (limpar(p) for p in partes) if x]
 
 
+RE_AZUL = re.compile(r"color\s*:\s*#0000cc", re.I)
+
+
+def fracao_azul(p: Tag) -> float:
+    """Quanto do parágrafo está em azul (cor #0000cc).
+
+    Em alguns artigos o site da SEFAZ-SP mostra a redação antiga em azul e
+    itálico, sem a classe "revogado" (ex.: RICMS arts. 250, 254 e 465). Mas o
+    azul também aparece em texto vigente, por isso ele sozinho não decide:
+    veja Montador.texto (parâmetro azul).
+    """
+    total = len(p.get_text("", strip=True))
+    if not total:
+        return 0.0
+    azul = sum(len(t.get_text("", strip=True)) for t in p.find_all(style=RE_AZUL)
+               if not t.find_parent(style=RE_AZUL))
+    return azul / total
+
+
 def tipo_do_paragrafo(p: Tag) -> str:
     classes = {c.lower() for c in p.get("class", [])}
     if classes & CLASSES_ANTERIOR:
@@ -85,6 +104,8 @@ def blocos(html: str, marcador_inicio: str | None = None):
         if el.find_parent("tr") is not None and eh_linha_de_indice(el.find_parent("tr")):
             continue
         tipo = tipo_do_paragrafo(el)
+        azul = tipo == "texto" and fracao_azul(el) >= 0.8
+        primeira = True
         for linha in linhas_do_elemento(el):
             if not iniciou:
                 if tipo == "titulo" and linha.startswith(marcador_inicio):
@@ -98,4 +119,8 @@ def blocos(html: str, marcador_inicio: str | None = None):
                 t = "titulo"
             if t == "titulo" and re.match(r"^(Art(igo|\.)|§|Par[áa]grafo)", linha):
                 t = "texto"
+            if t == "texto" and azul:
+                # "azul_ini" na primeira linha do parágrafo, "azul" nas seguintes.
+                t = "azul_ini" if primeira else "azul"
+            primeira = False
             yield t, linha

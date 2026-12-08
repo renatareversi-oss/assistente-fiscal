@@ -137,18 +137,49 @@ def test_normas_federais_sem_citacao_vigente_repetida():
         assert repetidas == [], f"{norma}: {repetidas}"
 
 
-# Citações vigentes que ainda se repetem nas normas de SP. A maior parte vem das
-# "Disposições Transitórias" (DDTT) do RICMS, que recomeçam a numeração dos
-# artigos (há um "Artigo 7º" no corpo e outro "Artigo 7º (DDTT)"). Ainda não
-# corrigido. Este limite só pode DIMINUIR: se o número subir, alguma mudança
-# no leitor criou citações ambíguas novas.
-LIMITE_REPETIDAS = {"ricms-sp-2000": 146, "lei-sp-6374-1989": 1}
+# Citações vigentes que ainda se repetem nas normas de SP (casos isolados de
+# formatação do site, ex.: RICMS arts. 395-H e 426). Este limite só pode
+# DIMINUIR: se o número subir, alguma mudança no leitor criou citações
+# ambíguas novas.
+LIMITE_REPETIDAS = {"ricms-sp-2000": 27, "lei-sp-6374-1989": 1}
 
 
 def test_sp_citacoes_repetidas_nao_aumentam():
     for norma, limite in LIMITE_REPETIDAS.items():
         repetidas = [c for c, n in vigentes_por_citacao(norma).items() if n > 1]
         assert len(repetidas) <= limite, f"{norma}: {len(repetidas)} citações repetidas (limite {limite})"
+
+
+def vigentes(norma_id, citacao):
+    return [t for t in carregar(norma_id) if t["situacao"] == "vigente" and t["citacao"] == citacao]
+
+
+def test_ricms_caputs_antigos_em_azul_viram_redacao_anterior():
+    """O site mostra a redação antiga destes artigos em azul, sem a classe "revogado"."""
+    casos = {
+        "art. 250": "poderão ser efetuadas por sistema eletrônico",
+        "art. 254": "Salvo disposição em contrário, o contribuinte deverá entregar",
+        "art. 465": "Nas operações com mercadoria realizadas a título de consignação mercantil",
+    }
+    for artigo, inicio in casos.items():
+        vig = vigentes("ricms-sp-2000", f"RICMS/SP (Decreto 45.490/2000), {artigo}")
+        assert len(vig) == 1, artigo
+        assert inicio in vig[0]["texto"], artigo
+
+
+def test_ricms_disposicoes_transitorias_tem_citacao_propria():
+    cit = "RICMS/SP (Decreto 45.490/2000), art. 7º das Disposições Transitórias (DDTT)"
+    vig = vigentes("ricms-sp-2000", cit)
+    assert len(vig) == 1
+    assert vig[0]["id"] == "ricms-sp-2000:ddtt-art-7"
+    # e o art. 7º do corpo do regulamento continua sendo o da não incidência
+    corpo = vigentes("ricms-sp-2000", "RICMS/SP (Decreto 45.490/2000), art. 7º")
+    assert len(corpo) == 1 and "não incide" in corpo[0]["texto"]
+
+
+def test_ricms_anexo_xv_repetido_na_pagina_aparece_uma_vez():
+    vig = vigentes("ricms-sp-2000", "RICMS/SP (Decreto 45.490/2000), Anexo XV, art. 1º")
+    assert len(vig) == 1
 
 
 if __name__ == "__main__":

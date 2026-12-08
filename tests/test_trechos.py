@@ -108,3 +108,20 @@ def test_redacao_anterior_fica_separada_da_vigente():
     assert antiga.id == "teste:art-33:ali-d:anterior"
     assert atual.situacao == "vigente"
     assert atual.id == "teste:art-33:ali-d"
+
+
+def test_azul_que_repete_posicao_vira_redacao_anterior():
+    """Parágrafo azul (SEFAZ-SP) que repete um dispositivo já visto é redação antiga;
+    parágrafo azul que abre um dispositivo novo continua vigente."""
+    m = Montador(NORMA)
+    m.texto("Artigo 254 - Texto atual.", anterior=False, url="x")
+    m.texto("§ 1º - Parágrafo atual.", anterior=False, url="x")
+    m.texto("Artigo 254 - Texto antigo.", anterior=False, url="x", azul="azul_ini")
+    m.texto("§ 2º - Parágrafo novo, também em azul.", anterior=False, url="x", azul="azul_ini")
+    assert [t.situacao for t in m.trechos] == ["vigente", "vigente", "redacao_anterior", "vigente"]
+
+
+def test_disposicoes_transitorias_tem_numeracao_propria():
+    t = montar(["Artigo 7º - O imposto não incide sobre:", "Artigo 7º (DDTT) - O estabelecimento..."])
+    assert [x.citacao for x in t] == ["Norma, art. 7º", "Norma, art. 7º das Disposições Transitórias (DDTT)"]
+    assert [x.id for x in t] == ["teste:art-7", "teste:ddtt-art-7"]
