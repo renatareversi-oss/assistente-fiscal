@@ -93,8 +93,19 @@ def matriz_vetores():
     """Todos os embeddings do índice numa matriz (cerca de 11 mil x 384 números, ~17 MB)."""
     import numpy as np
 
-    dados = abrir_colecao().get(include=["embeddings"])
-    return dados["ids"], np.asarray(dados["embeddings"], dtype=np.float32)
+    # Lê aos poucos (2 mil por vez) para não ter um pico de memória: pedir
+    # tudo de uma vez criava uma cópia temporária de ~160 MB.
+    colecao = abrir_colecao()
+    total = colecao.count()
+    ids, vetores, lote = [], np.empty((total, 0), dtype=np.float32), 2000
+    for inicio in range(0, total, lote):
+        dados = colecao.get(include=["embeddings"], limit=lote, offset=inicio)
+        parte = np.asarray(dados["embeddings"], dtype=np.float32)
+        if vetores.shape[1] == 0:
+            vetores = np.empty((total, parte.shape[1]), dtype=np.float32)
+        vetores[inicio:inicio + len(parte)] = parte
+        ids.extend(dados["ids"])
+    return ids, vetores
 
 
 def buscar_sentido(pergunta: str, k: int = CANDIDATOS) -> list[str]:
