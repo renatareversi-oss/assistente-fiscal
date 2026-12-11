@@ -1323,8 +1323,6 @@ VI - tratando-se de operações ou prestações interestaduais destinadas a cons
 
 > ~~c) o do estabelecimento destinatário do serviço, neste Estado, no caso de utilização de serviço cuja prestação se tenha iniciado em outro Estado ou no Distrito Federal e não esteja vinculada a operação ou a prestação subseqüente alcançada pela incidência do imposto;~~ *(redação anterior)*
 
-> ~~d) onde seja cobrado o serviço, nos demais casos;~~ *(redação anterior)*
-
 > ~~IV - tratando-se de serviço prestado ou iniciado no exterior, o do estabelecimento ou do domicílio do destinatário. (Redação ao inciso pela Lei 9.399/96, de 21-11-1996; DOE 22-11-1996)~~ *(redação anterior)*
 
 > ~~IV - tratando-se de serviço prestado ou iniciado no exterior, o do estabelecimento encomendante.~~ *(redação anterior)*
@@ -1640,8 +1638,6 @@ Parágrafo único - Tratando-se de veículo automotor novo importado ao preço m
 > ~~§ 2º - Na hipótese prevista no item 2 do § 8º do artigo 8º, a base de cálculo é o valor da operação praticada pelo remetente.~~ *(redação anterior)*
 
 > ~~§ 3º - Nas saídas efetuadas por transportador revendedor retalhista-TRR, situado em outro Estado ou no Distrito Federal diretamente para consumidor deste Estado, de combustíveis ou lubrificantes, a base de cálculo é o valor da operação, como tal entendido, o preço de aquisição pelo destinatário.~~ *(redação anterior)*
-
-> ~~§ 4º - Na sujeição passiva por substituição relativa a fumo e seus sucedâneos manufaturados a retenção antecipada do imposto se aplica, também, quando o substituto auferir, ainda que sob outro título, valores decorrentes de reajuste de preço.~~ *(redação anterior)*
 
 > ~~§ 5º - Na sujeição passiva por substituição referida no inciso IX do artigo 8º:~~ *(redação anterior)*
 
@@ -3534,8 +3530,6 @@ IV - 20% (vinte por cento), a partir da data em que tiver sido inscrito na Dívi
 
 > ~~§ 1º - Essa multa poderá ser reduzida para 5% (cinco por cento), 10% (dez por cento), 15% (quinze por cento), 20% (vinte por cento) e 25% (vinte e cinco por cento) se o recolhimento for efetuado com observância do disposto em regulamento.~~ *(redação anterior)*
 
-> ~~§ 2º - Condiciona-se o benefício previsto no parágrafo anterior ao recolhimento integral do débito fiscal, acrescido de juros de mora.~~ *(redação anterior)*
-
 > ~~§ 3º - A multa prevista neste artigo, na hipótese de parcelamento do débito fiscal, será reduzida segundo o estabelecido no regulamento, para os percentuais previstos no § 1º, determinados pela data em que for protocolado o respectivo pedido.~~ *(redação anterior)*
 
 Artigo 88 - O contribuinte que procurar a repartição fiscal, antes de qualquer procedimento do fisco, para sanar irregularidade relacionada com o cumprimento de obrigação pertinente ao imposto fica a salvo das penalidades previstas no artigo 85, desde que a irregularidade seja sanada no prazo cominado.
@@ -3713,13 +3707,7 @@ II - relativamente à multa aplicada nos termos do artigo 85 desta lei, a partir
 
 > ~~I - relativamente ao imposto:~~ *(redação anterior)*
 
-> ~~a) a partir do dia seguinte ao do vencimento, caso se trate de imposto declarado ou transcrito pelo fisco nos termos dos artigos 56 e 58 desta lei, de parcela devida por contribuinte enquadrado no regime de estimativa e de imposto exigido em auto de infração, nas hipóteses das alíneas “b”, “c”, “d”, “e”, “f”, “g”, “h”, “i”, “j” e “l” do inciso I do artigo 85 desta lei;~~ *(redação anterior)*
-
-> ~~b) a partir do dia seguinte ao último do período abrangido pelo levantamento, caso se trate de imposto exigido em auto de infração na hipótese da alínea “a” do inciso I do artigo 85 desta lei;~~ *(redação anterior)*
-
 > ~~c) a partir do mês em que, desconsiderada a importância creditada, o saldo tornar-se devedor, caso se trate de imposto exigido em auto de infração, nas hipóteses das alíneas “a”, “b”, “c”, “d”, “h”, “i” e “j” do inciso II do artigo 85 desta lei;~~ *(redação anterior)*
-
-> ~~d) a partir do dia seguinte àquele em que ocorra a falta de pagamento, nas demais hipóteses;~~ *(redação anterior)*
 
 > ~~II - relativamente à multa aplicada nos termos do artigo 85 desta lei, a partir do segundo mês subsequente ao da lavratura do auto de infração.~~ *(redação anterior)*
 
@@ -3736,8 +3724,6 @@ II - relativamente à multa aplicada nos termos do artigo 85 desta lei, a partir
 
 > ~~Artigo 96 - O débito fiscal fica sujeito a juros de mora, que incidem: (Redação dada pelo inciso XXXII do artigo 1° da Lei 10.619/00, de 19-7-2000 - DOE 20-7-2000)~~ *(redação anterior)*
 
-> ~~I - relativamente ao imposto:~~ *(redação anterior)*
-
 > ~~a) a partir do dia seguinte ao do vencimento, caso se trate de imposto declarado ou transcrito pelo fisco nos termos dos artigos 56 e 58, de parcela devida por contribuinte enquadrado no regime de estimativa e de imposto exigido em auto de infração, nas hipóteses das alíneas "b", "c", "d", "e", "f", "g", "h" e "i" do inciso I do artigo 85;~~ *(redação anterior)*
 
 > ~~b) a partir do dia seguinte ao último do período abrangido pelo levantamento, caso se trate de imposto exigido em auto de infração na hipótese da alínea "a" do inciso I do artigo 85;~~ *(redação anterior)*
@@ -3745,8 +3731,6 @@ II - relativamente à multa aplicada nos termos do artigo 85 desta lei, a partir
 > ~~c) a partir do mês em que, desconsiderada a importância creditada, o saldo tornar-se devedor, caso se trate de imposto exigido em auto de infração, nas hipóteses das alíneas "a", "b", "c", "d", "h", "i" e "j" do inciso II do artigo 85; (Redação dada à alínea "c" pelo inciso IV do artigo 1º da Lei 11.001/01 de 21-12-2001; DOE 22-12-2001; efeitos a partir de 22-12-2001)~~ *(redação anterior)*
 
 > ~~c) a partir do mês em que, desconsiderada a importância creditada, o saldo tornar-se devedor, caso se trate de imposto exigido em auto de infração, nas hipóteses das alíneas "a", "b" , "c", "d", "g", "h" e "i" do inciso II do artigo 85;~~ *(redação anterior)*
-
-> ~~d) a partir do dia seguinte àquele em que ocorra a falta de pagamento, nas demais hipóteses;~~ *(redação anterior)*
 
 > ~~II - relativamente à multa aplicada nos termos do artigo 85, a partir do segundo mês subseqüente ao da lavratura do auto de infração. (Redação dada ao inciso II pelo inciso IV do artigo 1º da Lei 11.001/01 de 21-12-2001; DOE 22-12-2001; efeitos a partir de 22-12-2001)~~ *(redação anterior)*
 
@@ -3791,8 +3775,6 @@ II - relativamente à multa aplicada nos termos do artigo 85 desta lei, a partir
 > ~~1 - mês, o período iniciado no dia 1º e findo no respectivo último dia útil;~~ *(redação anterior)*
 
 > ~~2 - fração, qualquer período de tempo inferior a um mês, ainda que igual a um dia.~~ *(redação anterior)*
-
-> ~~§ 2º - O valor dos juros deve ser fixado e exigido na data do pagamento do débito fiscal, incluindo-se esse dia.~~ *(redação anterior)*
 
 > ~~§ 3º - Na hipótese de auto de infração pode o regulamento dispor que a fixação do valor dos juros se faça em mais de um momento.~~ *(redação anterior)*
 > *NOTA - Vide Lei 10.175/98, de 30-12-1998 (DOE 31-12-1998) - Dispõe sobre taxa de juros de mora incidentes sobre impostos estaduais, suspensão da atualização monetária e dá outras providências.*
@@ -3926,8 +3908,6 @@ V - a declaração de débito fiscal no pedido de parcelamento é de exclusiva r
 > *----------------------------------------------------------------------------------------------------------------------------*
 
 > ~~Artigo 100 - Os débitos fiscais podem ser recolhidos parceladamente, nas condições estabelecidas em regulamento.~~ *(redação anterior)*
-
-> ~~§ 1º - Considera-se débito fiscal a soma do imposto, das multas, da correção monetária e dos juros de mora previstos nesta lei.~~ *(redação anterior)*
 
 > ~~§ 2º - O débito fiscal a ser parcelado deve ter o seu valor corrigido monetariamente, com base nos coeficientes a que alude o § 1º do artigo 97, apurados no mês em que seja deferido o pedido, determinando-se o valor dos juros de mora até esse mesmo dia, inclusive.~~ *(redação anterior)*
 

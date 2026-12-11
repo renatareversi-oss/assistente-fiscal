@@ -1,2 +1,17 @@
-beautifulsoup4>=4.12
-lxml>=5.0
+# Versões fixas (==): o mesmo código instalado hoje ou daqui a um ano usa
+# exatamente as mesmas bibliotecas. Para atualizar, troque o número, rode
+# os testes (python -m pytest) e, se mudar o modelo ou o chromadb, recrie o
+# índice (python scripts/criar_indice.py).
+
+# Leitura das páginas oficiais
+beautifulsoup4==4.15.0
+lxml==6.2.1
+
+# Busca (RAG): banco vetorial e modelo de embeddings em ONNX (sem PyTorch,
+# leve o bastante para o Streamlit Community Cloud gratuito).
+# A versão do chromadb fica fixa porque o índice salvo em indice/chroma/
+# precisa ser lido pela mesma versão que o criou.
+chromadb==1.5.9
+fastembed==0.9.1
+numpy==2.5.5
+rank-bm25==0.2.2

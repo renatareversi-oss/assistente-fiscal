@@ -2493,20 +2493,6 @@ III - entre estabelecimentos interdependentes, observado o disposto no inciso II
 
 > ~~I - do estabelecimento rural de produtor, quando este não estiver obrigado ao pagamento do tributo em seu próprio nome, para estabelecimento destinatário da mercadoria localizado neste Estado, em saída tributada, nos termos de disciplina estabelecida pela Secretaria da Fazenda;~~ *(redação anterior)*
 
-> ~~II - de um para outro estabelecimento do mesmo titular;~~ *(redação anterior)*
-
-> ~~III - entre estabelecimentos:~~ *(redação anterior)*
-
-> ~~a) de cooperativa e seus cooperados;~~ *(redação anterior)*
-
-> ~~b) de uma mesma cooperativa;~~ *(redação anterior)*
-
-> ~~c) de cooperativa e da cooperativa central ou da federação de cooperativas da qual fizer parte;~~ *(redação anterior)*
-
-> ~~d) de cooperativa central e de federação de cooperativas da qual fizer parte;~~ *(redação anterior)*
-
-> ~~IV - entre estabelecimentos interdependentes, observado o disposto no inciso II e § 1º do artigo 73;~~ *(redação anterior)*
-
 > ~~V - do estabelecimento fabricante, relativo à entrada de insumo agrícola utilizado na produção da matéria-prima para emprego na fabricação de álcool carburante, com destino a estabelecimento de cooperativa centralizadora de vendas, até o limite de 30% (trinta por cento) do imposto incidente na remessa daquele produto.~~ *(redação anterior)*
 
 > ~~VI - por estabelecimento de cooperativa de produtores rurais, do crédito recebido em transferência de seus cooperados, para estabelecimento de fabricante ou revendedor, a título de pagamento da aquisição de máquinas e implementos agrícolas, insumos agropecuários, sacaria nova e outros materiais de embalagem, desde que tais mercadorias sejam destinadas exclusivamente para revenda aos seus cooperados.(Acrescentado o inciso VI pelo artigo 2º do Decreto 50.607, de 29-03-2006; DOE de 30-03-2006, produzindo efeitos a partir de 1º-04-2006)~~ *(redação anterior)*
@@ -4291,25 +4277,7 @@ Artigo 129 - Nas vendas à ordem ou para entrega futura, poderá ser emitida Not
 
 > ~~d) o número de ordem, a série e a data da emissão da Nota Fiscal relativa ao simples faturamento.~~ *(redação anterior)*
 
-> ~~§ 2º - No caso de venda à ordem, por ocasião da entrega, global ou parcial, da mercadoria a terceiro, deverá ser emitida Nota Fiscal:~~ *(redação anterior)*
-
-> ~~1 - pelo adquirente original em favor do destinatário, com destaque do valor do imposto, quando devido, consignando-se, sem prejuízo dos demais requisitos, o nome do titular, o endereço e os números de inscrição, estadual e no CNPJ, do estabelecimento que irá promover a remessa;~~ *(redação anterior)*
-
-> ~~2 - pelo vendedor remetente:~~ *(redação anterior)*
-
-> ~~a) em favor do destinatário, para acompanhar o transporte da mercadoria, sem destaque do valor do imposto, na qual, além dos demais requisitos, constarão: como natureza da operação, a expressão "Remessa por Ordem de Terceiro", o número de ordem, a série e a data da emissão da Nota Fiscal de que trata o item anterior, bem como o nome, o endereço e os números de inscrição, estadual e no CNPJ, do seu emitente;~~ *(redação anterior)*
-
-> ~~b) em favor do adquirente original, com destaque do valor do imposto, quando devido, na qual, além dos demais requisitos, constarão: como natureza da operação, a expressão "Remessa Simbólica - Venda à Ordem", o número de ordem, a série e a data da emissão da Nota Fiscal prevista na alínea anterior, bem como o número de ordem, a série, a data da emissão e o valor da operação, constantes na Nota Fiscal relativa ao simples faturamento.~~ *(redação anterior)*
-
-> ~~§ 3º - Na escrituração dos documentos previstos neste artigo, pelo emitente, no livro Registro de Saídas e, pelo destinatário, no livro Registro de Entradas, utilizar-se-ão, em relação à Nota Fiscal emitida nos termos:~~ *(redação anterior)*
-
-> ~~1 - do "caput", para simples faturamento, as colunas relativas a "Documento Fiscal" e "Observações", apondo-se nesta a expressão "Simples Faturamento";~~ *(redação anterior)*
-
-> ~~2 - do item 1 do § 2º, as colunas próprias;~~ *(redação anterior)*
-
 > ~~3 - do item 3 do § 1º e da alínea "b" do item 2 do § 2º, para entrega efetiva da mercadoria, no primeiro caso, e simbólica, no segundo, as colunas próprias, anotando-se na de "Observações" os dados identificativos do documento fiscal emitido para efeito de faturamento;~~ *(redação anterior)*
-
-> ~~4 - da alínea "a" do item 2 do § 2º, para remessa da mercadoria, as colunas relativas a "Documento Fiscal" e "Observações", anotando-se nesta os dados identificativos do documento fiscal emitido para efeito de remessa simbólica, referido no item anterior.~~ *(redação anterior)*
 
 > ~~§ 4º (Revogado pelo art. 3° do Decreto 47.278de 29-10-2002; DOE 30-10-2002; efeitos a partir de 30-10-2002)~~ *(redação anterior)*
 
@@ -6774,27 +6742,13 @@ SUBSEÇÃO III - DOS REQUISITOS DE SEGURANÇA NO PROCESSO DE CONFECÇÃO DE SELO
 
 > ~~VII - Centro de Processamento de Dados próprio, com possibilidade de:~~ *(redação anterior)*
 
-> ~~a) receber de forma segura os arquivos de dados variáveis;~~ *(redação anterior)*
-
-> ~~b) efetuar sua decriptação (decodificação);~~ *(redação anterior)*
-
-> ~~c) associar controles internos de forma a identificar a (s) numeração (ões) perdida (s) durante o processo produtivo;~~ *(redação anterior)*
-
 > ~~c) armazenar os dados impressos em meio magnético;~~ *(redação anterior)*
 
 > ~~d) identificar todos os funcionários possuidores de senha de acesso ao sistema de leitura e aplicação de dados variáveis.~~ *(redação anterior)*
 
 > ~~Artigo 212-F - Quanto à segurança física do estabelecimento impressor e do centro de distribuição, se houver, serão exigidos os seguintes requisitos:~~ *(redação anterior)*
 
-> ~~I - controle eletrônico de acesso;~~ *(redação anterior)*
-
 > ~~II - vigilância armada e emtempo integral;~~ *(redação anterior)*
-
-> ~~III - controle de entrada e saída de material;~~ *(redação anterior)*
-
-> ~~IV - controle documental de acesso, com manutenção de banco de dados dos visitantes por um período mínimo de 12 (doze) meses;~~ *(redação anterior)*
-
-> ~~V - sistema de câmaras de vídeo com capacidade de visualização de todas as dependências do estabelecimento;~~ *(redação anterior)*
 
 > ~~VII - conservação das fitas de vídeo de segurança, por, no mínimo, 90 (noventa) dias;~~ *(redação anterior)*
 
@@ -7202,8 +7156,6 @@ b) Nota Fiscal de Serviço de Telecomunicação - NFST, modelo 22;
 
 > ~~a) não substituirá, para fins fiscais, o Cupom Fiscal eletrônico CF-e nele identificado, não se confundindo com esse documento fiscal;~~ *(redação anterior)*
 
-> ~~b) poderá, por opção do adquirente da mercadoria, ser impresso de forma resumida;~~ *(redação anterior)*
-
 > ~~12 - salvo disposição em contrário, o contribuinte que estiver obrigado a emitir:~~ *(redação anterior)*
 
 > ~~a) Nota Fiscal eletrônica - NF-e, modelo 55, não poderá emitir a Nota Fiscal, modelo 1, de que trata o inciso I do artigo 124, para acobertar operações por ele praticadas nos seus estabelecimentos localizados no território paulista;~~ *(redação anterior)*
@@ -7273,8 +7225,6 @@ b) Nota Fiscal de Serviço de Telecomunicação - NFST, modelo 22;
 > ~~b) não será documento fiscal hábil para escrituração fiscal, sendo vedada a apropriação de crédito do imposto nele destacado, salvo em hipótese expressamente prevista na legislação.~~ *(redação anterior)*
 
 > ~~§ 3° - Relativamente à Nota Fiscal Eletrônica - NFe, de que trata o inciso I:~~ *(redação anterior)*
-
-> ~~1 - será emitida exclusivamente em substituição à Nota Fiscal, modelo 1 ou 1-A, referida no inciso I do artigo 124, por contribuinte previamente credenciado pela Secretaria da Fazenda;~~ *(redação anterior)*
 
 > ~~2 - será emitida e armazenada eletronicamente, tendo existência apenas digital e validade jurídica garantida pela assinatura digital do emitente e pela autorização eletrônica de uso expedida pela Secretaria da Fazenda, antes da ocorrência do fato gerador;~~ *(redação anterior)*
 
@@ -8116,7 +8066,7 @@ Parágrafo único - Para efeito deste artigo, considera-se processo mecanizado t
 Artigo 250 - A emissão e a escrituração de documentos e de livros fiscais poderão ser efetuadas por sistema eletrônico de processamento de dados, na forma e condições estabelecidas pela Secretaria da Fazenda (Lei 6.374/89, art. 67, §1°, e Convênio ICMS-57/95, com alterações dos Convênios ICMS-91/95, 115/95, 54/96, 75/96, 97/96, 32/97, 55/97, 74/97, 96/97, 131/97, 45/98, 66/98, 31/99, 39/00, 42/00, 40/01, 30/02, 69/02, 142/02, 75/03, 76/03, 18/04, 19/04, 20/04, 33/04, 114/04, 12/05, 15/05, 54/05, 12/06, 22/07, 70/07, 136/07 e 142/07). (Redação dada ao "caput" do artigo pelo Decreto 52.666, de 24-01-2008; DOE 25-01-2008; Efeitos a partir de 01-01-2008)
 > *NOTA - V. PORTARIA CAT-32/96, de 28-03-1996 (DOE 29-03-1996). Dispõe sobre a emissão de documentos fiscais e a escrituração de livros fiscais por contribuinte usuário de sistema eletrônico de processamento de dados.*
 
-Artigo 250 - A emissão e a escrituração de documentos e de livros fiscais poderão ser efetuadas por sistema eletrônico de processamento de dados, na forma e condições estabelecidas pela Secretaria da Fazenda (Lei 6.374/89, art. 67, §1°, e Convênio ICMS-57/95, com alterações dos Convênios ICMS-91/95, 115/95, 54/96, 75/96, 97/96, 32/97, 55/97, 74/97, 96/97, 131/97, 45/98, 66/98, 31/99, 39/00, 42/00, 40/01, 30/02, 69/02, 142/02, 75/03, 76/03, 18/04, 19/04, 20/04, 33/04, 114/04, 12/05, 15/05, 54/05, 12/06, 22/07 e 70/07). (Redação dada ao "caput" pelo Artigo 1º do Decreto 52.118, de 31-08-2007; DOE 01-09-2007; Efeitos a partir de 12-07-2007)
+> ~~Artigo 250 - A emissão e a escrituração de documentos e de livros fiscais poderão ser efetuadas por sistema eletrônico de processamento de dados, na forma e condições estabelecidas pela Secretaria da Fazenda (Lei 6.374/89, art. 67, §1°, e Convênio ICMS-57/95, com alterações dos Convênios ICMS-91/95, 115/95, 54/96, 75/96, 97/96, 32/97, 55/97, 74/97, 96/97, 131/97, 45/98, 66/98, 31/99, 39/00, 42/00, 40/01, 30/02, 69/02, 142/02, 75/03, 76/03, 18/04, 19/04, 20/04, 33/04, 114/04, 12/05, 15/05, 54/05, 12/06, 22/07 e 70/07). (Redação dada ao "caput" pelo Artigo 1º do Decreto 52.118, de 31-08-2007; DOE 01-09-2007; Efeitos a partir de 12-07-2007)~~ *(redação anterior)*
 
 > ~~Artigo 250 - A emissão e a escrituração de documentos e de livros fiscais poderão ser efetuadas por sistema eletrônico de processamento de dados, na forma e condições estabelecidas pela Secretaria da Fazenda (Lei 6.374/89, art. 67, §1º, e Convênio ICMS-57/95, com alterações dos Convênios ICMS-91/95, 115/95, 54/96, 75/96, 97/96, 32/97, 55/97, 74/97, 96/97, 131/97, 45/98, 66/98, 31/99, 39/00, 42/00, 40/01, 30/02, 69/02, 142/02, 75/03, 76/03, 18/04, 19/04, 20/04, 33/04, 114/04, 12/05, 15/05, 54/05 e 12/06 e 22/07). (Redação dada ao artigo pelo Decreto 51.801, de 06-05-2007; DOE 10-05-2007; Efeitos a partir de 04-04-2007)~~ *(redação anterior)*
 
@@ -8143,7 +8093,7 @@ Artigo 250 - A emissão e a escrituração de documentos e de livros fiscais pod
 Artigo 250-A - A Escrituração Fiscal Digital - EFD deverá ser efetuada pelo contribuinte mediante o registro eletrônico, em arquivo digital padronizado, de todas as operações, prestações e informações sujeitas à escrituração nos seguintes livros fiscais (Lei 6.374/89, art. 67 e Ajuste SINIEF-02/09): (Redação dada ao "caput" do artigo, mantidos os seus incisos, pelo Decreto 54.401, de 01-06-2009; DOE 02-06-2009; Efeitos desde 08-04-2009)
 > *NOTA - V. PORTARIA CAT-147/09, de 27-07-2009 (DOE 28-07-2009). Disciplina os procedimentos a serem adotados para fins da Escrituração Fiscal Digital - EFD pelos contribuintes do ICMS.*
 
-Artigo 250-A - A Escrituração Fiscal Digital - EFD deverá ser efetuada pelo contribuinte mediante o registro eletrônico, em arquivo digital padronizado, de todas as operações, prestações e informações sujeitas à escrituração nos seguintes livros fiscais (Lei 6.374/89, art. 67 e Convênio ICMS-143/06): (Artigo acrescentado pelo Decreto 53.934, de 31-12-2008; DOE 01-01-2009; Efeitos a partir de 1º de janeiro de 2009)
+> ~~Artigo 250-A - A Escrituração Fiscal Digital - EFD deverá ser efetuada pelo contribuinte mediante o registro eletrônico, em arquivo digital padronizado, de todas as operações, prestações e informações sujeitas à escrituração nos seguintes livros fiscais (Lei 6.374/89, art. 67 e Convênio ICMS-143/06): (Artigo acrescentado pelo Decreto 53.934, de 31-12-2008; DOE 01-01-2009; Efeitos a partir de 1º de janeiro de 2009)~~ *(redação anterior)*
 
 I - Registro de Entradas;
 
@@ -8315,7 +8265,7 @@ II - Escrituração Fiscal Digital – EFD.
 
 § 4º - O disposto no § 3º aplicar-se-á também ao contribuinte estabelecido em outra unidade federada não obrigado a efetuar a Escrituração Fiscal Digital - EFD que efetuar o credenciamento voluntário para a utilização da EFD. (Parágrafo acrescentado pelo Decreto 69.338, de 30-01-2025; DOE 31-01-2025)
 
-Artigo 254 - Salvo disposição em contrário, a guia de informação será entregue no mês subseqüente ao da apuração e até os dias a seguir indicados, de acordo com o último algarismo do número de inscrição estadual do estabelecimento (Lei 6.374/89, art. 56, com alteração da Lei 10.619/00, art. 1º, XXIII; Convênio de 15-12-70 - SINIEF, arts. 80 e 81, ambos na redação do Ajuste SINIEF-1/96, cláusula primeira, II, o primeiro com alteração do Ajuste SINIEF-7/96; Ajuste SINIEF-4/93, cláusulas oitava, parágrafo único, e décima, na redação do Ajuste SINIEF-9/98):
+> ~~Artigo 254 - Salvo disposição em contrário, a guia de informação será entregue no mês subseqüente ao da apuração e até os dias a seguir indicados, de acordo com o último algarismo do número de inscrição estadual do estabelecimento (Lei 6.374/89, art. 56, com alteração da Lei 10.619/00, art. 1º, XXIII; Convênio de 15-12-70 - SINIEF, arts. 80 e 81, ambos na redação do Ajuste SINIEF-1/96, cláusula primeira, II, o primeiro com alteração do Ajuste SINIEF-7/96; Ajuste SINIEF-4/93, cláusulas oitava, parágrafo único, e décima, na redação do Ajuste SINIEF-9/98):~~ *(redação anterior)*
 
 > ~~I - finais 0 e 1 - até o dia 11;~~ *(redação anterior)*
 
@@ -9011,8 +8961,6 @@ II - estabelecido em outro Estado, signatário de acordo implementado por este E
 
 > ~~a) porta-a-porta, promovida por empresa que utilize o sistema de "marketing" direto para comercialização de seus produtos;~~ *(redação anterior)*
 
-> ~~b) em banca de jornal.~~ *(redação anterior)*
-
 > ~~§ 1º - A atribuição da responsabilidade prevista no inciso II:~~ *(redação anterior)*
 
 > ~~1 - aplica-se também na saída promovida por contribuinte de outro Estado com destino a contribuinte paulista regularmente inscrito, em relação ao pagamento do imposto incidente nas subseqüentes saídas promovidas por este e pelos seus revendedores para venda porta-a-porta;~~ *(redação anterior)*
@@ -9160,8 +9108,6 @@ III - a qualquer estabelecimento que receber mercadoria diretamente de outro est
 > ~~§ 1º - O disposto neste artigo aplica-se, também:~~ *(redação anterior)*
 
 > ~~1 - às operações com xarope ou extrato concentrado, classificados no código 2106.90.10 da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH, destinados ao preparo de refrigerante em máquina pré-mix ou post-mix;~~ *(redação anterior)*
-
-> ~~2 - a produtos de outros fabricantes, dos quais forem os estabelecimentos indicados nos incisos I a III representantes ou concessionários.~~ *(redação anterior)*
 
 § 2º - Equiparam-se a refrigerantes as bebidas hidroeletrolíticas (isotônicas) e energéticas, classificadas nas posições 2106.90 e 2202.90 da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH (Protocolo ICMS-11/91, cláusula primeira, § 2º, na redação do Protocolo ICMS-28/03). (Redação dada ao parágrafo pelo Decreto 49.115, de 10-11-2004; DOE 11-11-2004; Efeitos a partir de 11-11-2004)
 > *NOTA - V. DECISÃO NORMATIVA CAT-01/06, de 14-07-2006 (DOE 18-07-2006). Esclarece sobre Substituição Tributária para bebidas hidroeletrolíticas (isotônicas) e energéticas - Produto classificado como "Alimento para Praticante de Atividade Física" pela Portaria 222/1998 da extinta Secretaria de Vigilância Sanitária do Ministério da Saúde, atual Agência Nacional de Vigilância Sanitária - ANVISA.*
@@ -9335,8 +9281,6 @@ III - a qualquer estabelecimento que receber sorvete ou preparado para fabricaç
 > ~~a) do fabricante ou importador, ou a arrematante de mercadoria importada do exterior e apreendida;~~ *(redação anterior)*
 
 > ~~b) do distribuidor, depósito ou atacadista, ainda que tenha recebido a mercadoria com retenção antecipada do imposto;~~ *(redação anterior)*
-
-> ~~III - a qualquer estabelecimento que receber sorvete diretamente de outro Estado, em hipótese não abrangida pelo inciso anterior.~~ *(redação anterior)*
 
 > ~~§ 1º - Na hipótese do inciso III:~~ *(redação anterior)*
 
@@ -9710,12 +9654,6 @@ Artigo 305 - A base de cálculo relativa à operação da montadora ou do import
 
 > ~~Artigo 305 - A base de cálculo relativa à operação da montadora ou do importador que remeter o veículo à concessionária encarregada da sua entrega ao adquirente, localizada nas regiões adiante indicadas, será obtida pela aplicação de um dos percentuais a seguir indicados, considerada a alíquota do Imposto Sobre Produtos Industrializados - IPI - incidente na operação, sobre o valor faturado diretamente ao consumidor (Convênio ICMS-51/00, cláusula segunda, parágrafo único, com alteração dos Convênios ICMS-03/01, 94/02, 134/02, 13/03, 70/03, 34/04 e 03/09, e cláusula terceira): (Redação dada ao artigo pelo Decreto 54.401, de 01-06-2009; DOE 02-06-2009; Efeitos desde 12-12-2008)~~ *(redação anterior)*
 
-> ~~I - Norte, Nordeste, Centro Oeste e o Estado do Espírito Santo, com a alíquota do IPI de:~~ *(redação anterior)*
-
-> ~~a) 0%, 45,08%;~~ *(redação anterior)*
-
-> ~~b) 1%, 44,59%;~~ *(redação anterior)*
-
 > ~~c) 3%, 43,66%;~~ *(redação anterior)*
 
 > ~~d) 4%, 43,21%;~~ *(redação anterior)*
@@ -9757,12 +9695,6 @@ Artigo 305 - A base de cálculo relativa à operação da montadora ou do import
 > ~~v) 25%, 35,47%;~~ *(redação anterior)*
 
 > ~~w) 35%, 32,70%;~~ *(redação anterior)*
-
-> ~~II - Sul e Sudeste, com alíquota de IPI de:~~ *(redação anterior)*
-
-> ~~a) 0% e isento, 81,67%;~~ *(redação anterior)*
-
-> ~~b) 1%, 80,73%;~~ *(redação anterior)*
 
 > ~~c) 3%, 78,96%;~~ *(redação anterior)*
 
@@ -9808,10 +9740,6 @@ Artigo 305 - A base de cálculo relativa à operação da montadora ou do import
 
 > ~~Artigo 305 - A base de cálculo relativa à operação da montadora ou do importador que remeter o veículo à concessionária encarregada da sua entrega ao adquirente, localizada nas regiões adiante indicadas, será obtida pela aplicação de um dos percentuais a seguir indicados, considerada a alíquota do Imposto Sobre Produtos Industrializados - IPI - incidente na operação, sobre o valor faturado diretamente ao consumidor (Convênio ICMS-51/00, cláusula segunda, parágrafo único, com alteração dos Convênios ICMS-03/01, 94/02, 134/02, 70/03 e 34/04, e cláusula terceira): (Redação dada ao artigo pelo Decreto 48.831, de 29-07-2004; DOE 30-07-2004; Efeitos a partir de 24-06-2004)~~ *(redação anterior)*
 
-> ~~I - Norte, Nordeste, Centro Oeste e o Estado do Espírito Santo, com a alíquota do IPI de:~~ *(redação anterior)*
-
-> ~~a) 0%, 45,08%;~~ *(redação anterior)*
-
 > ~~b) 5%, 42,75%;~~ *(redação anterior)*
 
 > ~~c) 6%, 43,21%;~~ *(redação anterior)*
@@ -9843,10 +9771,6 @@ Artigo 305 - A base de cálculo relativa à operação da montadora ou do import
 > ~~q) 25%, 35,47%;~~ *(redação anterior)*
 
 > ~~r) 35%, 32,70%.~~ *(redação anterior)*
-
-> ~~II - Sul e Sudeste, com alíquota de IPI de:~~ *(redação anterior)*
-
-> ~~a) 0% e isento, 81,67%;~~ *(redação anterior)*
 
 > ~~b) 5%, 77,25%;~~ *(redação anterior)*
 
@@ -9882,16 +9806,6 @@ Artigo 305 - A base de cálculo relativa à operação da montadora ou do import
 
 > ~~Artigo 305 - A base de cálculo relativa à operação da montadora ou do importador que remeter o veículo à concessionária encarregada da sua entrega ao adquirente, localizada nas regiões adiante indicadas, será obtida pela aplicação de um dos percentuais a seguir indicados, considerada a alíquota do Imposto Sobre Produtos Industrializados - IPI - incidente na operação, sobre o valor faturado diretamente ao consumidor (Convênio ICMS-51/00, cláusulas segunda, parágrafo único, com alteração dos Convênios ICMS-03/01, 94/02, 134/02 e 70/03, e terceira): (Redação dada ao "caput" do art. 305 pelo inciso IV do art. 1º do Decreto 48.294 de 02-12-2003; DOE 03-12-2003; efeitos a partir de 19-08-2003)~~ *(redação anterior)*
 
-> ~~I - Norte, Nordeste, Centro Oeste e o Estado do Espírito Santo, com a alíquota do IPI de:~~ *(redação anterior)*
-
-> ~~a) 0%, 45,08%;~~ *(redação anterior)*
-
-> ~~b) 5%, 42,75%;~~ *(redação anterior)*
-
-> ~~c) 6%, 43,21%;~~ *(redação anterior)*
-
-> ~~d) 7%, 42,78%;~~ *(redação anterior)*
-
 > ~~e) 9%, 41,94%;~~ *(redação anterior)*
 
 > ~~f) 10%, 41,56%;~~ *(redação anterior)*
@@ -9915,14 +9829,6 @@ Artigo 305 - A base de cálculo relativa à operação da montadora ou do import
 > ~~p) 35%, 32,70%.~~ *(redação anterior)*
 
 > ~~II - Sul e Sudeste, com alíquota do IPI de:~~ *(redação anterior)*
-
-> ~~a) 0% e isento, 81,67%;~~ *(redação anterior)*
-
-> ~~b) 5%, 77,25%;~~ *(redação anterior)*
-
-> ~~c) 6%, 78,01%;~~ *(redação anterior)*
-
-> ~~d) 7%, 77,19%;~~ *(redação anterior)*
 
 > ~~e) 9%, 75,60%;~~ *(redação anterior)*
 
@@ -9950,10 +9856,6 @@ Artigo 305 - A base de cálculo relativa à operação da montadora ou do import
 
 > ~~I – Norte, Nordeste, Centro Oeste e o Estado do Espírito Santo, com a alíquota do IPI de:~~ *(redação anterior)*
 
-> ~~a) 0%, 45,08%;~~ *(redação anterior)*
-
-> ~~b) 5%, 42,75%;~~ *(redação anterior)*
-
 > ~~c) 9%, 41,94%;~~ *(redação anterior)*
 
 > ~~d) 10%, 41,56%;~~ *(redação anterior)*
@@ -9977,10 +9879,6 @@ Artigo 305 - A base de cálculo relativa à operação da montadora ou do import
 > ~~l) 35%, 32,25%;~~ *(redação anterior)*
 
 > ~~II – Sul e Sudeste, com alíquota do IPI de:~~ *(redação anterior)*
-
-> ~~a) 0% e isento, 81,67%;~~ *(redação anterior)*
-
-> ~~b) 5%, 77,25%;~~ *(redação anterior)*
 
 > ~~c) 9%, 75,60%;~~ *(redação anterior)*
 
@@ -10006,12 +9904,6 @@ Artigo 305 - A base de cálculo relativa à operação da montadora ou do import
 
 > ~~Artigo 305 - A base de cálculo relativa à operação da montadora ou do importador que remeter o veículo à concessionária encarregada da sua entrega ao adquirente, localizada nas regiões adiante indicadas, será obtida pela aplicação de um dos percentuais a seguir indicados, considerada a alíquota do Imposto Sobre Produtos Industrializados - IPI - incidente na operação, sobre o valor faturado diretamente ao consumidor (Convênio ICMS-51/00, cláusulas segunda, parágrafo único, com alteração do Convênio ICMS-03/01, e terceira): (Redação dada ao artigo 305 pelo inciso VIII do art. 1º do Decreto 45.824 de 25/05/01; DOE 26/05/01; efeitos a partir de 16/04/01)~~ *(redação anterior)*
 
-> ~~I - Norte, Nordeste, Centro Oeste e o Estado do Espírito Santo, com a alíquota do IPI de:~~ *(redação anterior)*
-
-> ~~a) 0%, 45,08%;~~ *(redação anterior)*
-
-> ~~b) 5%, 42,75%;~~ *(redação anterior)*
-
 > ~~c) 10%, 41,56%;~~ *(redação anterior)*
 
 > ~~d) 15%, 37,86%;~~ *(redação anterior)*
@@ -10021,12 +9913,6 @@ Artigo 305 - A base de cálculo relativa à operação da montadora ou do import
 > ~~f) 25%, 35,47%;~~ *(redação anterior)*
 
 > ~~g) 35%, 32,25%;~~ *(redação anterior)*
-
-> ~~II - Sul e Sudeste, com alíquota do IPI de:~~ *(redação anterior)*
-
-> ~~a) 0% e isento, 81,67%;~~ *(redação anterior)*
-
-> ~~b) 5%, 77,25%;~~ *(redação anterior)*
 
 > ~~c) 10%, 74,83%;~~ *(redação anterior)*
 
@@ -10052,25 +9938,11 @@ Artigo 305 - A base de cálculo relativa à operação da montadora ou do import
 
 > ~~Artigo 305 - A base de cálculo relativa à operação da montadora ou do importador que remeter o veículo à concessionária encarregada da sua entrega ao adquirente, localizada nas regiões adiante indicadas, será obtida pela aplicação de um dos percentuais a seguir indicados, considerada a alíquota do Imposto Sobre Produtos Industrializados - IPI - incidente na operação, sobre o valor faturado diretamente ao consumidor (Convênio ICMS-51/00, cláusulas segunda, § 1º, e terceira):~~ *(redação anterior)*
 
-> ~~I - Norte, Nordeste, Centro Oeste e o Estado do Espírito Santo, com a alíquota do IPI de:~~ *(redação anterior)*
-
-> ~~a) 0%, 45,08%;~~ *(redação anterior)*
-
-> ~~b) 5%, 42,75%;~~ *(redação anterior)*
-
-> ~~c) 10%, 41,56%;~~ *(redação anterior)*
-
 > ~~d) 20%, 36,83%;~~ *(redação anterior)*
 
 > ~~e) 25%, 35,47%;~~ *(redação anterior)*
 
-> ~~II - Sul e Sudeste, com alíquota do IPI de:~~ *(redação anterior)*
-
 > ~~a) 0%, 81,67%;~~ *(redação anterior)*
-
-> ~~b) 5%, 77,25%;~~ *(redação anterior)*
-
-> ~~c) 10%, 74,83%;~~ *(redação anterior)*
 
 > ~~d) 20%, 66,42%;~~ *(redação anterior)*
 
@@ -11084,44 +10956,6 @@ Artigo 313-M - Revogado pelo Decreto 61.983, de 24-05-2016; DOE 25-05-2016; Efei
 
 > ~~Artigo 313-M - Na saída das mercadorias arroladas no § 1° com destino a estabelecimento localizado em território paulista, fica atribuída a responsabilidade pela retenção e pelo pagamento do imposto incidente nas saídas subseqüentes (Lei 6.374/89, arts. 8°, XXXII e § 8°, 1, e 60, I):~~ *(redação anterior)*
 
-> ~~I - a estabelecimento de fabricante ou de importador ou a arrematante de mercadoria importada do exterior e apreendida, localizado neste Estado;~~ *(redação anterior)*
-
-> ~~II - a qualquer estabelecimento localizado em território paulista que receber mercadoria referida neste artigo diretamente de outro Estado sem a retenção antecipada do imposto.~~ *(redação anterior)*
-
-> ~~§ 1° - O disposto neste artigo aplica-se exclusivamente às mercadorias adiante indicadas, classificadas nas seguintes posições, subposições ou códigos da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH:~~ *(redação anterior)*
-
-> ~~1 - fitas magnéticas de largura não superior a 4mm, em cassetes, 8523.29.21;~~ *(redação anterior)*
-
-> ~~2 - fitas magnéticas de largura superior a 4mm mas inferior ou igual a 6,5mm, 8523.29.22;~~ *(redação anterior)*
-
-> ~~3 - fitas magnéticas de largura superior a 6,5mm mas inferior ou igual a 50,8mm (2”), em rolos ou carretéis, 8523.29.23;~~ *(redação anterior)*
-
-> ~~4 - fitas magnéticas de largura superior a 6,5mm, em cassetes para gravação de vídeo, 8523.29.24;~~ *(redação anterior)*
-
-> ~~5 - outras fitas magnéticas não gravadas, 8523.29.29;~~ *(redação anterior)*
-
-> ~~6 - fitas magnéticas para reprodução de fenômenos diferentes do som ou da imagem, 8523.29.31;~~ *(redação anterior)*
-
-> ~~7 - fitas magnéticas de largura não superior a 4mm, em cartuchos ou cassetes, exceto as do subitem 8523.29.31, 8523.29.32;~~ *(redação anterior)*
-
-> ~~8 - fitas magnéticas de largura superior a 6,5mm - exceto as do subitem 8523.29.31 -, 8523.29.33;~~ *(redação anterior)*
-
-> ~~9 - outras fitas magnéticas gravadas, 8523.29.39;~~ *(redação anterior)*
-
-> ~~10 - outros suportes magnéticos para reprodução ou gravação de som e imagem, 8523.29.90;~~ *(redação anterior)*
-
-> ~~11 - discos para sistema de leitura por raios “laser” com possibilidade de serem gravados uma única vez, 8523.40.11;~~ *(redação anterior)*
-
-> ~~12 - outros suportes ópticos para gravação de som e imagem, 8523.40.19;~~ *(redação anterior)*
-
-> ~~13 - outros suportes ópticos para reprodução apenas do som, 8523.40.21;~~ *(redação anterior)*
-
-> ~~14 - outros suportes ópticos para reprodução de fenômenos diferentes do som ou da imagem, 8523.40.22;~~ *(redação anterior)*
-
-> ~~15 - outros suportes ópticos para reprodução de som e imagem, 8523.40.29;~~ *(redação anterior)*
-
-> ~~16 - discos fonográficos, 8523.80.00.~~ *(redação anterior)*
-
 > ~~Parágrafo único - Na hipótese do inciso II:~~ *(redação anterior)*
 
 > ~~1 - o imposto incidente na operação própria e nas subseqüentes será pago no período de apuração em que tiver ocorrido a entrada da mercadoria no estabelecimento, com observância do disposto no artigo 277;~~ *(redação anterior)*
@@ -11617,117 +11451,15 @@ ou 84.08 (excluídas as da posição 8409.10.00 - para motores da aviação) - 8
 
 > ~~III - a qualquer estabelecimento localizado em território paulista que receber mercadoria referida neste artigo diretamente de outro Estado sem a retenção antecipada do imposto.~~ *(redação anterior)*
 
-> ~~§ 1° - O disposto neste artigo aplica-se exclusivamente às mercadorias adiante indicadas, classificadas nas seguintes posições, subposições ou códigos da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH:~~ *(redação anterior)*
-
-> ~~1 - catalizadores em colméia cerâmica ou metálica para conversão catalítica de gases de escape de veículos - 3815.12.10 ou 3815.12.90;~~ *(redação anterior)*
-
-> ~~2 - tubos e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plásticos, para uso automotivo - 39.17;~~ *(redação anterior)*
-
-> ~~3 - protetores de caçamba de uso automotivo - 3918.10.00;~~ *(redação anterior)*
-
-> ~~4 - reservatórios de óleo para uso automotivo - 3923.30.00;~~ *(redação anterior)*
-
-> ~~5 - frisos, decalques, molduras e acabamentos para uso automotivo - 3926.30.00;~~ *(redação anterior)*
-
-> ~~6 - partes de veículos automóveis ou tratores e de máquinas ou aparelhos, não domésticos, dos Capítulos 84, 85 ou 90 - 4016.10.10;~~ *(redação anterior)*
-
-> ~~7 - tapetes próprios para automóveis, ônibus ou caminhões; outros tapetes e revestimentos para pavimentos (pisos), de matérias têxteis, mesmo confeccionados, para uso automotivo - 4016.99.90 ou 5705.00.00;~~ *(redação anterior)*
-
-> ~~8 - tecidos impregnados, revestidos, recobertos ou estratificados, com plástico, exceto os da posição 59.02, para uso automotivo - 5903.90.00;~~ *(redação anterior)*
-
-> ~~9 - encerados e toldos para uso automotivo - 6306.1;~~ *(redação anterior)*
-
-> ~~10 - capacetes e artefatos de uso semelhante, de proteção, para uso em motocicletas, incluídos ciclomotores - 6506.10.00;~~ *(redação anterior)*
-
-> ~~11 - guarnições de fricção (por exemplo, placas, rolos, tiras, segmentos, discos, anéis, pastilhas), não montadas, para freios, embreagens ou qualquer outro mecanismo de fricção, à base de amianto, de outras substâncias minerais ou de celulose, mesmo combinadas com têxteis ou outras matérias, para uso automotivo - 68.13;~~ *(redação anterior)*
-
-> ~~12 - vidros de dimensões e formatos que permitam aplicação automotiva - 7007.11.00 ou 7007.21.00;~~ *(redação anterior)*
-
-> ~~13 - espelhos retrovisores para veículos - 7009.10.00;~~ *(redação anterior)*
-
-> ~~14 - lentes de faróis, lanternas e outros utensílios - 7014.00.00;~~ *(redação anterior)*
-
-> ~~15 - cilindro de aço para GNV (gás natural veicular) - 7311.00.00;~~ *(redação anterior)*
-
-> ~~16 - molas e folhas de molas, de ferro ou aço, para uso automotivo - 73.20;~~ *(redação anterior)*
-
 > ~~17 - obras moldadas, de ferro fundido, ferro ou aço, para uso automotivo - 73.25, exceto 7325.91.00 18 - Fechaduras e partes de fechaduras para uso automotivo - 8301.20 ou 8301.60;~~ *(redação anterior)*
-
-> ~~19 - chaves apresentadas isoladamente, para uso automotivo - 8301.70;~~ *(redação anterior)*
-
-> ~~20 - outras guarnições, ferragens e artigos semelhantes de metais comuns, para uso automotivo - 8302.30.00;~~ *(redação anterior)*
-
-> ~~21 - triângulo de segurança - 8310.00;~~ *(redação anterior)*
-
-> ~~22 - motores de pistão alternativo dos tipos utilizados para propulsão de veículos do Capítulo 87 - 8407.3;~~ *(redação anterior)*
-
-> ~~23 - motores dos tipos utilizados para propulsão de veículos do Capítulo 87 - 8408.20;~~ *(redação anterior)*
 
 > ~~24 - partes reconhecíveis como exclusiva ou principalmente destinadas aos motores das posições 84.07 ou 84.08 (excluídas as da posição 8409.10.00 - para motores da aviação) - 84.09;~~ *(redação anterior)*
 
-> ~~25 - bombas para combustíveis, lubrificantes ou líquidos de arrefecimento, próprias para motores de ignição por centelha ou por compressão - 84.13.30;~~ *(redação anterior)*
-
-> ~~26 - turbocompressores de ar para uso automotivo - 8414.80.2;~~ *(redação anterior)*
-
-> ~~27 - partes das bombas e turbocompressores dos itens 25 e 26 - 8414.90.39;~~ *(redação anterior)*
-
-> ~~28 - máquinas e aparelhos de ar condicionado para uso automotivo - 8415.20;~~ *(redação anterior)*
-
-> ~~29 - aparelhos para filtrar óleos minerais nos motores de ignição por centelha ou por compressão - 8421.23.00;~~ *(redação anterior)*
-
-> ~~30 - filtros de entrada de ar para motores de ignição por centelha ou por compressão - 8421.31.00;~~ *(redação anterior)*
-
-> ~~31 - depuradores por conversão catalítica de gases de escape de veículos - 8421.39.20;~~ *(redação anterior)*
-
-> ~~32 - macacos para uso automotivo - 8425.42.00;~~ *(redação anterior)*
-
-> ~~33 - válvulas redutoras de pressão, para fins automotivos - 8481.10.00;~~ *(redação anterior)*
-
-> ~~34 - válvulas para transmissão óleo-hidráulicas ou pneumáticas, para fins automotivos - 8481.20.90;~~ *(redação anterior)*
-
-> ~~35 - válvulas solenóides, para fins automotivos - 8481.80.92;~~ *(redação anterior)*
-
 > ~~36 - árvores de transmissão (incluídas as árvores de "cames" e virabrequins) e manivelas; mancais e "bronzes"; engrenagens e rodas de fricção; eixos de esferas ou de roletes; redutores, multiplicadores, caixas de transmissão e variadores de velocidade, incluídos os conversores de torque; volantes e polias, incluídas as polias para cadernais; embreagens e dispositivos de acoplamento, incluídas as juntas de articulação, para uso automotivo - 84.83;~~ *(redação anterior)*
-
-> ~~37 - acoplamentos, embreagens, variadores de velocidade e freios, eletromagnéticos - 8505.20;~~ *(redação anterior)*
-
-> ~~38 - acumuladores elétricos de chumbo, do tipo utilizado para o arranque dos motores de pistão - 8507.10.00;~~ *(redação anterior)*
-
-> ~~39 - aparelhos e dispositivos elétricos de ignição ou de arranque para motores de ignição por centelha ou por compressão (por exemplo, magnetos, dínamosmagnetos, bobinas de ignição, velas de ignição ou de aquecimento, motores de arranque); geradores (dínamos e alternadores, por exemplo) e conjuntores-disjuntores utilizados com estes motores - 85.11;~~ *(redação anterior)*
-
-> ~~40 - aparelhos elétricos de iluminação ou de sinalização (exceto os da posição 85.39), limpadores de pára-brisas, degeladores e desembaçadores (desembaciadores) elétricos, para uso automotivo - 8512.20 ou 8512.40 ou 8512.90;~~ *(redação anterior)*
 
 > ~~41 - telefones móveis, para uso automotivo -8517.12.13;~~ *(redação anterior)*
 
-> ~~42 - alto-falantes, amplificadores elétricos de audiofreqüência e partes, para uso automotivo - 85.18;~~ *(redação anterior)*
-
-> ~~43 - aparelhos de reprodução de som, para uso automotivo - 85.19.81.90;~~ *(redação anterior)*
-
-> ~~44 - aparelhos transmissores (emissores) de radiotelefonia ou radiotelegrafia (rádio receptor/transmissor) para uso automotivo - 8525.10.10;~~ *(redação anterior)*
-
-> ~~45 - aparelhos receptores de radiodifusão que só funcionam com fonte externa de energia, para uso automotivo - 8527.2;~~ *(redação anterior)*
-
-> ~~46 - antenas para uso automotivo - 8529.10.90;~~ *(redação anterior)*
-
-> ~~47 - selecionadores e interruptores não automáticos, para uso automotivo - 8535.30.11;~~ *(redação anterior)*
-
-> ~~48 - fusíveis e corta-circuitos de fusíveis, para uso automotivo - 8536.10.00;~~ *(redação anterior)*
-
-> ~~49 - disjuntores, para uso automotivo - 8536.20.00;~~ *(redação anterior)*
-
-> ~~50 - relés, para uso automotivo - 8536.4;~~ *(redação anterior)*
-
 > ~~51 - partes reconhecíveis como exclusivas ou principalmente destinados aos aparelhos dos itens 47, 48, 49 e 50 - 8538;~~ *(redação anterior)*
-
-> ~~52 - interruptores, seccionadores e comutadores, para uso automotivo - 8536.50.90;~~ *(redação anterior)*
-
-> ~~53 - partes reconhecíveis como exclusivas ou principalmente destinados aos aparelhos das posições 8535, 8536.50.90, para uso automotivo - 8538;~~ *(redação anterior)*
-
-> ~~54 - faróis e projetores, em unidades seladas, para uso automotivo - 8539.10;~~ *(redação anterior)*
-
-> ~~55 - lâmpadas e tubos de incandescência, exceto de raios ultravioleta ou infravermelhos, para uso automotivo - 8539.2;~~ *(redação anterior)*
-
-> ~~56 - jogos de fios para velas de ignição e outros jogos de fios para uso automotivo - 8544.30.00;~~ *(redação anterior)*
 
 > ~~57 - chassis com motor para os veículos automóveis das posições 87.01 a 87.05.-8706.00;~~ *(redação anterior)*
 
@@ -11759,8 +11491,6 @@ ou 84.08 (excluídas as da posição 8409.10.00 - para motores da aviação) - 8
 
 > ~~§ 2° - Na hipótese do inciso III:~~ *(redação anterior)*
 
-> ~~1 - o imposto incidente na operação própria e nas subseqüentes será pago no período de apuração em que tiver ocorrido a entrada da mercadoria no estabelecimento, com observância do disposto no artigo 277;~~ *(redação anterior)*
-
 > ~~2 - na saída da mercadoria do estabelecimento será emitido documento fiscal nos termos do artigo 274 e escriturado o livro Registro de Saídas na forma do artigo 278;~~ *(redação anterior)*
 
 > ~~3 - no tocante ao imposto pago de acordo com o item 1, aplicar-se-á o disposto no inciso VI do artigo 63 e no artigo 269.~~ *(redação anterior)*
@@ -11771,11 +11501,7 @@ ou 84.08 (excluídas as da posição 8409.10.00 - para motores da aviação) - 8
 
 > ~~Artigo 313-O - Na saída das mercadorias arroladas no § 1° com destino a estabelecimento localizado em território paulista, fica atribuída a responsabilidade pela retenção e pelo pagamento do imposto incidente nas saídas subseqüentes (Lei 6.374/89, arts. 8°, XXXIV, e 60, I):~~ *(redação anterior)*
 
-> ~~I - a estabelecimento de fabricante ou de importador ou a arrematante de mercadoria importada do exterior e apreendida, localizado neste Estado;~~ *(redação anterior)*
-
 > ~~II - a qualquer estabelecimento localizado em território paulista que receber mercadoria referida neste artigo diretamente de outro Estado sem a retenção antecipada do imposto.~~ *(redação anterior)*
-
-> ~~§ 1° - O disposto neste artigo aplica-se exclusivamente às mercadorias adiante indicadas, classificadas nas seguintes posições, subposições ou códigos da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH:~~ *(redação anterior)*
 
 > ~~1 - monofilamentos de polímeros de cloreto de vinila, 3916.20.0;~~ *(redação anterior)*
 
@@ -11916,12 +11642,6 @@ ou 84.08 (excluídas as da posição 8409.10.00 - para motores da aviação) - 8
 > ~~70 - contadores eletrônicos do tipo dos utilizados em veículos automóveis, 9032.89.2.~~ *(redação anterior)*
 
 > ~~§ 2° - Na hipótese do inciso II:~~ *(redação anterior)*
-
-> ~~1 - o imposto incidente na operação própria e nas subseqüentes será pago no período de apuração em que tiver ocorrido a entrada da mercadoria no estabelecimento, com observância do disposto no artigo 277;~~ *(redação anterior)*
-
-> ~~2 - na saída da mercadoria do estabelecimento será emitido documento fiscal nos termos do artigo 274 e escriturado o livro Registro de Saídas na forma do artigo 278;~~ *(redação anterior)*
-
-> ~~3 - no tocante ao imposto pago de acordo com o item 1, aplicar-se-á o disposto no inciso VI do artigo 63 e no artigo 269.~~ *(redação anterior)*
 
 Artigo 313-P - Para determinação da base de cálculo, em caso de inexistência do preço final a consumidor, único ou máximo, autorizado ou fixado por autoridade competente, ou do preço final a consumidor sugerido pelo fabricante ou importador, aprovado e divulgado pela Secretaria da Fazenda, o percentual de margem de valor agregado previsto no artigo 41 será o Índice de Valor Adicionado Setorial - IVA-ST, divulgado pela Secretaria da Fazenda com base nas informações prestadas pelos contribuintes (Lei 6.374/89, arts. 28 e 28-A, na redação da Lei 12.681/07, art. 1°, II e III, e arts. 28-B e 28-C, acrescentados pela Lei 12.681/07, art. 2°, II e III).
 > *NOTA - V. DECISÃO NORMATIVA 05/09, de 09-04-2009 (DOE 10-04-2009). ICMS - Substituição tributária - Saídas internas, de estabelecimento fabricante, de produtos arrolados no § 1° do artigo 313-O do RICMS/2000, que tenham mais de uma finalidade e possam ser integrados em veículo automotor.*
@@ -14615,7 +14335,7 @@ Artigo 327-J - O estabelecimento localizado neste Estado, cujas operações resu
 § 2º - Na hipótese de que trata o item 3 do § 1º, o estabelecimento fornecedor deverá aderir expressamente ao regime especial. (Redação dada ao parágrafo pelo Decreto 63.096, de 22-12-2017; DOE 23-12-2017)
 > *NOTA - V. COMUNICADO CAT-01/18, de 23-01-2018 (DOE 24-01-2018). Esclarece sobre a incorporação das alterações promovidas pelo Decreto 63.096/17 aos regimes especiais concedidos a estabelecimentos localizados neste Estado que realizem operações com autopeças, implementos agrícolas e produtos de perfumaria e de higiene pessoal.*
 
-§ 2º - Na hipótese de que trata o item 3 do § 1º, o estabelecimento fabricante deverá aderir expressamente ao regime especial.
+> ~~§ 2º - Na hipótese de que trata o item 3 do § 1º, o estabelecimento fabricante deverá aderir expressamente ao regime especial.~~ *(redação anterior)*
 
 § 2º-A – O disposto no § 1º poderá ser estendido a outras mercadorias além das indicadas no referido parágrafo, por meio de resolução do Secretário da Fazenda. (Parágrafo acrescentado pelo Decreto 62.550, de 02-05-2017; DOE 03-05-2017)
 
@@ -17203,15 +16923,7 @@ Artigo 400-H - O lançamento do imposto incidente na saída interna de mercadori
 
 > ~~§ 1º - O disposto neste artigo aplica-se às mercadorias utilizadas como insumos na fabricação dos produtos a seguir relacionados, classificados nos códigos da Nomenclatura Comum do MERCOSUL - NCM:~~ *(redação anterior)*
 
-> ~~1 - aerogeradores para conversão de energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos, 8412.80.00;~~ *(redação anterior)*
-
-> ~~2 - aerogeradores de energia eólica, 8502.31.00;~~ *(redação anterior)*
-
 > ~~3 - torre para suporte de gerador de energia eólica, 7308.20.00 e 9406.00.99.~~ *(redação anterior)*
-
-> ~~§ 2º - O disposto neste artigo fica condicionado a que:~~ *(redação anterior)*
-
-> ~~1 - seja concedido regime especial ao estabelecimento fabricante dos produtos relacionados no § 1º, nos termos de disciplina estabelecida pela Secretaria da Fazenda;~~ *(redação anterior)*
 
 > ~~2 - haja expressa adesão do estabelecimento fornecedor da mercadoria utilizada como insumo na fabricação dos referidos produtos ao regime especial concedido conforme indicado no item 1.~~ *(redação anterior)*
 
@@ -17865,10 +17577,6 @@ Artigo 413 - Na operação com combustível líqüido ou gasoso, derivado de pet
 
 > ~~Artigo 413 - Na operação com combustível líqüido ou gasoso, derivado de petróleo, promovida por Transportador Revendedor Retalhista - TRR, distribuidor de combustíveis, como tal definido e autorizado por órgão federal competente, ou importador, estabelecido em outro Estado, que, tendo recebido o produto com imposto retido na origem, destiná-lo ao território paulista, ainda que para uso ou consumo final, o repasse do imposto devido a este Estado será feito pela refinaria de petróleo ou suas bases, nos termos de disciplina complementar prevista em convênio específico firmado entre os Estados signatários, arrolados na Tabela V do Anexo VI (Convênio ICMS-3/99, cláusulas primeira, § 2º, sétima à décima primeira, décima terceira à vigésima e vigésima segunda, §§ 2º e 3º, este na redação do Convênio ICMS-21/00, cláusula primeira, II).~~ *(redação anterior)*
 
-> ~~§ 1º - Nos termos da disciplina mencionada no "caput", será observada:~~ *(redação anterior)*
-
-> ~~1 - a forma como a refinaria de petróleo ou suas bases farão o cálculo do imposto devido a este Estado e o correspondente repasse;~~ *(redação anterior)*
-
 > ~~2 - a forma como o estabelecimento do distribuidor de combustíveis e o importador deverão entregar à refinaria de petróleo ou suas bases as informações relativas às suas operações realizadas em território paulista, bem como às do TRR adquirente de seus produtos;~~ *(redação anterior)*
 
 > ~~3 - a forma como o TRR deverá entregar ao estabelecimento do distribuidor de combustíveis ou ao importador as informações relativas às suas operações realizadas em território paulista.~~ *(redação anterior)*
@@ -17941,8 +17649,6 @@ b) será feito pelo estabelecimento refinador de petróleo ou suas bases, median
 
 > ~~Artigo 414 - Na operação com combustível líqüido ou gasoso, derivado de petróleo, promovida por Transportador Revendedor Retalhista - TRR, por estabelecimento do distribuidor de combustíveis, como tal definido e autorizado por órgão federal competente, ou por importador, estabelecido neste Estado, que, tendo recebido o produto com imposto retido, destiná-lo ao território de outro Estado, ainda que para uso ou consumo final, o contribuinte remetente terá direito ao ressarcimento do imposto pago a este Estado, tanto daquele pago em razão da aquisição, como do retido antecipadamente (Convênio ICMS-3/99, cláusulas primeira, § 2º, sétima à décima primeira, décima terceira à vigésima e vigésima segunda, §§ 2º e 3º, este na redação do Convênio ICMS-21/00, cláusula primeira, II).~~ *(redação anterior)*
 
-> ~~§ 1º - O ressarcimento referido neste artigo:~~ *(redação anterior)*
-
 > ~~1 - limitar-se-á à diferença entre o imposto cobrado pela operação própria e por substituição tributária na operação originária e o imposto devido à unidade federada de destino da mercadoria, caso este último seja de valor inferior;~~ *(redação anterior)*
 
 > ~~2 - será feito pelo contribuinte a seguir indicado, mediante a emissão, pelo interessado, de Nota Fiscal de Ressarcimento, observada a disciplina estabelecida pela Secretaria da Fazenda, à vista das informações das operações interestaduais realizadas, fornecidas na forma da disciplina prevista em convênio específico firmado entre os Estados signatários, arrolados na Tabela V do Anexo VI: (Redação dada ao item 2 pelo inciso VII do artigo 1° do Decreto 45.644 de 26/01/2001; DOE 27/01/2001; efeitos a partir de 27/01/2001)~~ *(redação anterior)*
@@ -17953,17 +17659,9 @@ b) será feito pelo estabelecimento refinador de petróleo ou suas bases, median
 
 > ~~2 - será feito pelo contribuinte a seguir indicado, mediante a emissão, pelo interessado, da Nota Fiscal de Ressarcimento a que se refere o inciso II do artigo 270, à vista das informações das operações interestaduais realizadas, fornecidas na forma da disciplina prevista em convênio específico firmado entre os Estados signatários, arrolados na Tabela V do Anexo VI:~~ *(redação anterior)*
 
-> ~~a) estabelecimento do distribuidor de combustíveis ou importador, tratando-se de operações realizadas por TRR;~~ *(redação anterior)*
-
-> ~~b) estabelecimento refinador de petróleo ou suas bases, tratando-se de operações realizadas por estabelecimento de distribuidor de combustíveis ou por importador.~~ *(redação anterior)*
-
 > ~~§ 2º - O estabelecimento refinador de petróleo ou suas bases escriturarão a Nota Fiscal a que se refere o item 2 do parágrafo anterior no período de apuração em que for efetuado o ressarcimento ali previsto, mediante lançamento no Livro Registro de Apuração do ICMS no campo "Outros Créditos", com a expressão "Ressarcimento relativo a operações interestaduais com combustíveis", nos termos do artigo 281. (Redação dada ao § 2º pelo inciso VII do artigo 1° do Decreto 45.644 de 26/01/2001; DOE 27/01/2001; efeitos a partir de 01/01/2001)~~ *(redação anterior)*
 
 > ~~§ 2º - O estabelecimento refinador de petróleo ou suas bases, à vista das informações fornecidas pelo estabelecimento do distribuidor de combustíveis ou pelo importador, verificarão se o valor do imposto a ser recolhido para o Estado de destino é inferior ao imposto pago a este Estado, hipótese em que deduzirão o valor que corresponder à diferença do recolhimento seguinte que tiverem que fazer a este Estado, mediante lançamento a crédito no livro Registro de Apuração do ICMS, na forma do artigo 281.~~ *(redação anterior)*
-
-> ~~§ 3º - O disposto neste artigo aplica-se ainda que o combustível tenha sido recebido de outro Estado.~~ *(redação anterior)*
-
-> ~~§ 4º - Na hipótese deste artigo, sendo o remetente pessoa não inscrita no Cadastro de Contribuintes do ICMS do Estado destinatário, hipótese em que a operação deverá estar acompanhada pela Guia Nacional de Recolhimento de Tributos Estaduais - GNRE - em favor daquele Estado, a devolução do imposto pago em decorrência da aquisição do produto e do retido antecipadamente por substituição deverá ser requerida ao Estado de destino da mercadoria, na forma de sua legislação.~~ *(redação anterior)*
 
 Artigo 415 - Em relação às operações interestaduais que promover com combustíveis derivados de petróleo, cujo imposto tenha sido retido anteriormente, o contribuinte a seguir indicado deverá (Convênio ICMS-3/99, cláusulas nona, décima, décima-A e vigésima quarta, a última na redação do Convênio ICMS- 59/02, cláusula primeira, VIII, e todas com alteração do Convênio ICMS-122/02, cláusula primeira): (Redação dada ao artigo pelo Decreto 48.475 de 28-01-04; DOE 29-01-04; efeitos a partir de 29-01-04)
 
@@ -18058,23 +17756,17 @@ c) entregar as informações relativas a essa operações, juntamente com as rec
 
 > ~~a) indicar no campo " Informações Complementares" da Nota Fiscal a base de cálculo utilizada para a substituição tributária na unidade federada de origem, a expressão " ICMS a ser repassado nos termos da cláusula primeira do Convênio ICMS 03/99 - R$ ..........." e, se for o caso, a expressão "Valor a Complementar - R$..........." ;~~ *(redação anterior)*
 
-> ~~b) registrar os dados relativos a cada operação com a utilização do programa aprovado pela COTEPE/ICMS, nos termos de disciplina complementar prevista em convênio específico firmado entre os Estados signatários, arrolados na Tabela V do Anexo VI;~~ *(redação anterior)*
-
 > ~~c) entregar as informações relativas a essa operações, na forma e prazos estabelecidos no convênio referido na alínea anterior: à unidade federada de origem da mercadoria, à unidade federada de destino da mercadoria e ao estabelecimento do distribuidor de combustíveis, que forneceu, com imposto retido, a mercadoria revendida;~~ *(redação anterior)*
 
 > ~~II - o Distribuidor de Combustíveis, como definido e autorizado por órgão federal competente:~~ *(redação anterior)*
 
 > ~~a) indicar no campo "Informações Complementares" da Nota Fiscal a base de cálculo utilizada para a substituição tributária na unidade federada de origem, a expressão "ICMS a ser repassado nos termos da cláusula primeira do Convênio ICMS 03/99 - R$ ..........." e, se for o caso, a expressão "Valor a Complementar - R$..........." ;~~ *(redação anterior)*
 
-> ~~b) registrar os dados relativos a cada operação com a utilização do programa aprovado pela COTEPE/ICMS, nos termos de disciplina complementar prevista em convênio específico firmado entre os Estados signatários, arrolados na Tabela V do Anexo VI;~~ *(redação anterior)*
-
 > ~~c) entregar as informações relativas a essa operações, juntamente com as recebidas de TRR, quando houver, na forma e prazos estabelecidos no convênio referido na alínea anterior: à unidade federada de origem da mercadoria, à unidade federada de destino da mercadoria e ao estabelecimento do contribuinte que forneceu, com imposto retido, a mercadoria revendida;~~ *(redação anterior)*
 
 > ~~III - o importador:~~ *(redação anterior)*
 
 > ~~a) indicar no campo " Informações Complementares" da Nota Fiscal a base de cálculo utilizada para a substituição tributária na unidade federada de origem, a expressão " ICMS a ser repassado nos termos da cláusula primeira do Convênio ICMS 03/99 - R$ ..........." e, se for o caso, a expressão "Valor a Complementar - R$..........." ;~~ *(redação anterior)*
-
-> ~~b) registrar os dados relativos a cada operação com a utilização do programa aprovado pela COTEPE/ICMS, nos termos de disciplina complementar prevista em convênio específico firmado entre os Estados signatários, arrolados na Tabela V do Anexo VI;~~ *(redação anterior)*
 
 > ~~c) entregar as informações relativas a essas operações, juntamente com as recebidas de TRR e de distribuidoras de combustíveis, quando houver, na forma e prazos estabelecidos no convênio referido na alínea anterior: à unidade federada de origem da mercadoria, acompanhadas da cópia do documento comprobatório do pagamento do ICMS, à unidade federada de destino da mercadoria e à refinaria de petróleo ou suas bases, responsável pelo repasse do imposto retido a que se refere o "caput".~~ *(redação anterior)*
 
@@ -18291,8 +17983,6 @@ b) das Contribuições para o Programa de Integração Social - PIS, para o Prog
 
 > ~~d) em relação aos demais produtos, o previsto nas alíneas "e", "f" e "g" do item 1 para as operações interestaduais, conforme o caso;~~ *(redação anterior)*
 
-> ~~4 - na operação que promover a entrada em território paulista de combustível líqüido ou gasoso ou lubrificante, derivados de petróleo, para uso ou consumo final do adquirente, o valor da operação praticado pelo remetente, como tal entendido, o preço de aquisição pelo destinatário;~~ *(redação anterior)*
-
 > ~~5 - na hipótese prevista no artigo 416, o montante formado pelo valor da operação acrescido dos valores correspondentes a frete, seguro, tributos, contribuições e outros encargos transferíveis ou cobrados do destinatário, adicionados, ainda, do valor resultante da aplicação dos seguintes percentuais:~~ *(redação anterior)*
 
 > ~~a) em relação à gasolina automotiva, 134,36% (cento e trinta e quatro inteiros e trinta e seis centésimos por cento), no período de 7 de novembro de 2002 a 10 de janeiro de 2003, 126,92% (cento e vinte e seis inteiros e noventa e dois centésimos por cento), no período de 11 a 31 de janeiro de 2003, e 115,57% (cento e quinze inteiros e cinqüenta e sete centésimos por cento), a partir de 1º de fevereiro de 2003 (Convênio ICMS-03/99, Anexos II e III, na redação dos Convênios ICMS-156/02 e ICMS-1/03, cláusula primeira); (Redação dada à alínea "a" pelo inciso V do art. 1° do Decreto 47.626 de 05-02-2003; DOE 06-02-2003; efeitos a partir de 30-12-2002)~~ *(redação anterior)*
@@ -18341,8 +18031,6 @@ b) das Contribuições para o Programa de Integração Social - PIS, para o Prog
 
 > ~~§ 2º - Nas operações com os produtos a seguir relacionados, quando o estabelecimento produtor nacional de combustível praticar preço sem computar, no seu cálculo, o valor integral da Contribuição de Intervenção no Domínio Econômico - CIDE, nela incluída a parcela relativa às contribuições para o PIS/PASEP e à COFINS, nos termos do artigo 8º da Lei 10.336, de 19 de dezembro de 2001, em substituição aos percentuais de margem de valor agregado previstos no § 1º, devem ser adotados os seguintes percentuais (Convênio ICMS-91/02, cláusula primeira, I, Anexo II): (Acrescentado o § 2º pelo inciso I do art. 2° do Decreto 47.022 de 22-08-2002; DOE 23-08-2002; efeitos a partir de 05-07-2002)~~ *(redação anterior)*
 
-> ~~1 - na hipótese do seu item 1, tratando-se de:~~ *(redação anterior)*
-
 > ~~a) gasolina automotiva, 297,17% (duzentos e noventa e sete inteiros e dezessete centésimos por cento) nas operações internas e 429,56% (quatrocentos e vinte e nove inteiros e cinqüenta e seis centésimos por cento) nas operações interestaduais que destinarem a mercadoria a este Estado, no período de 5 a 7 de julho de 2002, e, respectivamente, 272,67% (duzentos e setenta e dois inteiros e sessenta e sete centésimos por cento) e 396,89% (trezentos e noventa e seis inteiros e oitenta e nove centésimos por cento), a partir de 8 de julho de 2002;~~ *(redação anterior)*
 
 > ~~b) óleo diesel, 81,43% (oitenta e um inteiros e quarenta e três centésimos por cento) nas operações internas e 106,17% (cento e seis inteiros e dezessete centésimos por cento) nas operações interestaduais que destinarem a mercadoria a este Estado;~~ *(redação anterior)*
@@ -18377,8 +18065,6 @@ b) das Contribuições para o Programa de Integração Social - PIS, para o Prog
 
 > ~~§ 3º - Nas operações com os produtos a seguir relacionados, quando o estabelecimento produtor nacional de combustível praticar preço sem computar, no seu cálculo, a parcela relativa às contribuições para o PIS/PASEP e à COFINS embutida no valor Contribuição de Intervenção no Domínio Econômico - CIDE, nos termos do artigo 8º da Lei 10.336, de 19 de dezembro de 2001, em substituição aos percentuais de margem de valor agregado previstos no § 1º, devem ser adotados os seguintes percentuais (Convênio ICMS-91/02, cláusula primeira, II, Anexo IV): (Acrescentado o § 3º pelo inciso I do art. 2° do Decreto 47.022 de 22-08-2002; DOE 23-08-2002; efeitos a partir de 05-07-2002)~~ *(redação anterior)*
 
-> ~~1 - na hipótese do seu item 1, tratando-se de:~~ *(redação anterior)*
-
 > ~~a) gasolina automotiva, 162,39% (cento e sessenta e dois inteiros e trinta e nove centésimos por cento) nas operações internas e 249,85% (duzentos e quarenta e nove inteiros e oitenta e cinco centésimos por cento) nas operações interestaduais que destinarem a mercadoria a este Estado, no período de 5 a 7 de julho de 2002, e, respectivamente, 146,19% (cento e quarenta e seis inteiros e dezenove centésimos por cento) e 228,26% (duzentos e vinte e oito inteiros e vinte e seis centésimos por cento), a partir de 8 de julho de 2002;~~ *(redação anterior)*
 
 > ~~b) óleo diesel - 58,80% (cinqüenta e oito inteiros e oitenta centésimos por cento) nas operações internas e 80,46% (oitenta inteiros e quarenta e seis centésimos por cento) nas operações interestaduais que destinarem a mercadoria a este Estado;~~ *(redação anterior)*
@@ -18412,8 +18098,6 @@ b) das Contribuições para o Programa de Integração Social - PIS, para o Prog
 > ~~c) gás liqüefeito de petróleo, 246,09% (duzentos e quarenta e seis inteiros e nove centésimos por cento), no período de 25 de dezembro de 2002 a 10 de janeiro de 2003, e 175,83% (cento e setenta e cinco inteiros e oitenta e três centésimos por cento), a partir de 11 de janeiro de 2003; em se tratando de gás liqüefeito de petróleo não destinado ao comércio em vasilhames transportáveis com capacidade de 13 quilogramas (botijão P-13), quando essa diferenciação for feita pela refinaria, 130,63% (cento e trinta inteiros e sessenta e três centésimos por cento), a partir de 11 de janeiro de 2003.~~ *(redação anterior)*
 
 > ~~§ 4º - Nas operações com os produtos a seguir relacionados, quando o estabelecimento produtor nacional de combustível praticar preço sem computar, no seu cálculo, o valor da Contribuição de Intervenção no Domínio Econômico - CIDE, sem que nesta esteja incluída a parcela relativa às contribuições para o PIS/PASEP e à COFINS, nos termos do artigo 8º da Lei 10.336, de 19 de dezembro de 2001, em substituição aos percentuais de margem de valor agregado previstos no § 1º, devem ser adotados os seguintes percentuais (Convênio ICMS-91/02, cláusula primeira, III, Anexo VI): (Acrescentado o § 4º pelo inciso I do art. 2° do Decreto 47.022 de 22-08-2002; DOE 23-08-2002; efeitos a partir de 05-07-2002)~~ *(redação anterior)*
-
-> ~~1 - na hipótese do seu item 1, tratando-se de:~~ *(redação anterior)*
 
 > ~~a) gasolina automotiva, 216,94% (duzentos e dezesseis inteiros e noventa e quatro centésimos por cento) nas operações internas e 322,59% (trezentos e vinte e dois inteiros e cinqüenta e nove centésimos por cento) nas operações interestaduais que destinarem mercadorias a este Estado, no período de 5 a 7 de julho de 2002, e, respectivamente, 197,39% (cento e noventa e sete inteiros e trinta e nove centésimos por cento) e 296,52% (duzentos e noventa e seis inteiros e cinqüenta e dois centésimos por cento), a partir de 8 de julho de 2002;~~ *(redação anterior)*
 
@@ -18469,19 +18153,13 @@ b) das Contribuições para o Programa de Integração Social - PIS, para o Prog
 
 > ~~3 - da Contribuição de Intervenção no Domínio Econômico - CIDE, sem que nesta esteja incluída a parcela relativa às contribuições para o PIS/PASEP e à COFINS, nos termos do artigo 8º da Lei 10.336, de 19 de dezembro de 2001, hipótese em que devem ser aplicados os dispositivos previstos no § 4º.~~ *(redação anterior)*
 
-> ~~3 - da Contribuição de Intervenção no Domínio Econômico - CIDE, sem que nesta esteja incluída a parcela relativa às contribuições para o PIS/PASEP e à COFINS, nos termos do artigo 8º da Lei 10.336, de 19 de dezembro de 2001, hipótese em que devem ser aplicados os dispositivos previstos no § 4º.~~ *(redação anterior)*
-
 > ~~Artigo 417 - A base de cálculo do imposto, para fins de substituição tributária, é o preço máximo ou único de venda a consumidor fixado por autoridade competente ou o preço final sugerido pelo fabricante ou importador (Lei 6.374/89, art. 28, na redação da Lei 9.794/97, art. 1º, e Convênio ICMS-3/99, cláusulas terceira e quarta, e os Anexos I e II, a cláusula terceira e os Anexos com alterações dos Convênios ICMS-46/99, ICMS-83/99, ICMS-21/00 ICMS-37/00, ICMS-131/01, ICMS-138/01 e ICMS-142/01). (Redação dada ao art. 417 pelo art. 3º do Decreto 46.487 de 07/01/2002; DOE 08/01/2002; efeitos a partir de 08/02/2002)~~ *(redação anterior)*
-
-> ~~§ 1º - Inexistindo esse preço, a base de cálculo será:~~ *(redação anterior)*
 
 > ~~1 - nas hipóteses previstasnos incisos I, II, III e nas alíneas "a", "b" e "c" do inciso IV do artigo 412, o montante formado pelo preço estabelecido por autoridade competente para o substituto, nele incluído o respectivo valor do ICMS nas operações internas, ou, em caso de inexistência daquele, o valor da operação acrescido dos valores correspondentes a frete, seguro, tributos, contribuições e outros encargos transferíveis ou cobrados do destinatário, adicionados, ainda, em ambos os casos, do valor resultante da aplicação dos seguintes percentuais de margem de valor agregado:~~ *(redação anterior)*
 
 > ~~a) em relação à gasolina automotiva, no caso em que a mistura do álcool etílico hidratado combustível seja equivalente a 22% (vinte e dois por cento) - 112,97% (cento e doze inteiros e noventa e sete centésimos por cento) nas operações internas e 183,95% (cento e oitenta e três inteiros e noventa e cinco centésimos por cento) nas operações interestaduais que destinarem a mercadoria a este Estado; no caso em que a mistura do álcool etílico hidratado combustível seja equivalente a 24% (vinte e quatro por cento) - 118,57% (cento e dezoito inteiros e cinqüenta e sete centésimos por cento) nas operações internas e 191,43% (cento e noventa e um inteiros e quarenta e três centésimos por cento) nas operações interestaduais que destinarem a mercadoria a este Estado;~~ *(redação anterior)*
 
 > ~~b) em relação ao óleo díesel, 36,21% (trinta e seis inteiros e vinte e um centésimos por cento), nas operações internas e 54,78% (cinqüenta e quatro inteiros e setenta e oito centésimos por cento) nas operações interestaduais que destinarem a mercadoria a este Estado;~~ *(redação anterior)*
-
-> ~~c) em relação ao óleo combustível, 10,48% (dez inteiros e quarenta e oito centésimos por cento) nas operações internas e 39,23% (trinta e nove inteiros e vinte e três centésimos por cento) nas operações interestaduais que destinarem a mercadoria a este Estado;~~ *(redação anterior)*
 
 > ~~d) em relação ao gás liqüefeito de petróleo, 154,73% (cento e cinqüenta e quatro inteiros e setenta e três centésimos por cento) nas operações internas e 189,47% (cento e oitenta e nove inteiros e quarenta e sete centésimos por cento) nas operações interestaduais que destinarem mercadoria a este Estado;~~ *(redação anterior)*
 
@@ -18491,15 +18169,9 @@ b) das Contribuições para o Programa de Integração Social - PIS, para o Prog
 
 > ~~h) em relação aos demais produtos, 30% (trinta por cento) nas operações internas ou interestaduais que destinarem mercadoria a este Estado;~~ *(redação anterior)*
 
-> ~~2 - em relação aos combustíveis líqüidos ou gasosos, derivados de petróleo, importados do exterior, o montante formado pelo valor da mercadoria constante no documento de importação, que não poderá ser inferior ao valor que serviu de base de cálculo para o Imposto de Importação, acrescido dos valores correspondentes a impostos, inclusive o ICMS devido pela importação, taxas, contribuições e despesas aduaneiras, acrescido, ainda, da parcela resultante da aplicação dos seguintes percentuais:~~ *(redação anterior)*
-
 > ~~a) óleo combustível, 31,98% (trinta e um inteiros e noventa e oito centésimos por cento) nas operações internas e 60,95% (sessenta inteiros e noventa e cinco centésimos por cento) nas operações interestaduais que destinarem o produto a este Estado;~~ *(redação anterior)*
 
 > ~~b) querosene de aviação, 40,76% (quarenta inteiros e setenta e seis centésimos por cento) na operações internas e 87,67% (oitenta e sete inteiros e sessenta e sete centésimos por cento nas operações interestaduais que destinarem mercadoria a este Estado~~ *(redação anterior)*
-
-> ~~c) demais produtos, os previstos no item anterior;~~ *(redação anterior)*
-
-> ~~3 - na hipótese prevista no inciso V do artigo 412, a soma do preço de aquisição da mercadoria com os valores correspondentes a frete, seguro, tributos e outros encargos devidos pelo adquirente, acrescida da parcela resultante da aplicação, sobre o referido montante, de um dos seguintes percentuais:~~ *(redação anterior)*
 
 > ~~a) em relação à gasolina automotiva, no caso em que a mistura do álcool etílico hidratado combustível seja equivalente a 22% (vinte e dois por cento) - 183,95% (cento e oitenta e três inteiros e noventa e cinco centésimos por cento); no caso em que a mistura do álcool etílico hidratado combustível seja equivalente a 24% (vinte e quatro por cento) - 191,43% (cento e noventa e um inteiros e quarenta e três centésimos por cento);~~ *(redação anterior)*
 
@@ -18507,17 +18179,11 @@ b) das Contribuições para o Programa de Integração Social - PIS, para o Prog
 
 > ~~c) relação ao gás liqüefeito de petróleo, 189,47% (cento e oitenta e nove inteiros e quarenta e sete centésimos por cento);~~ *(redação anterior)*
 
-> ~~d) em relação aos demais produtos, o previsto nas alíneas "e", "f" e "g" do item 1 para as operações interestaduais, conforme o caso;~~ *(redação anterior)*
-
-> ~~4 - na operação que promover a entrada em território paulista de combustível líqüido ou gasoso ou lubrificante, derivados de petróleo, para uso ou consumo final do adquirente, o valor da operação praticado pelo remetente, como tal entendido, o preço de aquisição pelo destinatário;~~ *(redação anterior)*
-
 > ~~5 - na hipótese prevista na alínea "d" do inciso IV do artigo 412, o montante formado pelo valor da operação acrescido dos valores correspondentes a frete, seguro, tributos, contribuições e outros encargos transferíveis ou cobrados do destinatário, adicionados, ainda, do valor resultante da aplicação do percentual de, no caso em que a mistura do álcool etílico hidratado combustível seja equivalente a 22% (vinte e dois por cento) - 111,73% (cento e onze inteiros e setenta e três centésimos por cento); no caso em que a mistura do álcool etílico hidratado combustível seja equivalente a 24% (vinte e quatro por cento) - 118,57% (cento e dezoito inteiros e cinqüenta e sete centésimos por cento) nas operações internas e 183,95% (cento e oitenta e três inteiros e noventa e cinco centésimos por cento).~~ *(redação anterior)*
 
 > ~~§ 2º - Na impossibilidade de inclusão dos valores referentes a frete ou seguro na base de cálculo em relação à operação praticada pelo Transportador Revendedor Retalhista - TRR, a este caberá a responsabilidade pelo recolhimento do imposto incidente nesses valores.~~ *(redação anterior)*
 
 > ~~Artigo 417 - A base de cálculo do imposto, para fins de substituição tributária, é o preço máximo ou único de venda a consumidor fixado por autoridade competente ou o preço final sugerido pelo fabricante ou importador (Lei 6.374/89, art. 28, na redação da Lei 9.794/97, art. 1º, e Convênio ICMS-3/99, cláusulas terceira e quarta, e os Anexos I e II, a cláusula terceira e os anexos com alterações dos Convênios ICMS-46/99, ICMS-83/99, ICMS-21/00 e ICMS-37/00).~~ *(redação anterior)*
-
-> ~~§ 1º - Inexistindo esse preço, a base de cálculo será:~~ *(redação anterior)*
 
 > ~~1 - nas hipóteses previstas nos incisos I, II, III e IV do artigo 412, o montante formado pelo preço estabelecido por autoridade competente para o remetente, nele incluído o respectivo valor do ICMS nas operações internas, ou, em caso de inexistência daquele, o valor da operação acrescido dos valores correspondentes a frete, seguro, impostos e outros encargos transferíveis ou cobrados do destinatário, adicionados, ainda, em ambos os casos, do valor resultante da aplicação dos seguintes percentuais de margem de valor agregado:~~ *(redação anterior)*
 
@@ -18527,19 +18193,13 @@ b) das Contribuições para o Programa de Integração Social - PIS, para o Prog
 
 > ~~b) em relação ao óleo diesel, 61% (sessenta e um por cento), nas operações internas e 82,96% (oitenta e dois inteiros e noventa e seis centésimos por cento) nas operações interestaduais que destinarem a mercadoria a este Estado, observado o disposto no § 3º;~~ *(redação anterior)*
 
-> ~~c) em relação ao óleo combustível, 10,48% (dez inteiros e quarenta e oito centésimos por cento) nas operações internas e 39,23% (trinta e nove inteiros e vinte e três centésimos por cento) nas operações interestaduais que destinarem a mercadoria a este Estado;~~ *(redação anterior)*
-
 > ~~d) em relação ao gás liqüefeito de petróleo, 230,29% (duzentos e trinta inteiros e vinte e nove centésimos por cento) nas operações internas e 270,01% (duzentos e setenta inteiros e um centésimo por cento) nas operações interestaduais que destinarem mercadoria a este Estado;~~ *(redação anterior)*
 
 > ~~e) em relação à gasolina de aviação e ao querosene de aviação, 30% (trinta por cento) nas operações internas e 73,33% (setenta e três inteiros e trinta e três centésimos por cento) nas operações interestaduais que destinarem mercadoria a este Estado;~~ *(redação anterior)*
 
-> ~~f) em relação ao lubrificante, 30% (trinta por cento) nas operações internas e 58,54% (cinqüenta e oito inteiros e cinqüenta e quatro centésimos por cento) nas operações interestaduais que destinarem mercadoria a este Estado;~~ *(redação anterior)*
-
 > ~~g) em relação aos demais produtos, 30% (trinta por cento) nas operações internas ou interestaduais que destinarem mercadoria a este Estado;~~ *(redação anterior)*
 
 > ~~2 - em relação aos combustíveis líqüidos ou gasosos, derivados de petróleo, importados do exterior, o montante formado pelo valor da mercadoria constante no documento de importação, que não poderá ser inferior ao valor que serviu de base de cálculo para o Imposto de Importação, acrescido dos valores correspondentes a impostos, inclusive o ICMS devido pela importação, frete, seguro e outros encargos devidos pelo importador, acrescido, ainda, da parcela resultante da aplicação dos seguintes percentuais:~~ *(redação anterior)*
-
-> ~~a) óleo combustível, 31,98% (trinta e um inteiros e noventa e oito centésimos por cento) nas operações internas e 60,95% (sessenta inteiros e noventa e cinco centésimos por cento) nas operações interestaduais que destinarem o produto a este Estado;~~ *(redação anterior)*
 
 > ~~b) demais produtos, os previstos no item anterior;~~ *(redação anterior)*
 
@@ -18559,8 +18219,6 @@ b) das Contribuições para o Programa de Integração Social - PIS, para o Prog
 
 > ~~4 - na operação que promover a entrada em território paulista de combustível líqüido ou gasoso ou lubrificante, derivados de petróleo, para uso ou consumo final do adquirente, o valor da operação praticado pelo remetente, como tal entendido, o preço de aquisição pelo destinatário.~~ *(redação anterior)*
 
-> ~~§ 2º - Na impossibilidade de inclusão dos valores referentes a frete ou seguro na base de cálculo em relação à operação praticada pelo Transportador Revendedor Retalhista - TRR, a este caberá a responsabilidade pelo recolhimento do imposto incidente nesses valores.~~ *(redação anterior)*
-
 > ~~§ 3º - Em relação ao óleo diesel, o sujeito passivo por substituição utilizará como base de cálculo o menor preço máximo fixado pelo órgão federal competente, ficando o estabelecimento distribuidor de combustíveis, como tal definido e autorizado por órgão federal competente, exceto no fornecimento que efetuar a TRR, responsável pelo recolhimento do imposto correspondente:~~ *(redação anterior)*
 
 > ~~1 - à diferença a maior entre esse valor e o que for fixado pelo órgão competente para a venda a varejo no município de destino;~~ *(redação anterior)*
@@ -18569,8 +18227,6 @@ b) das Contribuições para o Programa de Integração Social - PIS, para o Prog
 
 > ~~§ 4º - Nas operações com os produtos a seguir relacionados, quando o estabelecimento refinador de petróleo ou suas bases praticarem preço considerando, no seu cálculo, uma das alíquotas referidas no parágrafo seguinte para fins da contribuição do PIS/PASEP e da COFINS, em substituição aos percentuais de margem de valor agregado previstos no § 1º, adotar-se-ão os seguintes percentuais:~~ *(redação anterior)*
 
-> ~~1 - na hipótese do seu item 1, tratando-se de:~~ *(redação anterior)*
-
 > ~~a) gasolina automotiva - 72,58% (setenta e dois inteiros e cinqüenta e oito centésimos por cento) nas operações internas e 130,11% (cento e trinta inteiros e onze centésimos por cento) nas operações interestaduais que destinarem a mercadoria a este Estado;~~ *(redação anterior)*
 
 > ~~b) óleo diesel - 28,61% (vinte e oito inteiros e sessenta e um centésimos por cento) nas operações internas e 46,14% (quarenta e seis inteiros e quatorze centésimos por cento) nas operações interestaduais que destinarem a mercadoria a este Estado (Convênio ICMS-26/01, cláusula segunda); (Redação dada pelo inciso XII do art. 1º do Decreto 45.824 de 25/05/01; DOE 26/05/01; efeitos a partir de 26/05/01)~~ *(redação anterior)*
@@ -18578,8 +18234,6 @@ b) das Contribuições para o Programa de Integração Social - PIS, para o Prog
 > ~~b) óleo diesel - 29,48% (vinte e nove inteiros e quarenta e oito centésimos por cento) nas operações internas e 47,13% (quarenta e sete inteiros e treze centésimos por cento) nas operações interestaduais que destinarem a mercadoria a este Estado;~~ *(redação anterior)*
 
 > ~~c) gás liqüefeito de petróleo - 188,20% (cento e oitenta e oito inteiros e vinte centésimos por cento) nas operações internas e 227,50% (duzentos e vinte e sete inteiros e cinqüenta centésimos por cento) nas operações interestaduais que destinarem a mercadoria a este Estado;~~ *(redação anterior)*
-
-> ~~2 - na hipótese do seu item 3, tratando-se de:~~ *(redação anterior)*
 
 > ~~a) gasolina automotiva - 130,11% (cento e trinta inteiros e onze centésimos por cento);~~ *(redação anterior)*
 
@@ -19127,10 +18781,6 @@ SUBSEÇÃO II - DAS OPERAÇÕES COM ÁLCOOL ETÍLICO ANIDRO CARBURANTE OU BIODIE
 
 > ~~Artigo 419 - Na operação interna ou interestadual que destinar o álcool etílico anidro combustível - AEAC a estabelecimento do distribuidor de combustíveis, como tal definido e autorizado por órgão federal competente, o lançamento do imposto incidente fica diferi do para o momento em que ocorrer a saída da gasolina resultante da mistura com aquele produto, promovi da pelo estabelecimento distribuidor de combustíveis, desde que (Lei 6.374/89, art. 8º, IV, e § 10, na redação da Lei 9.176/95, art. 1º, I; Convênio ICMS-3/99, cláusulas primeira, com alteração do Convênio ICMS 138/01, segunda, com alteração dos Convênios ICMS 46/99, 34/02 e 138/01, décima segunda, com alteração dos Convênios ICMS 81/00, 59/02 e 155/02, décima tercei ra e décima quarta, na redação do Convênio ICMS 107/03, décima quinta, com alteração dos Convênios ICMS 27/99, 59/02, 122/02 e 05/04, cláusula décima sexta, na redação do Convênio ICMS 33/05, cláusula décima sétima, cláusulas décima nona e vigésima, na redação do Convênio ICMS 59/02, e vigésima primeira, na redação do Convênio ICMS 138/01): (Redação dada ao art. 419 pelo Decreto 50.319 de 07-12-2005; DOE 08-12-2005; efeitos a partir dos fatos geradores que ocorrerem a partir de 1º de janeiro de 2006.~~ *(redação anterior)*
 
-> ~~I - nos termos de disciplina editada pela Secretaria da Fazenda:~~ *(redação anterior)*
-
-> ~~a) o remetente esteja previamente cadastrado no sistema de controle a ser estabelecido;~~ *(redação anterior)*
-
 > ~~b) seja previamente autorizado, nos termos do disposto no § 4º;~~ *(redação anterior)*
 
 > ~~c) o destinatário localizado neste ou em outro Estado, apresente pedido, por escrito, relativo à fixação do limite de quantidade para fins do disposto no § 4º;~~ *(redação anterior)*
@@ -19213,19 +18863,9 @@ SUBSEÇÃO II - DAS OPERAÇÕES COM ÁLCOOL ETÍLICO ANIDRO CARBURANTE OU BIODIE
 
 > ~~Artigo 419 - Na operação interna ou interestadual que destinar o álcool etílico anidro carburante a estabelecimento do distribuidor de combustíveis, como tal definido e autorizado por órgão federal competente, o lançamento do imposto incidente fica diferido para o momento em que ocorrer a saída da gasolina resultante da mistura com aquele produto, promovida pelo estabelecimento distribuidor de combustíveis (Lei 6.374/89, art. 8º, IV, e § 10, na redação da Lei 9.176/95, art. 1º, I; Convênio ICMS-3/99, cláusulas primeira, terceira, com alteração dos Convênios ICMS-46/99, ICMS-83/99 e ICMS-21/00, décima segunda à vigésima, a décima segunda com alteração do Convênio ICMS-72/99 e a décima quinta com alteração do Convênio ICMS-27/99, e seu Anexo I, na redação do Convênio ICMS-83/99 e com alteração do Convênio ICMS-21/00).~~ *(redação anterior)*
 
-> ~~§ 1º - O imposto devido a este Estado será pago pela refinaria de petróleo ou suas bases, conforme segue:~~ *(redação anterior)*
-
-> ~~1 - nas operações internas, englobadamente com o imposto retido por substituição tributária incidente sobre as subseqüentes operações com a gasolina;~~ *(redação anterior)*
-
-> ~~2 - na operação interestadual, da qual decorra a saída do produto do território paulista, simultaneamente com o imposto retido por substituição tributária incidente sobre as subseqüentes operações com a gasolina, observado o disposto nos §§ 2º e 3º.~~ *(redação anterior)*
-
 > ~~§ 2º - Em relação às operações interestaduais de que decorrerem aquisições de álcool etílico anidro carburante, o estabelecimento do distribuidor de combustíveis, adquirente desse produto, deverá (Convênio ICMS-3/99, cláusula décima segunda, § 2º, com alteração do Convênio ICMS-59/02, cláusula segunda, I): (Redação dada ao § 2º pelo inciso II do art. 1° do Decreto 47.021 de 22-08-2002; DOE 23-08-2002; com a redação do art. 4° do Decreto 47.021 de 22-08-2002; DOE 23-08-2002; produzindo efeitos em relação aos fatos geradores que ocorrerem a partir de 1º de outubro de 2002)~~ *(redação anterior)*
 
-> ~~1 - registrar, com utilização do programa aprovado pela COTEPE/ICMS, os dados relativos a cada operação;~~ *(redação anterior)*
-
 > ~~2 - entregar as informações das aquisições efetuadas de outras unidades da federação, nos termos de disciplina prevista em convênio específico firmado entre os Estados signatários, arrolados na Tabela V do Anexo VI: à unidade federada de origem da mercadoria, à unidade federada de destino da mercadoria e à refinaria de petróleo ou a suas bases;~~ *(redação anterior)*
-
-> ~~3 - identificar:~~ *(redação anterior)*
 
 > ~~a) o sujeito passivo por substituição que tenha retido anteriormente o imposto relativo à gasolina "A", com base na proporção da sua participação no somatório das quantidades do estoque inicial e das entradas ocorridas no mês, relativamente à gasolina "A" adquirida diretamente de contribuinte substituto;~~ *(redação anterior)*
 
@@ -19240,10 +18880,6 @@ SUBSEÇÃO II - DAS OPERAÇÕES COM ÁLCOOL ETÍLICO ANIDRO CARBURANTE OU BIODIE
 > ~~2 - em relação às operações de que decorreram aquisições de álcool etílico anidro carburante de outros Estados, calcularão o imposto incidente nessas operações interestaduais, repassando-o ao Estado de origem, deduzindo desse montante o imposto retido, relativo à gasolina, devido a este Estado.~~ *(redação anterior)*
 
 > ~~§ 3º - A refinaria de petróleo ou suas bases, à vista das informações recebidas nos termos do parágrafo anterior, considerando como base de cálculo o valor da operação, procederão conforme segue:~~ *(redação anterior)*
-
-> ~~1 - em relação às operações interestaduais das quais decorreram saídas de álcool etílico anidro carburante do território paulista, calcularão o imposto incidente nessas operações, repassando-o a este Estado;~~ *(redação anterior)*
-
-> ~~2 - em relação às operações de que decorreram aquisições de álcool etílico anidro carburante de outros Estados, calcularão o imposto incidente nessas operações interestaduais, repassando-o ao Estado de origem, deduzindo desse montante o imposto retido, relativo à gasolina, devido a este Estado.~~ *(redação anterior)*
 
 > ~~§ 4º - (Revogado pelo artigo 3° do Decreto 45.644 de 26/01/2001; DOE 27/01/2001; efeitos a partir de 01/01/2001)~~ *(redação anterior)*
 
@@ -20433,8 +20069,6 @@ Artigo 446-B - Será admitida a diferença a menor no volume, até o limite de 0
 
 > ~~I - após decorrido o prazo de 180 dias, contados da data da saída da mercadoria do seu estabelecimento:~~ *(redação anterior)*
 
-> ~~II - em razão de perda da mercadoria, qualquer que seja a causa;~~ *(redação anterior)*
-
 > ~~III - em virtude de reintrodução da mercadoria do mercado interno, ressalvado o disposto no § 3º.~~ *(redação anterior)*
 
 > ~~§ 1º - O prazo estabelecido no inciso I poderá ser prorrogado, uma única vez, por igual período, a critério do fisco da situação do estabelecimento remetente.~~ *(redação anterior)*
@@ -20945,7 +20579,7 @@ Artigo 465 - Nas operações com mercadoria realizadas a título de consignaçã
 > *NOTA - V. PORTARIA SRE-83/24, de 14-11-2024 (DOE 18-11-2024). Disciplina os procedimentos a serem observados na operação de venda de veículo autopropulsado a adquirente localizado no Estado de São Paulo, realizada por pessoa física que explore a atividade de produtor agropecuário ou por qualquer pessoa jurídica, com menos de 12 (doze) meses de aquisição da montadora.*
 > *NOTA - V. DECISÃO NORMATIVA SRE-03/24, de 19-11-2024 (DOE 21-11-2024). ICMS - Incidência - Venda de veículos novos e usados por parte de empresas locadoras de veículos.*
 
-Artigo 465 - Na saída de mercadoria a título de consignação mercantil (Lei 6.374/89, art. 67, § 1º, e Ajuste SINIEF-2/93, cláusula primeira):
+> ~~Artigo 465 - Na saída de mercadoria a título de consignação mercantil (Lei 6.374/89, art. 67, § 1º, e Ajuste SINIEF-2/93, cláusula primeira):~~ *(redação anterior)*
 
 > ~~I - o consignante emitirá Nota Fiscal contendo, além dos demais requisitos:~~ *(redação anterior)*
 
@@ -21115,12 +20749,6 @@ Artigo 474-A - REVOGADO pelo Decreto 67.761, de 20-06-2023, DOE 21-06-2023.
 
 > ~~Artigo 474-A - O disposto nesta seção estende-se às operações interestaduais realizadas com contribuintes estabelecidos nos Estados de Alagoas, Bahia, Ceará, Minas Gerais, Paraíba, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Santa Catarina,Sergipe e Espírito Santo, observado o que segue (Protocolo ICMS-52/00, com alteração do Protocolo ICMS-14/01, e Protocolos ICMS-08/01, ICMS-25-01, ICMS 34-01, ICMS-12-02, ICMS-17/02 e ICMS-27/03): (Redação dada ao artigo pelo Decreto 48.475 de 28-01-2004; DOE 29-01-2004; Efeitos a partir de 17-12-2003)~~ *(redação anterior)*
 
-> ~~I - a emissão da Nota Fiscal de retorno simbólico, prevista no inciso I do artigo 473, será obrigatória;~~ *(redação anterior)*
-
-> ~~II - o consignante deverá entregar à repartição fiscal a que estiver vinculado, em meio magnético, até o dia 10 do mês subseqüente ao da realização das operações, demonstrativo de todas as remessas interestaduais efetuadas em consignação e das correspondentes devoluções, com a identificação das mercadorias;~~ *(redação anterior)*
-
-> ~~III - o disposto neste artigo não se aplica às mercadorias sujeitas ao regime de substituição tributária.~~ *(redação anterior)*
-
 > ~~Artigo 474-A - O disposto nesta seção estende-se às operações interestaduais realizadas com contribuintesestabelecidos nos Estados da Bahia, Ceará, Minas Gerais, Paraíba, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Santa Catarina, Sergipe e Espírito Santo, observado o que segue (Protocolos ICMS-52/00, com alteração dos Protocolos ICMS-14/01, ICMS-08/01, ICMS-25/01, ICMS-34/01, ICMS-12/02 e ICMS-17/02): Redação dada ao "caput" do art. 474-A , mantidos os incisos, pelo inciso VI do art. 1° do Decreto 47.022 de 22-08-2002; DOE 23-08-2002; efeitos a partir de 05-07-2002)~~ *(redação anterior)*
 
 > ~~Artigo 474-A - O disposto nesta seção estende-se às operações interestaduais realizadas com contribuintes estabelecidos nos Estados da Bahia, Ceará, Minas Gerais, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Santa Catarina, Sergipe e Espírito Santo, observado o que segue (Protocolos ICMS-52/00, com alteração dos Protocolos ICMS-14/01, ICMS-08/01, ICMS-25/01, ICMS-34/01 e ICMS-12/02): (Redação dada ao "caput" do art. 474-A pelo inciso II do art. 1° do Decreto 46.966 de 31-07-2002; DOE 1°-08-2002; efeitos a partir de 1°-08-2002)~~ *(redação anterior)*
@@ -21128,12 +20756,6 @@ Artigo 474-A - REVOGADO pelo Decreto 67.761, de 20-06-2023, DOE 21-06-2023.
 > ~~Artigo 474-A - O disposto nesta seção estende-se às operações interestaduais realizadas com contribuintes estabelecidos nos Estados da Bahia, Minas Gerais, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Santa Catarina e Espírito Santo, observado o que segue (Protocolos ICMS-52/00, com alteração dos Protocolos ICMS-14/01, ICMS-08/01,ICMS-25/01 e ICMS-34/01): (Redação dada ao "caput" , mantidos os incisos, pelo inciso V do art. 1º do Decreto 46.295 de 23/11/2001; DOE 24/11/2001; efeitos a partir de 04/10/2001)~~ *(redação anterior)*
 
 > ~~Artigo 474-A - O disposto nesta seção estende-se às operações interestaduais realizadas com contribuintes estabelecidos nos Estados da Bahia, Minas Gerais, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, e Santa Catarina, observado o que segue (Protocolos ICMS-52/00, com alteração do Protocolo ICMS-14/01, ICMS-08/01 e 25/01): (Acrescentado pelo inciso IV do art. 2º do Decreto 46.027 de 22-08-2001; DOE 23-08-2001; efeitos a partir de 23-08-2001)~~ *(redação anterior)*
-
-> ~~I - a emissão da Nota Fiscal de retorno simbólico, prevista no inciso I do artigo 473, será obrigatória;~~ *(redação anterior)*
-
-> ~~II - o consignante deverá entregar à repartição fiscal a que estiver vinculado, em meio magnético, até o dia 10 do mês subseqüente ao da realização das operações, demonstrativo de todas as remessas interestaduais efetuadas em consignação e das correspondentes devoluções, com a identificação das mercadorias;~~ *(redação anterior)*
-
-> ~~III - o disposto neste artigo não se aplica às mercadorias sujeitas ao regime de substituição tributária.~~ *(redação anterior)*
 
 
 #### CAPÍTULO XII - DAS OPERAÇÕES COM METAL NÃO-FERROSO
@@ -22846,8 +22468,6 @@ II - relativamente à multa aplicada nos termos do artigo 527, a partir do segun
 
 > ~~a) a partir do dia seguinte ao do vencimento, caso se trate de imposto declarado ou transcrito pelo fisco nos termos dos artigos 253 e 257, de parcela devida por contribuinte enquadrado no regime de estimativa e de imposto exigido em auto de infração, nas hipóteses das alíneas “b”, “c”, “d”, “e”, “f”, “g”, “h”, “i”, “j”, “l”, “m” e “n” do inciso I do artigo 527;~~ *(redação anterior)*
 
-> ~~b) a partir do dia seguinte ao último do período abrangido pelo levantamento, caso se trate de imposto exigido em auto de infração na hipótese da alínea “a” do inciso I do artigo 527;~~ *(redação anterior)*
-
 > ~~c) a partir do último dia do mês em que, desconsiderada a importância creditada, o saldo tornar-se devedor, caso se trate de imposto exigido em auto de infração, nas hipóteses das alíneas “a”, “b”, “c”, “d”, “h”, “i” e “j” do inciso II do artigo 527;~~ *(redação anterior)*
 
 > ~~d) a partir do dia seguinte àquele em que ocorra a falta de pagamento, nas demais hipóteses;~~ *(redação anterior)*
@@ -22864,13 +22484,9 @@ II - relativamente à multa aplicada nos termos do artigo 527, a partir do segun
 
 > ~~1 - a partir do dia seguinte ao do vencimento do imposto sobre o qual a multa será calculada, nas hipóteses das alíneas “b”, “c”, “d”, “e”, “f”, “g”, “h”, “i”, “j” “l”, “m” e “n” do inciso I do artigo 527;~~ *(redação anterior)*
 
-> ~~2 - a partir do dia seguinte ao último do período abrangido pelo levantamento, caso se trate de multa calculada sobre o valor do imposto, na hipótese da alínea “a” do inciso I do artigo 527;~~ *(redação anterior)*
-
 > ~~3 - a partir do último dia do mês em que, desconsiderada a importância creditada, o saldo tornar-se devedor, caso se trate de multa calculada sobre o imposto, nas hipóteses das alíneas “h”, “i” e “j” do inciso II do artigo 527;~~ *(redação anterior)*
 
 > ~~4 - a partir do dia seguinte àquele em que ocorra a falta de pagamento, nas hipóteses das alíneas “f” e “g” do inciso II do artigo 527;~~ *(redação anterior)*
-
-> ~~5 - a partir do último dia do mês em que tiver sido praticada a infração, nas demais hipóteses.~~ *(redação anterior)*
 
 > ~~§ 5º - Os juros de mora previstos no § 1º poderão ser reduzidos por ato do Secretário da Fazenda, observando-se como parâmetro as taxas médias pré-fixadas das operações de crédito com recursos livres divulgadas pelo Banco Central do Brasil.~~ *(redação anterior)*
 
@@ -22882,8 +22498,6 @@ II - relativamente à multa aplicada nos termos do artigo 527, a partir do segun
 
 > ~~Artigo 565 - O débito fiscal fica sujeito a juros de mora, que incidem: (Lei 6.374/89, art. 96, na redação da Lei 10.619/00, art. 1º, XXXII):~~ *(redação anterior)*
 
-> ~~I - relativamente ao imposto:~~ *(redação anterior)*
-
 > ~~a) a partir do dia seguinte ao do vencimento, caso se trate de imposto declarado ou transcrito pelo fisco nos termos dos artigos 253 e 257, de parcela devida por contribuinte enquadrado no regime de estimativa e de imposto exigido em auto de infração, nas hipóteses das alíneas "b", "c", "d", "e", "f", "g", "h", "i", "j" e "l" do inciso I do artigo 527 (Lei 6.374/89, art. 96, I, "a", na redação da Lei 11.001/01, art. 1º, IV); (Redação dada à álinea "a" pelo inciso XII do art. 1º do Decreto 46.529 de 04-02-2002; DOE 05-02-2002; efeitos a partir de 22-12-2001)~~ *(redação anterior)*
 
 > ~~a) a partir do dia seguinte ao do vencimento, caso se trate de imposto declarado ou transcrito pelo fisco nos termos dos artigos 253 e 257, de parcela devida por contribuinte enquadrado no regime de estimativa e de imposto exigido em auto de infração, nas hipóteses das alíneas "b", "c", "d", "e", "f", "g" "h" e "i" do inciso I do artigo 527;~~ *(redação anterior)*
@@ -22893,8 +22507,6 @@ II - relativamente à multa aplicada nos termos do artigo 527, a partir do segun
 > ~~c) a partir do mês em que, desconsiderada a importância creditada, o saldo tornar-se devedor, caso se trate de imposto exigido em auto de infração, nas hipóteses das alíneas "a", "b", "c", "d", "h", "i" e "j" do inciso II do artigo 527 (Lei 6.374/89, art. 96, I, "c", na redação da Lei 11.001/01, art. 1º, IV);(Redação dada à alínea "c" pelo inciso XII do art. 1º do Decreto 46.529 de 04-02-2002; DOE 05-02-2002; efeitos a partir de 22-12-2001)~~ *(redação anterior)*
 
 > ~~c) a partir do mês em que, desconsiderada a importância creditada, o saldo tornar-se devedor, caso se trate de imposto exigido em auto de infração, nas hipóteses das alíneas "a", "b" , "c", "d", "g", "h" e "i" do inciso II do artigo 527;~~ *(redação anterior)*
-
-> ~~d) a partir do dia seguinte àquele em que ocorra a falta de pagamento, nas demais hipóteses;~~ *(redação anterior)*
 
 > ~~II - relativamente à multa aplicada nos termos do artigo 527, a partir do segundo mês subseqüente ao da lavratura do auto de infração (Lei 6.374/89, art. 96, II, na redação da Lei 11.001/01, art. 1º, IV). (Redação dada ao inciso II pelo inciso XII do art. 1º do Decreto 46.529 de 04-02-2002; DOE 05-02-2002; efeitos a partir de 22-12-2001)~~ *(redação anterior)*
 
@@ -23415,25 +23027,9 @@ CAPÍTULO V - DO PARCELAMENTO DE DÉBITO FISCAL~~ *(redação anterior)*
 
 > ~~§ 2º - O valor da parcela mensal a recolher será obtido mediante a multiplicação da quantidade determinada de UFESPs correspondente a essa parcela pelo valor da UFESP do dia do seu efetivo recolhimento, somado ao acréscimo financeiro calculado até o mês do recolhimento.~~ *(redação anterior)*
 
-> ~~Artigo 572 - Consolidado o débito nos termos do artigo anterior, o valor total e o de cada parcela serão expressos em UFESPs e sobre eles incidirá o acréscimo financeiro, sempre superior ao praticado no mercado, fixado por ato do Secretário da Fazenda (Lei 6.374/89, art. 100, §§ 4º e 5º).~~ *(redação anterior)*
-
-> ~~§ 1º - O acréscimo financeiro integrará o débito fiscal para efeito deste capítulo.~~ *(redação anterior)*
-
-> ~~§ 2º - O valor da parcela mensal a recolher será obtido mediante a multiplicação da quantidade determinada de UFESPs correspondente a essa parcela pelo valor da UFESP do dia do seu efetivo recolhimento, somado ao acréscimo financeiro calculado até o mês do recolhimento.~~ *(redação anterior)*
-
 > ~~Artigo 573 - No pagamento antecipado de débito fiscal parcelado, o acréscimo financeiro incidente sobre as parcelas vincendas será aquele fixado para o mês da efetiva liquidação (Lei 6.374/89, art. 100).~~ *(redação anterior)*
 
 > ~~Artigo 574 - As multas serão reduzidas como segue (Lei 6.374/89, arts. 87, § 3º, na redação da Lei 9.399/96, art. 1º, X, 100, § 3º, e 101):~~ *(redação anterior)*
-
-> ~~I - as moratórias, conforme o disposto no § 1º do artigo 528:~~ *(redação anterior)*
-
-> ~~a) para 5% (cinco por cento), se o pedido de parcelamento for protocolizado no dia subseqüente ao do vencimento;~~ *(redação anterior)*
-
-> ~~b) para 7% (sete por cento), se o pedido de parcelamento for protocolizado até o 15º (décimo quinto) dia subseqüente ao do vencimento;~~ *(redação anterior)*
-
-> ~~c) para 10% (dez por cento), se o pedido de parcelamento for protocolizado após o 15º (décimo quinto) dia subseqüente ao do vencimento, desde que antes de sua inscrição na dívida ativa;~~ *(redação anterior)*
-
-> ~~II - as punitivas:~~ *(redação anterior)*
 
 > ~~a) em 25% (vinte e cinco por cento), se o pedido de parcelamento for protocolado dentro do prazo de 30 (trinta) dias, contados da notificação da lavratura do auto de infração;~~ *(redação anterior)*
 
@@ -23442,10 +23038,6 @@ CAPÍTULO V - DO PARCELAMENTO DE DÉBITO FISCAL~~ *(redação anterior)*
 > ~~c) em 10% (dez por cento), se o pedido de parcelamento for protocolado antes de sua inscrição na dívida ativa.~~ *(redação anterior)*
 
 > ~~§ 1º - Rompido o acordo, será reincorporada ao saldo devedor a redução autorizada nos termos deste artigo, devidamente atualizada.~~ *(redação anterior)*
-
-> ~~§ 2º - Em nenhuma hipótese serão cumuladas as reduções de que trata o inciso II.~~ *(redação anterior)*
-
-> ~~Artigo 575 - O pedido de parcelamento de débito fiscal obedecerá a modelos fixados pela Secretaria da Fazenda e será entregue nos locais por ela indicados (Lei 6.374/89, art. 100).~~ *(redação anterior)*
 
 > ~~Artigo 575 - O pedido de parcelamento de débito fiscal obedecerá a modelos fixados pela Secretaria da Fazenda e será entregue nos locais por ela indicados (Lei 6.374/89, art. 100).~~ *(redação anterior)*
 
@@ -23458,8 +23050,6 @@ CAPÍTULO V - DO PARCELAMENTO DE DÉBITO FISCAL~~ *(redação anterior)*
 > ~~Artigo 579 - Os pedidos protocolados no mesmo ato constituirão um único parcelamento.~~ *(redação anterior)*
 
 > ~~Artigo 580 - O acordo para pagamento parcelado considerar-se-á (Lei 6.374/89, art. 100):~~ *(redação anterior)*
-
-> ~~I - celebrado:~~ *(redação anterior)*
 
 > ~~a) após deferido, com o recolhimento da primeira parcela, tratando-se de débito não inscrito na dívida ativa;~~ *(redação anterior)*
 
@@ -23488,8 +23078,6 @@ CAPÍTULO V - DO PARCELAMENTO DE DÉBITO FISCAL~~ *(redação anterior)*
 > ~~Parágrafo único: Em substituição ao disposto no "caput", o recolhimento das parcelas poderá ser efetuado por meio de débito em conta bancária, autorizado pelo contribuinte, exceto em relação à primeira parcela, que deverá ser recolhida por meio de guia fornecida pela repartição.~~ *(redação anterior)*
 
 > ~~Artigo 583 - A data do vencimento de cada parcela será indicada na correspondente guia de recolhimento (Lei 6.374/89, art. 100).~~ *(redação anterior)*
-
-> ~~Parágrafo único - Tratando-se de débito inscrito na dívida ativa, a data de vencimento de cada parcela será definida no termo de acordo.~~ *(redação anterior)*
 
 > ~~Artigo 584 - Cada estabelecimento do mesmo titular é considerado autônomo para efeito de parcelamento do débito fiscal (Lei 6.374/89, art. 100).~~ *(redação anterior)*
 
@@ -24029,10 +23617,6 @@ Artigo 14 (DDTT) - Revogado pelo Decreto 65.255, de 15-10-2020, DOE 16-10-2020; 
 > ~~Artigo 14 (DDTT) - Enquanto não for proferida decisão definitiva na Ação Direta de Inconstitucionalidade nº 310 - 1/90, impetrada pelo Governo do Estado do Amazonas perante o Supremo Tribunal Federal, com deferimento de liminar em favor daquele Estado, não produzem efeitos as seguintes disposições deste regulamento relacionadas com as remessas de produtos industrializados para os municípios de Manaus, Rio Preto da Eva e Presidente Figueiredo, prevalecendo, em todas as operações indicadas, a isenção nas remessas para as áreas incentivadas, com manutenção integral dos créditos fiscais:~~ *(redação anterior)*
 
 > ~~I - tributação de ICMS nas remessas de cana-de-açúcar - artigo 84 do Anexo I;~~ *(redação anterior)*
-
-> ~~II - tributação de produtos industrializados semi-elaborados com redução de base de cálculo - artigo 84 do Anexo I e artigo 21 do Anexo II;~~ *(redação anterior)*
-
-> ~~III - estorno dos créditos fiscais a ser realizado pelos remetentes paulistas nas remessas de produtos beneficiados com isenção - artigo 84 do Anexo I.~~ *(redação anterior)*
 
 Artigo 15 (DDTT) - Revogado pelo Decreto 48.111, de 26-09-2003; DOE 27-09-2003; efeitos a partir de 27-09-2003
 
@@ -26508,10 +26092,6 @@ Artigo 15 (COLETORES DE VOTO) – Revogado pelo Decreto 65.255, de 15-10-2020, D
 
 > ~~§ 1º - A fruição do benefício previsto neste artigo fica condicionada a que:~~ *(redação anterior)*
 
-> ~~1 - a operação esteja amparada por isenção ou alíquota zero do Imposto de Importação ou do Imposto sobre Produtos Industrializados;~~ *(redação anterior)*
-
-> ~~2 - a parcela relativa à receita bruta decorrente das operações previstas neste artigo esteja desonerada das contribuições para o Programa de Integração Social e de Formação do Patrimônio do Servidor Público - PIS/PASEP e para a Contribuição para o Financiamento da Seguridade Social - COFINS, a partir de 1º de janeiro de 2002.~~ *(redação anterior)*
-
 > ~~§ 2º - Não se exigirá o estorno do crédito do imposto em relação ao produto de que trata este artigo. (Redação dada ao parágrafo pelo Decreto 46.501 de 18-01-2002; DOE 19-01-2002; efeitos a partir de 09-08-2001)~~ *(redação anterior)*
 
 > ~~§ 2º - Não se exigirá o estorno do crédito do imposto em relação ao produto de que trata este artigo.~~ *(redação anterior)*
@@ -26906,8 +26486,6 @@ b) nos primeiros 4 (quatro) anos, contados da data da aquisição, o veículo n�
 > ~~b) o adquirente não tenha débitos para com a Secretaria da Fazenda e Planejamento; (Redação dada à alinea pelo Decreto 65.259, de 19-10-2020, DOE 20-10-2020; efeitos desde 26 de julho de 2020)~~ *(redação anterior)*
 
 > ~~b) o adquirente não tenha débitos para com a Secretaria da Fazenda;~~ *(redação anterior)*
-
-c) o veículo seja adquirido e registrado no DETRAN em nome da pessoa com deficiência ou autista;
 
 d) seja utilizado uma única vez no período de 4 (quatro) anos, contados da data da aquisição do veículo, ressalvados os casos de destruição completa do veículo ou de seu desaparecimento (Convênio ICMS 50/18); (Redação dada à alinea pelo Decreto 65.259, de 19-10-2020, DOE 20-10-2020; efeitos desde 26 de julho de 2020)
 
@@ -27819,37 +27397,15 @@ Parágrafo único - Este benefício vigorará até 30 de abril de 2026. (Redaç�
 
 > ~~Artigo 34 (FUNDAÇÃO NACIONAL DE SAÚDE - IMPORTAÇÃO) - Desembaraço aduaneiro, decorrente de importação do exterior, realizada pela Fundação Nacional de Saúde, dos produtos imunobiológicos, medicamentos e inseticidas, adiante indicados, classificados nos códigos da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH, destinados às campanhas de vacinação e de combate à dengue, malária e febre amarela, promovidas pelo Governo Federal (Convênio ICMS-95/98):~~ *(redação anterior)*
 
-> ~~I - vacinas:~~ *(redação anterior)*
-
 > ~~a) Tríplice Viral (sarampo, caxumba e rubéola), 3002.20.26;~~ *(redação anterior)*
 
 > ~~b) Tríplice DPT ( tétano, difteria e coqueluche), 3002.20.27;~~ *(redação anterior)*
-
-> ~~c) contra Sarampo, 3002.20.24;~~ *(redação anterior)*
-
-> ~~d) contra Haemóphilus Influenza "B", 3002.20.29;~~ *(redação anterior)*
-
-> ~~e) contra Hepatite "B", 3002.20.23;~~ *(redação anterior)*
 
 > ~~f) Inativa contra Pólio, 3002.20.29;~~ *(redação anterior)*
 
 > ~~g) Liofilizada contra Raiva, 3002.30.10;~~ *(redação anterior)*
 
-> ~~h) contra Pneumococo, 3002.20.29;~~ *(redação anterior)*
-
-> ~~i) contra Febre Tifóide, 3002.20.29;~~ *(redação anterior)*
-
-> ~~j) oral contra Poliomielite, 3002.20.22;~~ *(redação anterior)*
-
-> ~~l) contra Meningite B + C, 3002.20.25;~~ *(redação anterior)*
-
 > ~~m) Dupla Adulto DT (difteria e tétano), 3002.20.29;~~ *(redação anterior)*
-
-> ~~n) contra Meningite A + C, 3002.20.25;~~ *(redação anterior)*
-
-> ~~o) contra Rubéola, 3002.20.29;~~ *(redação anterior)*
-
-> ~~II - imunoglobulinas:~~ *(redação anterior)*
 
 > ~~a) Anti-Hepatite "B", 3002.10.29;~~ *(redação anterior)*
 
@@ -27859,55 +27415,15 @@ Parágrafo único - Este benefício vigorará até 30 de abril de 2026. (Redaç�
 
 > ~~d) Anti-rábica, 3002.10.29;~~ *(redação anterior)*
 
-> ~~III - soros:~~ *(redação anterior)*
-
 > ~~a) Anti-Rábico, 3002.10.29;~~ *(redação anterior)*
 
 > ~~b) Toxóide Tetânico, 3002.90.99;~~ *(redação anterior)*
-
-> ~~IV - medicamentos:~~ *(redação anterior)*
-
-> ~~a) Antimonial Pentavalente, 3003.90.39;~~ *(redação anterior)*
-
-> ~~b) Clindamicina 300 mg, 3004.20.99;~~ *(redação anterior)*
-
-> ~~c) Doxiciclina 100 mg, 3004.20.99;~~ *(redação anterior)*
-
-> ~~d) Mefloquina, 3004.90.99;~~ *(redação anterior)*
-
-> ~~e) Cloroquina, 3004.90.99;~~ *(redação anterior)*
-
-> ~~f) Praziquantel, 3004.90.63;~~ *(redação anterior)*
-
-> ~~g) Mectizam, 3004.90.59;~~ *(redação anterior)*
-
-> ~~h) Primaquina, 3004.90.99;~~ *(redação anterior)*
-
-> ~~i) Oximiniquina, 3004.90.69;~~ *(redação anterior)*
-
-> ~~j) Cypemetrina, 3003.90.56;~~ *(redação anterior)*
-
-> ~~V - inseticidas:~~ *(redação anterior)*
-
-> ~~a) Piretróide Deltrametrina, 3808.10.29;~~ *(redação anterior)*
-
-> ~~b) Fenitrothion, 3808.10.29;~~ *(redação anterior)*
-
-> ~~c) Cythion, 3808.10.29;~~ *(redação anterior)*
-
-> ~~d) Etofenprox, 3808.10.29;~~ *(redação anterior)*
 
 > ~~e) Bendiocarb, 3808.10.29;~~ *(redação anterior)*
 
 > ~~f) Temefós Granulado 1%, 3808.10.29;~~ *(redação anterior)*
 
 > ~~g) Bromadiolone (raticida), 3808.90.26;~~ *(redação anterior)*
-
-> ~~VI - outros:~~ *(redação anterior)*
-
-> ~~a) Artesunato, 3004.90.99;~~ *(redação anterior)*
-
-> ~~b) Vitamina "A", 3004.50.40;~~ *(redação anterior)*
 
 > ~~c) Kits para diagnóstico de Malária, 3006.30.29.~~ *(redação anterior)*
 
@@ -28306,8 +27822,6 @@ c) sejam observadas as disposições das legislações pertinentes;
 > ~~VII - semente destinada à semeadura, observado o disposto no § 2º, desde que:~~ *(redação anterior)*
 
 > ~~a) a semente seja certificada ou fiscalizada de acordo com as normas expedidas pelos órgãos competentes do Ministério da Agricultura e do Abastecimento e das Secretarias de Agricultura;~~ *(redação anterior)*
-
-> ~~b) as operações sejam realizadas por contribuintes registrados na Secretaria da Agricultura para o exercício da atividade de produção ou comercialização de sementes;~~ *(redação anterior)*
 
 > ~~c) sejam observadas as disposições das legislações pertinentes;~~ *(redação anterior)*
 
@@ -28874,8 +28388,6 @@ e) fundações sem fins lucrativos das instituições referidas nas alíneas ant
 
 > ~~e) fundações ou associações sem fins lucrativos das instituições referidas nas alíneas anteriores (Convênio ICMS-93/98, cláusula primeira, V, na redação do Convênio ICMS-141/02, cláusula primeira). (Redação dada à alínea pelo Decreto 47.626 de 05-02-2003; DOE 06-02-2003; efeitos a partir de 01-01-2003)~~ *(redação anterior)*
 
-> ~~e) fundações sem fins lucrativos das instituições referidas nas alíneas anteriores.~~ *(redação anterior)*
-
 f) pesquisadores e cientistas credenciados e no âmbito de projeto aprovado pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico - CNPq (Convênio ICMS-93/98, cláusula primeira, VI, acrescentado pelo Convênio ICMS-57/05). (Alínea acrescentada pelo Decreto 49.910 de 22-08-2005; DOE 23-08-2005; efeitos a partir de 22-07-2005)
 
 g) fundações de direito privado, sem fins lucrativos, que atendam aos requisitos do artigo 14 do Código Tributário Nacional, contratadas pelas instituições ou fundações referidas nas alíneas anteriores, nos termos da Lei Federal nº 8.958/94, desde que os bens adquiridos integrem o patrimônio da contratante (Convênio ICMS-93/98, cláusula primeira, VII, acrescentado pelo Convênio ICMS-131/10). (Alínea acrescentada pelo Decreto 56.457, de 30-11-2010; DOE 01-12-2010)
@@ -28954,8 +28466,6 @@ d) no inciso II, que as entidades estejam credenciadas pela fundação estadual 
 
 > ~~d) organizações sociais com contrato de gestão com o Ministério da Ciência e Tecnologia indicadas no § 2º;~~ *(redação anterior)*
 
-> ~~e) fundações sem fins lucrativos das instituições referidas nas alíneas anteriores.~~ *(redação anterior)*
-
 > ~~§ 1° - Aplica-se também o disposto no:~~ *(redação anterior)*
 
 > ~~1 - inciso I às importações efetuadas por fundações ou entidades beneficentes ou de assistência social que atendam aos requisitos previstos no artigo 14 do Código Tributário Nacional;  
@@ -28966,8 +28476,6 @@ d) no inciso II, que as entidades estejam credenciadas pela fundação estadual 
 > ~~1 - Associação Rede Nacional de Ensino e Pesquisa (RNP);~~ *(redação anterior)*
 
 > ~~2 - Associação Instituto de Matemática Pura e Aplicada (IMPA);~~ *(redação anterior)*
-
-> ~~3 - Associação Brasileira de Tecnologia Luz Síncrotron - ABTLus (LNLS);~~ *(redação anterior)*
 
 > ~~4 - Centro de Gestão e Estudos Estratégicos - CGEE;~~ *(redação anterior)*
 
@@ -29323,8 +28831,6 @@ Parágrafo único - Este benefício vigorará até 31 de dezembro de 2026. (Reda
 
 > ~~Parágrafo único - Este benefício vigorará até 30 de abril de 2001.~~ *(redação anterior)*
 
-(isenções a que se refere o artigo 8º deste regulamento)
-
 Artigo 69 (REFEIÇÃO) - Fornecimento de refeição promovido por (Convênios ICM-1/75, cláusula primeira, III, "f", ICMS-35/90 e ICMS-151/94, cláusula primeira, VI, "e"):
 > *NOTA - VIGOROU ATÉ 31-12-2024*
 
@@ -29355,8 +28861,6 @@ Artigo 70 - Revogado pelo Decreto 45.737 de 03-04-2001; DOE 04-04-2001; Efeitos 
 
 
 ## ANEXO I - ISENÇÕES
-
-(isenções a que se refere o artigo 8º deste regulamento)
 
 Artigo 71 (REPRESENTAÇÕES DIPLOMÁTICAS) - Operações a seguir indicadas, envolvendo representações diplomáticas e funcionários (Convênios ICMS-158/94 e ICMS-90/97):
 
@@ -29412,10 +28916,6 @@ Artigo 72 - (REPRODUTOR CAPRINO - IMPORTAÇÃO) - Desembaraço aduaneiro em deco
 > ~~Parágrafo único - Este benefício vigorará até 31 de outubro de 2020. (Redação dada ao parágrafo único pelo Decreto 65.156, de 27-08-2020; DOE 28-08-2020)~~ *(redação anterior)*
 
 > ~~Parágrafo único - Este benefício vigorará enquanto vigorar o Convênio ICMS-20/92, de 3 de abril de 1992. (Redação dada ao parágrafo pelo 52.564, de 27-12-2007; DOE 28-12-2007; Efeitos desde 1º de novembro de 2007)~~ *(redação anterior)*
-
-> ~~Parágrafo único - Este benefício vigorará até 31 de outubro de 2007 (Convênio ICMS-18/05, cláusula primeira, IV, "e"). (Redação dada ao pelo inciso I do art. 1° do Decreto 49.709 de 23-06-2005; DOE 24-06-2005; efeitos a partir de 01-05-2005)~~ *(redação anterior)*
-
-> ~~Parágrafo único - Este benefício vigorará até 30 de abril de 2005 (Convênio ICMS-30/03, cláusula primeira, II, "h"). (Redação dada ao Parágrafo único pelo inciso XVII do art. 1° do Decreto 47.858 de 03-06-2003; DOE 04-06-2003; efeitos a partir de 1º-05-2003)~~ *(redação anterior)*
 
 > ~~Parágrafo único - Este benefício vigorará até 31 de outubro de 2007 (Convênio ICMS-18/05, cláusula primeira, IV, "e"). (Redação dada ao pelo inciso I do art. 1° do Decreto 49.709 de 23-06-2005; DOE 24-06-2005; efeitos a partir de 01-05-2005)~~ *(redação anterior)*
 
@@ -29536,8 +29036,6 @@ IV - haja a efetiva comprovação da entrada da mercadoria no estabelecimento do
 > ~~a) de forma detalhada, o abatimento previsto no inciso anterior;~~ *(redação anterior)*
 
 > ~~b) o número da inscrição especial concedida, pela Secretaria de Estado da Fazenda de Roraima, aos contribuintes abrangidos pelo Projeto Integrado de Exploração Agropecuária e Agroindustrial do Estado de Roraima.~~ *(redação anterior)*
-
-> ~~§ 1º - O benefício previsto neste artigo, relativamente à saída que destine esses produtos à pecuária, aplica-se, também, às remessas com destino à apicultura, avicultura, aqüicultura, cunicultura, ranicultura ou sericicultura.~~ *(redação anterior)*
 
 > ~~§ 2º - Não se exigirá o estorno do crédito do imposto relativo às mercadorias beneficiadas com a isenção prevista neste artigo.~~ *(redação anterior)*
 
@@ -33281,8 +32779,6 @@ c) à que o desembarque e o desembaraço do bem sejam realizados em território 
 
 > ~~§ 2º - Não se exigirá o estorno do crédito do imposto relativo aos bens beneficiados com esta isenção.~~ *(redação anterior)*
 
-> ~~§ 3º - Este benefício vigorará até 31 de dezembro de 2007.~~ *(redação anterior)*
-
 § 4º - REVOGADO pelo Decreto 67.382, de 20-12-2022, DOE 21-12-2022; em vigor em 1º de janeiro de 2023.
 
 > ~~§ 4º - A isenção prevista neste artigo aplica-se conforme o disposto no item 2 do parágrafo único do artigo 8º deste regulamento. (Parágrafo acrescentado pelo Decreto 65.254, de 15-10-2020, DOE 16-10-2020; em vigor em 1º de janeiro de 2021)~~ *(redação anterior)*
@@ -35977,8 +35473,6 @@ XXVII – feijão, exceto quando se tratar de saída interna com destino a consu
 
 > ~~Artigo 3º (CESTA BÁSICA) - Fica reduzida a base de cálculo do imposto incidente nas operações internas com os produtos a seguir indicados, de forma que a carga tributária resulte no percentual de 7% (sete por cento) (Convênio ICMS-128/94, cláusula primeira):~~ *(redação anterior)*
 
-> ~~I - ave, coelho ou gado bovino, suíno, caprino ou ovino em pé e produto comestível resultante do seu abate, em estado natural, resfriado ou congelado;~~ *(redação anterior)*
-
 > ~~II - trigo em grão, farinha de trigo, massas alimentícias não cozidas, nem recheadas ou preparadas de outro modo, bem como mistura pré-preparada de farinha de trigo, classificada no código 1901.20.9900 da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH vigente em 31 de dezembro de 1996, desde que não seja adicionada ou composta de outras farinhas; (Redação dada ao inciso II pelo inciso VII do art. 1º do Decreto 46.588 de 08-03-2002; DOE 09-03-2002; efeitos a partir de 09-03-2002)~~ *(redação anterior)*
 
 > ~~II - trigo em grão, farinha de trigo, bem como mistura pré-preparada de farinha de trigo classificada no código 1901.20.00 da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado -NBM/SH, e massas alimentícias não cozidas, nem recheadas ou preparadas de outro modo;~~ *(redação anterior)*
@@ -36154,8 +35648,6 @@ c) tenha destinação exclusiva a uso na pecuária, apicultura, aqüicultura, av
 
 > ~~a) esteja registrado no órgão competente do Ministério da Agricultura e do Abastecimento e o seu número seja indicado no documento fiscal;~~ *(redação anterior)*
 
-> ~~b) contenha rótulo ou etiqueta de identificação;~~ *(redação anterior)*
-
 > ~~c) tenha destinação exclusiva a uso na pecuária, apicultura, aqüicultura, avicultura, cunicultura, ranicultura ou sericicultura;~~ *(redação anterior)*
 
 V - para uso exclusivo na agricultura: (Convênio ICMS-100/97, cláusula primeira, IV e XII, este último acrescentado pelo Convênio ICMS-25/03): (Redação dada ao inciso pelo Decreto 47.858 de 03-06-2003; DOE 04-06-2003; efeitos a partir de 1º-05-2003)
@@ -36187,10 +35679,6 @@ c) sejam observadas as disposições das legislações pertinentes;
 > ~~VI- semente destinada à semeadura, observado o disposto no § 2º, desde que:~~ *(redação anterior)*
 
 > ~~a) a semente seja certificada ou fiscalizada de acordo com as normas expedidas pelos órgãos competentes do Ministério da Agricultura e do Abastecimento e das Secretarias de Agricultura;~~ *(redação anterior)*
-
-> ~~b) as operações sejam realizadas por contribuintes registrados na Secretaria da Agricultura para o exercício da atividade de produção ou comercialização de sementes;~~ *(redação anterior)*
-
-> ~~c) sejam observadas as disposições das legislações pertinentes;~~ *(redação anterior)*
 
 VII - alho em pó, sorgo, milheto, sal mineralizado, farinhas de peixe, de ostra, de carne, de osso, de pena, de sangue e de víscera, calcário calcítico, caroço de algodão, farelos e tortas de algodão, de babaçu, de cacau, de amendoim, de linhaça, de mamona, de milho e de trigo, farelos de arroz, de girassol, de glúten de milho, de gérmen de milho desengordurado, de quirera de milho, de casca e de semente de uva e de polpa cítrica, glúten de milho, silagens de forrageiras e de produtos vegetais, feno, óleos de aves, resíduos de óleo e gordura de origem animal ou vegetal, descartados por empresas do ramo alimentício, e outros resíduos industriais, destinados à alimentação animal ou ao emprego na fabricação de ração animal. (Redação dada ao inciso pelo Decreto 66.054, de 29-09-2021; DOE 30-09-2021; em vigor em 1º de janeiro de 2022)
 
@@ -36326,15 +35814,7 @@ IV - aveia e farelo de aveia, destinados à alimentação animal ou ao emprego n
 
 > ~~Artigo 10 (INSUMOS AGROPECUÁRIOS - RAÇÕES E ADUBOS) - Fica reduzida em 30% (trinta por cento) a base de cálculo do imposto incidente nas saídas interestaduais dos seguintes insumos agropecuários (Convênio ICMS 100/97, cláusula segunda, com alterações do Convênio ICMS 57/03, 149/05 e 150/05, cláusula primeira I, Convênio ICMS 100/97, cláusulas quinta e sétima, Convênio ICMS 5/99, cláusula primeira, IV, 29 e Convênio ICMS 18/05, cláusula primeira, V, "h"):~~ *(redação anterior)*
 
-> ~~I - milho e milheto, quando destinados a produtor, a cooperativa de produtores, a indústria de ração animal ou a órgão oficial de fomento e desenvolvimento agropecuário vinculado ao Estado;~~ *(redação anterior)*
-
-> ~~II - farelos e tortas de soja e de canola, farelos de suas cascas e sojas desativadas e seus farelos, quando destinados à alimentação animal ou ao emprego na fabricação de ração animal;~~ *(redação anterior)*
-
-> ~~III - amônia, uréia, sulfato de amônio, nitrato de amônio, nitrocálcio, MAP (mono-amônio fosfato), DAP (diamônio fosfato), cloreto de potássio, adubos simples ou composto, fertilizantes, DL Metionina e seus análogos, produzidos para uso na agricultura ou na pecuária, apicultura, aqüicultura, avicultura, cunicultura, ranicultura ou sericicultura;~~ *(redação anterior)*
-
 > ~~IV - aveia e farelo de aveia, destinados à alimentação animal ou ao emprego na fabricação de ração animal.~~ *(redação anterior)*
-
-> ~~§ 1º - Não se exigirá o estorno proporcional do crédito do imposto relativo às mercadorias beneficiadas com a redução de base de cálculo prevista neste artigo.~~ *(redação anterior)*
 
 > ~~§ 2º - Este benefício vigorará até 30 de abril de 2008. (redação dada ao artigo 10 do anexo II pelo inciso VI do Decreto 50.513, de 15 de fevereiro de 2006, efeitos a partir de 09 de janeiro de 2006).~~ *(redação anterior)*
 
@@ -36737,10 +36217,6 @@ V – Revogado pelo Decreto 65.255, de 15-10-2020, DOE 16-10-2020; efeitos a par
 
 > ~~§ 3° - Em relação ao disposto nos incisos IV e V, este benefício terá aplicação até 30 de abril de 2007 (Convênios ICMS-01/07, cláusula segunda, e ICMS-05/07, cláusula primeira, VIII). (Redação dada ao parágrafo pelo artigo 1º do Decreto 51.639, de 12 de março de 2007; DOE 13-03-2007; Efeitos a partir de 01-01-2007)~~ *(redação anterior)*
 
-> ~~§ 3° - Em relação ao disposto nos incisos IV e V, este benefício terá aplicação até 31 de julho de 2007 (Convênio ICMS-48/07, cláusula primeira, XXVII). (Redação dada ao parágrafo pelo Decreto 51.808, de 16-05-2007; DOE 17-05-2007; Efeitos a partir de 01-05-2007)~~ *(redação anterior)*
-
-> ~~§ 3° - Em relação ao disposto nos incisos IV e V, este benefício terá aplicação até 30 de abril de 2007 (Convênios ICMS-01/07, cláusula segunda, e ICMS-05/07, cláusula primeira, VIII). (Redação dada ao parágrafo pelo artigo 1º do Decreto 51.639, de 12 de março de 2007; DOE 13-03-2007; Efeitos a partir de 01-01-2007)~~ *(redação anterior)*
-
 > ~~§ 3º - Em relação ao disposto nos incisos IV e V este benefício terá aplicação até 31 de dezembro de 2006.~~ *(redação anterior)*
 
 § 4º - Não se exigirá o estorno proporcional do crédito do imposto relativo às mercadorias beneficiadas com a redução de base de cálculo prevista neste artigo.(Parágrafo acrescentado pelo Decreto 50.436 de 28-12-2005; DOE 29-12-2005; efeitos a partir de 29-12-2005)
@@ -36937,28 +36413,6 @@ Artigo 23 - Revogado pelo Decreto 57.684, de 27-12-2011; DOE 28-12-2011; Efeitos
 > ~~Artigo 23 - (INTERNET - PROVEDOR DE ACESSO) - Fica reduzida a base de cálculo do imposto incidente na prestação onerosa de serviço de comunicação, na modalidade acesso à Internet, de forma que a carga tributária resulte no percentual de 5% (cinco por cento) do valor da prestação (Convênio ICMS-78/01, cláusulas primeira e segunda). (Acrescentado o artigo pelo inciso IX do art. 2º do Decreto 46.027 de 22/08/01; DOE 23/08/01; efeitos a partir de 09/08/2001)~~ *(redação anterior)*
 > *NOTA - V. COMUNICADO CAT-47/01, de 31/08/2001. Esclarece sobre a redução de base de cálculo nos serviços de comunicação na modalidade acesso à internet.*
 
-> ~~§ 1º - O benefício previsto neste artigo:~~ *(redação anterior)*
-
-> ~~1 - compreende:~~ *(redação anterior)*
-
-> ~~a) o provimento de acesso, assim entendido a conexão de usuários à internet, realizada por provedor de acesso;~~ *(redação anterior)*
-
-> ~~b) os serviços prestados diretamente pelo provedor de acesso aos seus assinantes, desde que incluídos no preço cobrado em relação ao serviço referido na alínea anterior;~~ *(redação anterior)*
-
-> ~~2 - não compreende os demais serviços usualmente praticados pelos provedores de acesso, tais como a hospedagem de páginas empresariais e a comunicação de publicidade e propaganda na rede ("banners");~~ *(redação anterior)*
-
-> ~~3 - é opcional e sua adoção pelo contribuinte implicará vedação:~~ *(redação anterior)*
-
-> ~~a) ao aproveitamento de quaisquer créditos;~~ *(redação anterior)*
-
-> ~~b) à utilização de qualquer outro benefício fiscal;~~ *(redação anterior)*
-
-> ~~4 - fica condicionado ao regular cumprimento da obrigação principal, na forma e no prazo estabelecidos neste regulamento.~~ *(redação anterior)*
-
-> ~~§ 2º - O contribuinte declarará a sua opção em termo lavrado no livro Registro de Utilização de Documentos Fiscais e Termos de Ocorrências, devendo a renúncia a ela ser objeto de novo termo, que produzirá efeitos, em cada caso, por período não inferior a 12 (doze) meses, contados do primeiro dia do mês subseqüente ao da lavratura do correspondente termo.~~ *(redação anterior)*
-
-> ~~§ 3º - O não cumprimento do disposto no item 4 do § 1º implica perda do benefício a partir do mês subseqüente àquele em que se verificar o inadimplemento.~~ *(redação anterior)*
-
 > ~~§ 4º - Na hipótese do parágrafo anterior, ocorrendo o recolhimento do débito fiscal ou requerido seu parcelamento, o benefício ficará restabelecido a partir do mês subseqüente ao da regularização.~~ *(redação anterior)*
 
 > ~~§ 5º - Este benefício vigorará até 31 de dezembro de 2002.~~ *(redação anterior)*
@@ -37031,10 +36485,6 @@ BCST= [(BcR+ IPI+ Dd)x(1 + MVA)], onde:~~ *(redação anterior)*
 
 > ~~§ 1º - A redução corresponderá ao valor obtido pela aplicação de um dos percentuais abaixo indicados, sobre a base de cálculo da operação:~~ *(redação anterior)*
 
-> ~~1 - 4,90% (quatro inteiros e noventa centésimos por cento), nas operações tributadas pela alíquota de 7%;~~ *(redação anterior)*
-
-> ~~2 - 5,19% (cinco inteiros e dezenove centésimos por cento), nas operações tributadas pela alíquota de 12%.~~ *(redação anterior)*
-
 > ~~§ 2º - A Nota Fiscal que acobertar as operações indicadas no "caput" deverá conter, além dos demais requisitos, as seguintes indicações:~~ *(redação anterior)*
 
 > ~~1 - a identificação dos produtos pelos respectivos códigos da TIPI;~~ *(redação anterior)*
@@ -37066,14 +36516,6 @@ BCST= [(BcR+ IPI+ Dd)x(1 + MVA)], onde:~~ *(redação anterior)*
 > ~~§ 6º - Não se exigirá o estorno proporcional do crédito do imposto relativo às mercadorias beneficiadas com a redução de base de cálculo prevista neste artigo.(Acrescentado o § 4º pelo inciso XV do art. 2º do Decreto 50.436 de 28-12-2005; DOE 29-12-2005; efeitos a partir de 29-12-2005)~~ *(redação anterior)*
 
 > ~~Artigo 24 (PNEUS - CÂMARAS-DE-AR) - Fica reduzida a base de cálculo do imposto incidente na operação interestadual, realizada por estabelecimento fabricante e importador, com pneumáticos novos de borracha e câmaras-de-ar de borracha, classificados, respectivamente, nas posições 4011 e 4013 da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH, do valor das contribuições para o PIS/PASEP e a COFINS correspondente à aplicação dos percentuais indicados no § 1º, quando tais tributos forem cobrados de acordo com a sistemática prevista na Lei 10.485, de 3 de julho de 2002 (Convênio ICMS- 127/02). (Acrescentado o art. 24 pelo inciso VIII do art. 2° do Decreto 47.278de 29-10-2002; DOE 30-10-2002; efeitos a partir de 14-10-2002)~~ *(redação anterior)*
-
-> ~~§ 1º - A redução corresponderá ao valor obtido pela aplicação de um dos percentuais abaixo indicados, sobre a base de cálculo da operação:~~ *(redação anterior)*
-
-> ~~1 - 4,90% (quatro inteiros e noventa centésimos por cento), nas operações tributadas pela alíquota de 7%;~~ *(redação anterior)*
-
-> ~~2 - 5,19% (cinco inteiros e dezenove centésimos por cento), nas operações tributadas pela alíquota de 12%.~~ *(redação anterior)*
-
-> ~~§ 2º - A Nota Fiscal que acobertar as operações indicadas no "caput" deverá conter, além dos demais requisitos, as seguintes indicações:~~ *(redação anterior)*
 
 > ~~1 - a identificação dos produtos pelos respectivos códigos da TIPI ;~~ *(redação anterior)*
 
@@ -37532,7 +36974,7 @@ c) esteja credenciado perante a Secretaria da Fazenda, nas demais hipóteses de 
 
 § 3º - Revogado pelo Decreto 58.761, de 20-12-2012; DOE 21-12-2012; efeitos a partir de 01-01-2013.
 
-§ 3° - Este benefício vigorará até 31 de dezembro de 2012.
+> ~~§ 3° - Este benefício vigorará até 31 de dezembro de 2012.~~ *(redação anterior)*
 
 § 4º - A redução de base de cálculo prevista neste artigo não se aplica às saídas internas destinadas a consumidor ou usuário final. (Redação dada ao parágrafo pelo Decreto 67.524, de 27-02-2023, DOE 28-02-2023; Efeitos desde 15 de janeiro de 2023)
 
@@ -38579,8 +38021,6 @@ VII - retenção de clientes.
 
 > ~~2 - não possua:~~ *(redação anterior)*
 
-> ~~a) débitos fiscais inscritos na dívida ativa deste Estado;~~ *(redação anterior)*
-
 > ~~b) débitos do imposto declarados e não pagos;~~ *(redação anterior)*
 
 > ~~c) Auto de Infração e Imposição de Multa - AIIM relativo a crédito indevido do imposto;~~ *(redação anterior)*
@@ -38917,11 +38357,7 @@ c) o Auto de Infração e Imposição de Multa - AIIM ainda não julgado definit
 
 > ~~§ 1º - O benefício previsto neste artigo condicionase a que:~~ *(redação anterior)*
 
-> ~~1 - o contribuinte esteja em situação regular perante o fisco;~~ *(redação anterior)*
-
 > ~~2 - o contribuinte não possua, por qualquer dos seus estabelecimentos:~~ *(redação anterior)*
-
-> ~~a) débitos fiscais inscritos na dívida ativa deste Estado;~~ *(redação anterior)*
 
 > ~~b) débitos do imposto declarados e não pagos a partir do 31º dia da data de vencimento;~~ *(redação anterior)*
 
@@ -38953,17 +38389,9 @@ c) o Auto de Infração e Imposição de Multa - AIIM ainda não julgado definit
 
 > ~~§ 2º - Caso o contribuinte:~~ *(redação anterior)*
 
-> ~~1 - opte pela aplicação do disposto no inciso II:~~ *(redação anterior)*
-
-> ~~a) a opção deverá ser declarada em termo lavrado no livro Registro de Utilização de Documentos Fiscais e Termos de Ocorrências, devendo a renúncia a ela ser objeto de novo termo, que produzirá efeitos, em cada caso, por período não inferior a 12 (doze) meses, contados do primeiro dia do mês subseqüente ao da lavratura do correspondente termo;~~ *(redação anterior)*
-
 > ~~b) não se aplica o disposto no artigo 71 do RICMS:~~ *(redação anterior)*
 
 > ~~c) eventual saldo credor decorrente das operações realizadas no âmbito do benefício deverá ser estornado, seis meses após o período de referência em que foi gerado, até o limite do saldo credor disponível nesta data.~~ *(redação anterior)*
-
-> ~~2 - deixe de observar o disposto no § 1º, a disciplina prevista neste artigo não será aplicável a partir do primeiro dia mês seguinte ao da ocorrência do fato;~~ *(redação anterior)*
-
-> ~~3 - regularize sua situação referida no item 2, poderá ser aplicada a disciplina prevista neste artigo a partir do primeiro dia do mês subseqüente à data da regularização.~~ *(redação anterior)*
 
 > ~~§ 3° - Este benefício vigorará até 31 de dezembro de 2012. (Redação dada ao parágrafo pelo Decreto 56.850, de 18-03-2011; DOE 19-03-2011; Efeitos a partir de 01-04-2011)~~ *(redação anterior)*
 
@@ -39617,8 +39045,6 @@ b) consumidor ou usuário final.
 
 > ~~§ 1º - A fruição do benefício previsto neste artigo fica condicionada a que seja concedido regime especial ao estabelecimento fabricante dos produtos indicados no "caput", nos termos de disciplina estabelecida pela Secretaria da Fazenda.~~ *(redação anterior)*
 
-> ~~§ 2º - Não se exigirá o estorno proporcional do crédito do imposto relativo às mercadorias beneficiadas com a redução de base de cálculo prevista neste artigo.~~ *(redação anterior)*
-
 Artigo 67 (VEICULAÇÃO DE MENSAGENS DE PUBLICIDADE E PROPAGANDA EM MÍDIA EXTERIOR) - Fica reduzida a base de cálculo do imposto incidente na prestação de serviço de comunicação, na modalidade de veiculação de mensagens de publicidade e propaganda em mídia exterior, de forma que a carga tributária corresponda ao percentual de 5% (cinco por cento) (Convênio ICMS 45/14). (Redação dada ao "caput" do artigo pelo Decreto 67.383, de 20-12-2022, DOE 21-12-2022; Em vigor em 16 de janeiro de 2023)
 > *NOTA - VIGOROU ATÉ 31-12-2024*
 
@@ -40267,8 +39693,6 @@ Acrescentados os inciso de VIII a XIII pelo inciso I do art. 1º do Decreto 48.1
 
 > ~~Artigo 7º (MONITOR DE VÍDEO E TELEFONE CELULAR) - Na saída dos produtos adiante indicados, classificados nos seguintes códigos da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH, promovida pelo estabelecimento fabricante, este estabelecimento, em substituição ao aproveitamento de quaisquer créditos, poderá optar pelo crédito de importância equivalente à aplicação de 6,2% (seis inteiros e dois décimos por cento) sobre o valor de sua operação de saída (Lei 6.374/89, art. 38, § 6º):~~ *(redação anterior)*
 
-> ~~I - monitor de vídeo com tubo de raios catódicos policromático, para computador - 8471.60.72;~~ *(redação anterior)*
-
 > ~~II - monitor de vídeo de LCD (Cristal Líqüido), para computador - 8471.60.74;~~ *(redação anterior)*
 
 > ~~III - telefone celular atributo AB, tecnologia digital Dual CDMA/AMPS/GSM/TDMA - 8525.20.22.~~ *(redação anterior)*
@@ -40330,27 +39754,9 @@ Artigo 8º (NOVILHO PRECOCE) – Revogado pelo Decreto 65.255, de 15-10-2020, DO
 
 > ~~I - 50% (cinqüenta por cento), se o animal a ser abatido apresentar as seguintes características:~~ *(redação anterior)*
 
-> ~~a) ter, no máximo, 2 (dois) dentes incisivos permanentes ou idade inferior a 2 (dois) anos e peso igual ou superior a 225 (duzentos e vinte e cinco) quilogramas de carcaça, para os machos castrados, e a 180 (cento e oitenta) quilogramas, para as fêmeas;~~ *(redação anterior)*
-
-> ~~b) não ter dente incisivo permanente ou ter idade inferior a 1 (um) ano e 6 (seis) meses e ter peso igual ou superior a 225 (duzentos e vinte e cinco) quilogramas de carcaça, para os machos não castrados;~~ *(redação anterior)*
-
-> ~~II - 25% (vinte e cinco por cento), se o animal tiver no máximo 4 (quatro) dentes incisivos permanentes ou idade inferior a 2 (dois) anos e 6 (seis) meses e o peso igual ou superior a 225 (duzentos e vinte e cinco) quilogramas de carcaça, para os machos castrados, e a 180 (cento e oitenta) quilogramas, para as fêmeas.~~ *(redação anterior)*
-
-> ~~§ 1º - Além dos requisitos previstos nos incisos I e II, o animal deverá possuir, por ocasião do abate, de 1(um) a 10 (dez) milímetros de gordura de cobertura da carcaça.~~ *(redação anterior)*
-
-> ~~§ 2º - O benefício previsto neste artigo fica condicionado a que:~~ *(redação anterior)*
-
-> ~~1 - o estabelecimento rural esteja inscrito no cadastro dos produtores pecuários, conforme previsto no Decreto 40.152, de 23-6-95 que instituiu o Programa de Produção de Carne Qualificada de Bovídeos;~~ *(redação anterior)*
-
 > ~~2 - o estabelecimento abatedor seja credenciado pela Secretaria de Agricultura e Abastecimento~~ *(redação anterior)*
 
-> ~~3 - sejam indicados no documento fiscal que acompanhar o gado destinado ao abate, além dos demais requisitos, o número da inscrição de que trata o item 1 e a seguinte expressão "Operação Enquadrada no Programa Instituído pelo Decreto n° 40.152/95";~~ *(redação anterior)*
-
-> ~~4 - o atendimento das exigências previstas neste artigo seja atestado em documento expedido por técnicos do Serviço de Inspeção de Produtos de Origem Animal do Ministério da Agricultura e do Abastecimento ou da Secretaria de Agricultura e Abastecimento.~~ *(redação anterior)*
-
 > ~~§ 3º - Constatado que o animal não atendia às exigências dos incisos I e II e do § 1º deste artigo, o crédito eventualmente deduzido deverá ser recolhido no prazo de 5 (cinco) dias, contado do abate com atualização monetária e acréscimos legais.~~ *(redação anterior)*
-
-> ~~§ 4º - A fruição do benefício previsto neste artigo será feita por opção do titular do estabelecimento, em substituição ao aproveitamento de quaisquer créditos fiscais relacionados com a aquisição ou produção do novilho.~~ *(redação anterior)*
 
 > ~~§ 5º - A vedação prevista no parágrafo anterior não se aplicará se o titular do estabelecimento optar pela aplicação dos percentuais de 45% (quarenta e cinco por cento) e 20% (vinte por cento), em substituição aos previstos nos incisos I e II, respectivamente, opção essa que será registrada no livro fiscal e, se for o caso, comunicada por escrito ao estabelecimento abatedor.~~ *(redação anterior)*
 
@@ -40430,8 +39836,6 @@ Artigo 9º - Revogado pelo Decreto 51.520, de 29-01-2007; DOE 30-01-2007; Efeito
 > ~~b) e tenham como matéria-prima principal, utilizada na sua fabricação, produto agropecuário.~~ *(redação anterior)*
 
 > ~~§ 2º - O crédito correspondente ao percentual de que trata este artigo condiciona-se a que: (Redação dada ao § 2º pelo inciso II do art. 1° do Decreto 47.452 de 16-12-2002; DOE 17-12-2002; efeitos a partir de 17-12-2002)~~ *(redação anterior)*
-
-> ~~1 - a operação de saída seja tributada ou, não o sendo, haja expressa previsão de manutenção do crédito;~~ *(redação anterior)*
 
 > ~~2 - as mercadorias relacionadas no "caput" sejam industrializadas neste Estado. (NR)";~~ *(redação anterior)*
 
@@ -40546,8 +39950,6 @@ Artigo 14 (ADESIVO HIDROXILADO - GARRAFAS PET) - O fabricante de adesivo hidroxi
 > ~~2 - poderá ser efetuado sem prejuízo dos demais créditos.~~ *(redação anterior)*
 
 > ~~§ 2º - Não se compreende na operação de saída referida neste artigo aquela cujo produto seja objeto de posterior retorno, real ou simbólico.~~ *(redação anterior)*
-
-> ~~§ 3º - Este benefício vigorará até 31 de dezembro de 2004.~~ *(redação anterior)*
 
 Artigo 15 (MALTE PARA A FABRICAÇÃO DE CERVEJA OU CHOPE) - Na saída de malte, classificado nos códigos 1107.10.10 ou 1107.20.10 da Nomenclatura Comum do Mercosul - NCM, promovida pelo estabelecimento fabricante, este estabelecimento fica autorizado a creditar-se de importância equivalente à aplicação de 6,5% (seis inteiros e cinco décimospor cento) sobre o valor de sua saída interna, e de 2,9% (dois inteiros e nove décimos por cento) sobre o valor de sua saída interestadual (Convênio ICMS 190/17). (Redação dado ao “caput” do artigo pelo Decreto 66.391, de 28-12-2021; DOE 29-12-2021; em vigor em 1º de janeiro de 2022)
 
@@ -40812,11 +40214,11 @@ a) globalmente, em cada ano, a até 0,2% (dois décimos por cento) da parte esta
 > ~~a) globalmente, em cada ano, a até 0,2% (dois décimos por cento) da parte estadual da arrecadação anual do ICMS relativa ao ano imediatamente anterior, sendo que, para o exercício de 2024, o montante máximo correspondente ao limite global será de R$ 100.000.000,00 (cem milhões de reais); (Redação dada à alinea pelo Decreto 68.536, de 20-05-2024, DOE 21-05-2024)  
 NOTA - V. RESOLUÇÃO SFP-18/24, de 23-05-2024 (DOE 27-05-2024). Fixa data inicial para destinação de recursos para apoio financeiro a projetos culturais no âmbito do Programa de Ação Cultural – PAC e a projetos desportivos no âmbito do Programa de Incentivo ao Esporte – PIE no exercício de 2024.~~ *(redação anterior)*
 
-> ~~a) globalmente, em cada ano, a até 0,2% (dois décimos por cento) da parte estadual da arrecadação anual do ICMS relativa ao ano imediatamente anterior, sendo que, para o exercício de 2023, o montante máximo correspondente ao limite global será de R$ 100.000.000,00 (cem milhões de reais); (Redação dada à alinea pelo Decreto 67.382, de 20-12-2022, DOE 21-12-2022; em vigor em 1º de janeiro de 2023)  
-NOTA - V. RESOLUÇÃO SFP-11/22, de 04-03-2022 (DOE 05-03-2022). Fixa data inicial para destinação de recursos para apoio financeiro a projetos culturais no âmbito do Programa de Ação Cultural – PAC e a projetos desportivos no âmbito do Programa de Incentivo ao Esporte – PIE no exercício de 2022.~~ *(redação anterior)*
+> ~~a) globalmente, em cada ano, a até 0,2% (dois décimos por cento) da parte estadual da arrecadação anual do ICMS relativa ao ano imediatamente anterior, sendo que, para o exercício de 2023, o montante máximo correspondente ao limite global será de R$ 100.000.000,00 (cem milhões de reais); (Redação dada à alinea pelo Decreto 67.382, de 20-12-2022, DOE 21-12-2022; em vigor em 1º de janeiro de 2023)~~ *(redação anterior)*
 > *NOTA - V. RESOLUÇÃO SFP-19/23, de 12-04-2023 (DOE 13-04-2023). Fixa data inicial para destinação de recursos para apoio financeiro a projetos culturais no âmbito do Programa de Ação Cultural – PAC e a projetos desportivos no âmbito do Programa de Incentivo ao Esporte – PIE no exercício de 2023.*
 
-a) globalmente, em cada ano, a até 0,2% (dois décimos por cento) da parte estadual da arrecadação anual do ICMS relativa ao ano imediatamente anterior, sendo que, para o exercício de 2022, o montante máximo correspondente ao limite global será de R$ 100.000.000,00 (cem milhões de reais); (Redação dada à alínea pelo Decreto 66.391, de 28-12-2021; DOE 29-12-2021; em vigor em 1º de janeiro de 2022)
+> ~~a) globalmente, em cada ano, a até 0,2% (dois décimos por cento) da parte estadual da arrecadação anual do ICMS relativa ao ano imediatamente anterior, sendo que, para o exercício de 2022, o montante máximo correspondente ao limite global será de R$ 100.000.000,00 (cem milhões de reais); (Redação dada à alínea pelo Decreto 66.391, de 28-12-2021; DOE 29-12-2021; em vigor em 1º de janeiro de 2022)  
+NOTA - V. RESOLUÇÃO SFP-11/22, de 04-03-2022 (DOE 05-03-2022). Fixa data inicial para destinação de recursos para apoio financeiro a projetos culturais no âmbito do Programa de Ação Cultural – PAC e a projetos desportivos no âmbito do Programa de Incentivo ao Esporte – PIE no exercício de 2022.~~ *(redação anterior)*
 
 > ~~a) globalmente, em cada ano, a critério da Secretaria da Fazenda, a até 0,2% (dois décimos por cento) parte estadual da arrecadação anual do ICMS relativa ao ano imediatamente anterior;~~ *(redação anterior)*
 > *NOTA - V. RESOLUÇÃO SFP-3/21, de 14-01-2021 (DOE 15-01-2021). Dispõe sobre os recursos disponíveis no exercícios de 2021, 2022 e 2023 para apoio financeiro a projetos culturais no âmbito do Programa de Ação Cultural - PAC, instituído pela Lei 12.268-2006.*
@@ -41264,7 +40666,7 @@ a) globalmente, em cada ano, a até 0,2% (dois décimos por cento) da parte esta
 > ~~a) globalmente, em cada ano, a até 0,2% (dois décimos por cento) da parte estadual da arrecadação anual do ICMS relativa ao ano imediatamente anterior, sendo que, para o exercício de 2022, o montante máximo correspondente ao limite global será de R$ 60.000.000,00 (sessenta milhões de reais); (Redação dada à alínea pelo Decreto 66.391, de 28-12-2021; DOE 29-12-2021; em vigor em 1º de janeiro de 2022)~~ *(redação anterior)*
 > *NOTA - V. RESOLUÇÃO SFP-11/22, de 04-03-2022 (DOE 05-03-2022). Fixa data inicial para destinação de recursos para apoio financeiro a projetos culturais no âmbito do Programa de Ação Cultural – PAC e a projetos desportivos no âmbito do Programa de Incentivo ao Esporte – PIE no exercício de 2022.*
 
-a) globalmente, em cada ano, a critério da Secretaria da Fazenda, a até 0,2% (dois décimos por cento) da parte estadual da arrecadação anual do ICMS relativa ao ano imediatamente anterior;
+> ~~a) globalmente, em cada ano, a critério da Secretaria da Fazenda, a até 0,2% (dois décimos por cento) da parte estadual da arrecadação anual do ICMS relativa ao ano imediatamente anterior;~~ *(redação anterior)*
 > *NOTA - V. RESOLUÇÃO SFP-4/21, de 14-01-2021 (DOE 15-01-2021). Dispõe sobre os recursos disponíveis no exercícios de 2021, 2022 e 2023 para apoio financeiro a projetos desportivos no âmbito do Programa de Incentivo ao Esporte, nos termos do § 2º do art. 16 da Lei 13.918-2009.*
 > *NOTA - V. RESOLUÇÃO SFP-48/20, de 01-06-2020 (DOE 02-06-2020). Fixa o montante máximo (limite global) de recursos disponíveis no exercício de 2020 para apoio financeiro a projetos desportivos no âmbito do Programa de Incentivo ao Esporte, nos termos do § 2º do artigo 16 da Lei 13.918, de 22-12-2009.*
 
@@ -42239,8 +41641,6 @@ d) o estabelecimento com atividade preponderante de fabricação de telefone cel
 
 > ~~Artigo 3º - Os contribuintes do ICMS serão enquadrados nos CPRs adiante indicados na conformidade do código de Classificação Nacional de Atividades Econômicas - CNAE em que estiver enquadrado, no seu regime de tributação do imposto ou no seu porte econômico, conforme segue:~~ *(redação anterior)*
 
-> ~~I - CPR 1031:~~ *(redação anterior)*
-
 > ~~a) 15237,15911 a 15954, 21105 a 21490, 23108 a 23302, 24112 a 24996, 25216 a 25291, 26204, 27138 a 27413, 27499 a 27529, 28118 a 28215, 28312 a 28991, 29130, 29157, 29246, 29254, 29513 a 29548, 29718 a 29963, 30112 a 30228, 31119 a 31410, 31518, 31810 a 31992, 32107 a 32301, 32905, 33103 a 33502, 33910 a 33944, 34100, 34207, 34509, 35114 a 35211, 35238, 35327 a 35912, 36927 a 36951, 36978 e 36994;(Redação dada à alínea "a" pelo inciso III do art. 1º do Decreto 49.016 de 06-10-2004; DOE 07-10-2004; produzindo em relação aos fatos geradores ocorridos a partir de 01-10-2004)~~ *(redação anterior)*
 
 > ~~a) 15237, 15911 a 15954, 21105 a 21490, 23108 a 23302, 24112 a 24996, 25216 a 25291, 26204, 27138 a 27413, 27499 a 27529, 28118 a 28991, 29114 a 29963, 30112 a 30228, 31119 a 31410, 31518, 31810 a 31992, 32107 a 32301, 32905, 33103 a 33502, 33910 a 33944, 34100, 34207, 34509, 35114 a 35211, 35238, 35327 a 35912, 36927 a 36951, 36978 e 36994 (Redação dada à alínea pelo Decreto 48.034, de 19-08-2003; DOE de 20-08-2003; efeitos para fatos geradores ocorridos a partir de 01-08-2003).~~ *(redação anterior)*
@@ -42262,8 +41662,6 @@ d) o estabelecimento com atividade preponderante de fabricação de telefone cel
 > ~~II - CPR 1090, em relação às hipóteses previstas no § 1º, itens 4, 5, 6, 7, 8 e 9 e no § 2º; (Redação dada ao inciso II pelo inciso XXII do artigo 1° do Decreto 45.644 de 26/01/2001; DOE 27/01/2001; efeitos a partir dos fatos geradores ocorridos a partir 1º dia do mês subseqüente ao da publicação deste decreto)~~ *(redação anterior)*
 
 > ~~II - CPR 1090, em relação às hipóteses previstas no § 2º, alíneas "d", "e", "f", "g" e "h" e no § 3º;~~ *(redação anterior)*
-
-> ~~III - CPR 1100:~~ *(redação anterior)*
 
 > ~~a) 01112 a 01708, 02119 a 02135; (Redação dada à alínea "a" pelo inciso XIV do art. 1º do Decreto 48.034, de 19-08-2003; DOE de 20-08-2003; efeitos para fatos geradores ocorridos a partir de 1º-08-2003).~~ *(redação anterior)*
 
@@ -42298,8 +41696,6 @@ d) o estabelecimento com atividade preponderante de fabricação de telefone cel
 > ~~IV - CPR 1150 - 64203;~~ *(redação anterior)*
 
 > ~~V - CPR 1160, em relação ao estabelecimento enquadrado no regime de estimativa, independente do código CNAE em que estiver classificado;~~ *(redação anterior)*
-
-> ~~VI - CPR 1200:~~ *(redação anterior)*
 
 > ~~a) 15431;~~ *(redação anterior)*
 
@@ -42448,8 +41844,6 @@ d) o estabelecimento com atividade preponderante de fabricação de telefone cel
 > ~~1 - no que se refere ao imposto retido, na qualidade de sujeito passivo por substituição tributária, 80% (oitenta por cento) do seu montante será recolhido até o 3º dia útil do mês subseqüente ao da ocorrência do fato gerador - CPR 1031 e o restante, até o dia 10 (dez) do correspondente mês - CPR 1100;~~ *(redação anterior)*
 
 > ~~2 - no que se refere ao imposto decorrente das operações próprias, 95% (noventa e cinco por cento) será recolhido até o 3º dia útil do mês subseqüente ao da ocorrência do fato gerador - CPR 1031 e o restante, até o dia 10 (dez) do correspondente mês - CPR 1100~~ *(redação anterior)*
-
-> ~~§ 3º - Em relação ao estabelecimento refinador de petróleo e suas bases, observar-se-á o que segue:~~ *(redação anterior)*
 
 > ~~a) no que se refere ao imposto retido, na qualidade de sujeito passivo por substituição tributária, 80% (oitenta por cento) do seu montante será recolhido até o 3º dia útil do mês subseqüente ao da ocorrência do fato gerador - CPR 1031 e o restante, até o dia 10 (dez) do correspondente mês - CPR 1100;~~ *(redação anterior)*
 
@@ -44236,14 +43630,10 @@ Parte II - Acordos que prevêem a substituição tributária nas operações pro
 ITEM | ESTADO | ACORDO | EFEITOS  
 1 | Alagoas (Redação dada ao item pelo Decreto 56.334 , de 27-10-2010; DOE 28-10-2010) | Protocolo ICMS-106/08, de 16-11-08 | Vide § 3º da Cláusula primeira
 
-> ~~1 | Alagoas | Protocolo ICMS-106/08, de 16-11-08 | a partir de 01.1.09~~ *(redação anterior)*
-
 2 | Ceará | Protocolo ICMS-13/08, de 24-03-08 | Vide Parágrafo único da Cláusula oitava  
 3 | Mato Grosso | Protocolo ICMS-10/08,de 5-03-08 | Vide Parágrafo único da Cláusula décima nona  
 4 | Minas Gerais | Protocolo ICMS-36/09, de 5-06-09 | a partir de 01.8.09  
 5 | Paraná (Redação dada ao item pelo Decreto 56.334 , de 27-10-2010; DOE 28-10-2010) | Protocolo ICMS 77/10, de 26-3-10 | a partir de 01.5.10
-
-> ~~5 | Paraná | Protocolo ICMS-02/09, de 19-03-09 | a partir de 01.6.09~~ *(redação anterior)*
 
 6 | Pernambuco | Protocolo ICMS-93/08, de 30-09-08 | Vide Cláusula oitava  
 7 | Rio Grande do Sul | Protocolo ICMS-98/09, de 23-07-09 | a partir de 01.9.09  
@@ -44356,8 +43746,6 @@ ITEM | ESTADO | ACORDO | EFEITOS
 Parte II - Acordos que prevêem a substituição tributária nas operações promovidas por remetente localizado em outra unidade federada com destino a estabelecimento paulista.  
 ITEM | ESTADO | ACORDO | EFEITOS  
 1 | Alagoas (Redação dada ao item pelo Decreto 56.334 , de 27-10-2010; DOE 28-10-2010) | Protocolo ICMS-105/08, de 16-11-08 | Vide § 3º da Cláusula primeira
-
-> ~~1 | Alagoas | Protocolo ICMS-105/08, de 16-11-08 | a partir de 01.1.09~~ *(redação anterior)*
 
 2 | Bahia | Protocolo ICMS-106/09, de 10-08-09 | a partir de 01.12.09  
 3 | Ceará | Protocolo ICMS-18/08, de 14-03-08 | Vide Parágrafo único da Cláusula oitava  
@@ -47222,95 +46610,6 @@ III - comprovante de recolhimento do imposto nos termos da alínea “a” do in
 
 > ~~§ 2º - A Secretaria da Fazenda, por meio, também, do regime especial previsto no "caput", observadas as demais exigências e condições, poderá autorizar o recolhimento do imposto até o dia 9 (nove) de cada mês em um único documento de arrecadação, relativamente às operações realizadas no mês anterior, dispensado o comprovante do recolhimento do imposto a cada operação.~~ *(redação anterior)*
 
-(Redação dada ao anexo pelo Decreto 68.223, de 19-12-2023, DOE 20-12-2023)
-
-Artigo 1º - Nas operações com mercadorias ou bens objeto de remessas internacionais processadas por intermédio do “SISCOMEX REMESSA” e promovidas pela Empresa Brasileira de Correios e Telégrafos - ECT ou por empresas de “courier”, quando o destinatário for paulista, o pagamento do imposto incidente será efetuado (Convênio ICMS 60/18):
-
-I - à ECT ou à empresa de “courier” pelo destinatário;
-
-II – à ECT ou à empresa de “courier” em nome do destinatário, nos casos do Programa Remessa Conforme - PRC previsto na legislação federal.
-
-Artigo 2º - O recolhimento do imposto relativo às operações referidas no artigo 1º deverá ser realizado a este Estado, pela Empresa Brasileira de Correios e Telégrafos - ECT e pelas empresas de “courier”, por meio da Guia Nacional de Recolhimento de Tributos Estaduais - GNRE ou do Documento de Arrecadação de Receitas Estaduais - DARE-SP, individualizado para cada remessa, em nome do destinatário paulista, com a respectiva identificação da ECT ou da empresa de “courier” responsável pelo recolhimento.
-
-§ 1º - O recolhimento a que se refere o “caput” poderá ser realizado em nome da ECT, para diversas remessas em um único DARE-SP, com o devido detalhamento das remessas incluídas em cada recolhimento.
-
-§ 2º - O imposto devido deverá ser recolhido nos seguintes prazos:
-
-I - tratando-se de empresa de “courier”:
-
-a) habilitada na modalidade “comum” nos termos da legislação federal, antes da retirada da mercadoria do recinto aduaneiro;
-
-b) habilitada na modalidade “especial” nos termos da legislação federal, até o 21º (vigésimo primeiro) dia subsequente ao da data de liberação da remessa;
-
-II - no caso da ECT, até o 21º (vigésimo primeiro) dia subsequente ao do pagamento a ela pelo destinatário ou em seu nome.
-
-Artigo 3º - A Empresa Brasileira de Correios e Telégrafos - ECT e as empresas de “courier” deverão enviar semestralmente, por meio eletrônico, na forma disciplinada pela Secretaria da Fazenda e Planejamento, as informações contidas no “SISCOMEX REMESSA” referente a todas as remessas internacionais, tributadas ou não, destinadas ao Estado de São Paulo, conforme prazos a seguir:
-
-I – para remessas com chegada ao país entre janeiro e junho: até 20 (vinte) de agosto do ano vigente;
-
-II – para remessas com chegada ao país entre julho e dezembro: até 20 (vinte) de fevereiro do ano subsequente.
-
-§ 1º - As informações de que trata o “caput” devem conter:
-
-I – dados da empresa informante: CNPJ, razão social;
-
-II – dados do destinatário: CPF ou CNPJ ou número do seu passaporte, quando houver, nome ou razão social, endereço;
-
-III – dados da mercadoria ou bem: número da declaração, data de desembaraço, valor aduaneiro da totalidade dos bens contidos na remessa internacional, descrição da mercadoria ou bem;
-
-IV – dados de tributos: valor recolhido do Imposto de Importação, valor recolhido do ICMS e sua respectiva data do recolhimento, número do documento de arrecadação.
-
-§ 2º - Em substituição ao envio por meio eletrônico de que trata o “caput”, as empresas poderão disponibilizar, em sistema próprio, consulta a estas informações à Secretaria da Fazenda e Planejamento.
-
-§ 3º - Nos casos de remessas postais internacionais, a ECT deverá, ainda, incluir nas informações prestadas o número do documento de origem (formato AAMMDDSSNNNNN, com a data no formato AAMMDD, SS sendo um sequencial independente para cada UF e para cada unidade dos correios, e NNNNN como sendo a quantidade de remessas constantes no lote).
-
-Artigo 4º - A mercadoria ou bem objeto de remessas internacionais nos termos do artigo 1º será acompanhada em seu transporte até o destinatário paulista dos seguintes documentos:
-
-I - conhecimento de transporte internacional;
-
-II - fatura comercial;
-
-III - comprovante de recolhimento do imposto nos termos da alínea “a” do inciso I do § 2º do artigo 2º ou declaração da Empresa Brasileira de Correios e Telégrafos - ECT ou da empresa de “courier” de que o recolhimento do imposto será realizado nos termos da alínea “b” do inciso I ou do inciso II do § 2º do artigo 2º.
-
-> ~~ANEXO XV - TRANSPORTE DE MERCADORIA DECORRENTE DE ENCOMENDA AÉREA INTERNACIONAL POR EMPRESA DE "COURIER" OU A ELA EQUIPARADA~~ *(redação anterior)*
-
-> ~~Artigo 1º - A mercadoria ou bem contidos em encomenda aérea internacional transportada por empresa de "courier" ou a ela equiparada, até sua entrega ao destinatário paulista, serão acompanhados, no seu transporte, do Conhecimento de Transporte Aéreo Internacional (AWB), da fatura comercial e, quando devido o imposto, da Guia Nacional de Recolhimento de Tributos Estaduais - GNRE ou, em caso de não-sujeição ao pagamento do imposto, pela guia de exoneração do ICMS, que poderá, quando exigida, ser providenciada pela empresa de "courier" na repartição fiscal competente (Convênio ICMS-59/95, com a cláusula terceira, § 3º, na redação do Convênio ICMS-106/95, cláusula terceira, e com a cláusula quarta, parágrafo único, acrescentado pelo Convênio ICMS-38/96, cláusula primeira).~~ *(redação anterior)*
-> *NOTA - V. PORTARIA CAT-24/20, de 10-03-2020 (DOE 11-03-2020). Dispõe sobre os procedimentos relacionados com a importação de mercadorias ou bens do exterior e estabelece demais providências.*
-
-> ~~Parágrafo único - Com relação à Guia Nacional de Recolhimento de Tributos Estaduais - GNRE - referida no "caput", observar-se-á o seguinte:~~ *(redação anterior)*
-
-> ~~1 - será individualizada para cada destinatário das encomendas;~~ *(redação anterior)*
-
-> ~~2 - ficará dispensada a indicação dos dados relativos às inscrições, estadual e no CNPJ, ao município e ao código de endereçamento postal (CEP);~~ *(redação anterior)*
-
-> ~~3 - será a guia utilizada ainda que o desembaraço aduaneiro tenha sido processado em território paulista;~~ *(redação anterior)*
-
-> ~~4 - será emitida em favor deste Estado mesmo que o desembaraço aduaneiro ocorra em Estado diverso;~~ *(redação anterior)*
-
-> ~~5 - poderá ser emitida mediante o uso de sistema eletrônico de processamento de dados.~~ *(redação anterior)*
-
-> ~~6 - no campo "Outras Informações", a empresa de "courier" ou a ela equiparada farão constar, entre outras indicações, sua razão social e seu número de inscrição no CNPJ.~~ *(redação anterior)*
-
-> ~~Artigo 2º - Caso o início da prestação ocorra em final de semana, em dia não útil ou na hipótese de indisponibilidade dos sistemas da Receita Federal do Brasil, em que não seja possível o recolhimento do ICMS incidente sobre as mercadorias ou bens, o seu transporte poderá ser realizado sem o acompanhamento do comprovante de pagamento do imposto, desde que: (Redação dada ao "caput" do artigo, mantidos seus incisos, pelo Decreto 60.845, de 21-10-2014, DOE 22-10-2014)~~ *(redação anterior)*
-
-> ~~Artigo 2º - Caso o início da prestação ocorra em final de semana ou em dia não útil, ainda que apenas no setor bancário, de modo que não seja possível o recolhimento do imposto, o transporte poderá ser realizado sem o comprovante do pagamento do tributo, desde que:~~ *(redação anterior)*
-
-> ~~I - a empresa de "courier":~~ *(redação anterior)*
-
-> ~~a) esteja autorizada mediante regime especial concedido pela Secretaria da Fazenda;~~ *(redação anterior)*
-
-> ~~b) tenha assumido a responsabilidade solidária pelo pagamento daquele imposto;~~ *(redação anterior)*
-
-> ~~II - o imposto seja recolhido no primeiro dia útil seguinte.~~ *(redação anterior)*
-
-> ~~§ 1º - O regime especial previsto na alínea "a" do inciso I, ainda que concedido por outra unidade da Federação para empresa nela localizada:~~ *(redação anterior)*
-
-> ~~1 - produzirá efeitos imediatos;~~ *(redação anterior)*
-
-> ~~2 - terá cópia remetida, no prazo de 48 (quarenta e oito) horas, à Comissão Técnica Permanente do ICMS - COTEPE, sediada em Brasília.~~ *(redação anterior)*
-
-> ~~§ 2º - A Secretaria da Fazenda, por meio, também, do regime especial previsto no "caput", observadas as demais exigências e condições, poderá autorizar o recolhimento do imposto até o dia 9 (nove) de cada mês em um único documento de arrecadação, relativamente às operações realizadas no mês anterior, dispensado o comprovante do recolhimento do imposto a cada operação.~~ *(redação anterior)*
-
 
 ## ANEXO XVI - EMPRESAS DE TRANSPORTE AÉREO, EXCETO TÁXI AÉREO E CONGÊNERES
 
@@ -47761,8 +47060,6 @@ primeira, com alteração do Convênio ICMS-30/99, cláusula primeira, I, e o An
 
 > ~~Artigo 1º - As empresas prestadoras de serviços de telecomunicação indicadas no Anexo Único do Convênio ICMS-126/98, de 11 de dezembro de 1998, aqui mencionadas simplesmente como empresa de telecomunicação, para cumprimento de suas obrigações tributárias relacionadas com o imposto, observarão o disposto neste anexo (Convênio ICMS-126/98, cláusula primeira, com alteração do Convênio ICMS-30/99, cláusula primeira, I, e o Anexo Único, na redação do Convênio ICMS-31/01, cláusula primeira, II, alterado pelos Convênios ICMS-86/01, 108/01 e 73/02). (Redação dada ao art. 1º pelo inciso XIII do art. 1° do Decreto 47.022 de 22-08-2002; DOE 23-08-2002; efeitos a partir de 05-07-2002)~~ *(redação anterior)*
 
-> ~~Parágrafo único - Nas hipóteses não contempladas neste anexo observar-se-ão as demais normas previstas na legislação tributária pertinente.~~ *(redação anterior)*
-
 > ~~Artigo 1º - As empresas prestadoras de serviços de telecomunicação a seguir indicadas, aqui mencionadas simplesmente como empresa de telecomunicação, para cumprimento de suas obrigações tributárias relacionadas com o imposto, observarão o disposto neste anexo (Convênio ICMS-126/98, cláusula primeira, com alteração do Convênio ICMS-30/99, cláusula primeira, I, e o Anexo Único, na redação do Convênio ICMS-31/01, cláusula primeira, II): (Redação dada ao artigo pelo inciso XXXI do Art. 1º do Decreto 46.027 de 22/08/2001; DOE 23/08/2001; efeitos a partir de 01/08/2001)~~ *(redação anterior)*
 
 > ~~I - Telecomunicações de São Paulo S. A. - TELESP;~~ *(redação anterior)*
@@ -47793,27 +47090,13 @@ primeira, com alteração do Convênio ICMS-30/99, cláusula primeira, I, e o An
 
 > ~~XIII - TIM São Paulo S/A (Convênio ICMS-126/98, Anexo Único, na redação do Convênio ICMS-86/01). (Acrescentado o inciso XIII pelo inciso XI do art. 2º do Decreto 46.295 de 23/11/2001; DOE 24/11/2001; efeitos a partir de 04/10/2001)~~ *(redação anterior)*
 
-> ~~Parágrafo único - Nas hipóteses não contempladas neste anexo observar-se-ão as demais normas previstas na legislação tributária pertinente.~~ *(redação anterior)*
-
 > ~~Artigo 1º - As empresas prestadoras de serviços de telecomunicação a seguir indicadas, aqui mencionadas simplesmente como empresa de telecomunicação, para cumprimento de suas obrigações tributárias relacionadas com o imposto, observarão o disposto neste anexo (Convênio ICMS-126/98, cláusula primeira, na redação do Convênio ICMS-30/99, cláusula primeira, I, e o Anexo Único, com alteração dos Convênios ICMS-74 /99, ICMS-88/99, ICMS-25/00 e ICMS-41/00):~~ *(redação anterior)*
-
-> ~~I - Telecomunicações de São Paulo S. A. - TELESP;~~ *(redação anterior)*
 
 > ~~II - TELESP Celular S/A;~~ *(redação anterior)*
 
 > ~~III - Companhia Telefônica da Borda do Campo - CTBC;~~ *(redação anterior)*
 
 > ~~IV - CETERP - Centrais Telefônicas de Ribeirão Preto;~~ *(redação anterior)*
-
-> ~~V - BCP S/A;~~ *(redação anterior)*
-
-> ~~VI - TESS S/A;~~ *(redação anterior)*
-
-> ~~VII - Empresa Brasileira de Telecomunicações S/A - EMBRATEL;~~ *(redação anterior)*
-
-> ~~VIII - Vésper São Paulo S/A;~~ *(redação anterior)*
-
-> ~~IX - Globalstar do Brasil S/A;~~ *(redação anterior)*
 
 > ~~X - Gatecom do Brasil S/A;~~ *(redação anterior)*
 
@@ -47832,8 +47115,6 @@ primeira, com alteração do Convênio ICMS-30/99, cláusula primeira, I, e o An
 > ~~III - no estabelecimento inscrito, cópias autenticadas dos instrumentos de contrato de prestação de serviços celebrados, para exibição ao fisco, quando solicitado.~~ *(redação anterior)*
 
 > ~~Artigo 2º - A empresa de telecomunicação, relativamente à sua área de atuação no território paulista, deverá manter (Convênio ICMS-126/98, cláusulas segunda, "caput", terceira, com alteração do Convênio ICMS-30/99, quarta e oitava):~~ *(redação anterior)*
-
-> ~~I - apenas um de seus estabelecimentos inscrito no Cadastro de Contribuintes do ICMS, dispensados dessa exigência os demais locais onde exercer sua atividade;~~ *(redação anterior)*
 
 > ~~II - centralizada a escrituração fiscal e o recolhimento do ICMS correspondentes a todos os seus estabelecimentos existentes no território do Estado.~~ *(redação anterior)*
 
@@ -47892,15 +47173,9 @@ feita em papel que contenha dispositivo de segurança.~~ *(redação anterior)*
 
 > ~~I - que prestar serviços em mais de um Estado, autorizada a imprimir e emitir os documentos fiscais de forma centralizada, em qualquer uma das unidades federadas onde atuar, desde que:~~ *(redação anterior)*
 
-> ~~a) sejam cumpridos todos os requisitos previstos neste anexo;~~ *(redação anterior)*
-
-> ~~b) as informações relativas ao faturamento deste Estado sejam disponibilizadas em meio magnético ou "on-line", a critério da Secretaria da Fazenda;~~ *(redação anterior)*
-
 > ~~II - dispensada de formalizar o pedido de uso do sistema eletrônico de processamento de dados, nos termos da legislação pertinente, para a emissão de documentos fiscais e a escrituração de livros fiscais, observada, quanto às demais exigências, a legislação específica.~~ *(redação anterior)*
 
 > ~~III - autorizada a imprimir suas Notas Fiscais de Serviços de Telecomunicações (NFST) conjuntamente com as de outras empresas de telecomunicação em um único documento de cobrança, observado o disposto nos §§ 5º e 6º e desde que (Convênio ICMS-126/98, cláusula décima primeira, acrescentada pelo Convênio ICMS-6/01):(Acrescentado o inciso III pelo inciso VIII do art. 2º do Decreto 45.824, de 25/05/01; DOE 26/05/01; efeitos a partir de 16/04/01)~~ *(redação anterior)*
-
-> ~~a) a emissão dos correspondentes documentos fiscais seja feita individualmente pelas empresas prestadoras do serviço de telecomunicação envolvidas na impressão conjunta, por sistema eletrônico de processamento de dados, observado o disposto no § 4º e demais disposições específicas;~~ *(redação anterior)*
 
 > ~~b) as empresas envolvidas estejam relacionadas no Anexo Único do Convênio ICMS-126/98, de 11-12-98;~~ *(redação anterior)*
 
@@ -47910,17 +47185,9 @@ feita em papel que contenha dispositivo de segurança.~~ *(redação anterior)*
 
 > ~~§ 1º - A empresa de telecomunicação fica autorizada a emitir a Nota Fiscal de Serviço de Comunicação ou Nota Fiscal de Serviço de Telecomunicações, por sistema eletrônico de processamento de dados, em uma única via, abrangendo todas as prestações de serviços realizadas por todos os estabelecimentos da empresa localizados em território paulista, desde que feita em papel que contenha dispositivo de segurança.~~ *(redação anterior)*
 
-> ~~§ 2º - Na hipótese de emissão e impressão simultâneas de documento fiscal, a empresa deverá observar o disposto na legislação própria, ficando, porém, dispensada a calcografia (talho-doce) no papel de segurança.~~ *(redação anterior)*
-
-> ~~§ 3º - Poderá a Secretaria da Fazenda dispensar a exigência do formulário de segurança, segundo o disposto em regime especial.~~ *(redação anterior)*
-
-> ~~§ 4º - As informações constantes nos documentos fiscais referidos neste artigo deverão ser gravadas, concomitantemente com a emissão da primeira via, em meio magnético óptico não regravável, o qual deverá ser conservado durante o prazo previsto no artigo 202 deste regulamento, para exibição ao fisco, inclusive em papel, quando solicitado.~~ *(redação anterior)*
-
 > ~~§ 5º - Além das condições previstas no inciso III, as empresas envolvidas na emissão conjunta da NFST deverão: (Acrescentado pelo inciso VIII do art. 2º do Decreto 45.824, de 25/05/01; DOE 26/05/01; efeitos a partir de 16/04/01)~~ *(redação anterior)*
 
 > ~~1 - comunicar, conjunta e previamente, à repartição fiscal a que estiverem vinculadas a adoção da sistemática;~~ *(redação anterior)*
-
-> ~~2 - adotar subsérie distinta para os documentos fiscais emitidos e impressos em conjunto.~~ *(redação anterior)*
 
 > ~~§ 6º - O documento impresso em decorrência da sistemática prevista no inciso III será composto pelos documentos fiscais emitidos pelas empresas envolvidas, nos termos da alínea "a" do referido inciso. (Redação dada pelo inciso VIII do art. 2º do Decreto 45.824, de 25/05/01; DOE 26/05/01; efeitos a partir de 16/04/01)~~ *(redação anterior)*
 
@@ -48241,10 +47508,6 @@ SEÇÃO I - DO LANÇAMENTO E DO PAGAMENTO DO IMPOSTO DEVIDO PELO SUJEITO PASSIVO
 
 > ~~Artigo 5º - A empresa distribuidora que, no termos do inciso I do artigo 425 deste regulamento, for responsável pelo lançamento e pagamento do imposto incidente sobre as sucessivas operações internas relativas à circulação de energia elétrica, desde a sua importação ou produção, deverá, sem prejuízo do cumprimento das demais obrigações tributárias a que estiver sujeita nos termos na legislação aplicável:~~ *(redação anterior)*
 
-> ~~I - emitir, mensalmente, a Nota Fiscal/Conta de Energia Elétrica, modelo 6, de que trata o artigo 146 deste regulamento, com destaque do ICMS, relativamente:~~ *(redação anterior)*
-
-> ~~a) às hipóteses previstas nas alíneas “a”, “b” e “c” do inciso I do referido artigo 425, cujos fatos geradores correspondentes tenham ocorrido no mês imediatamente anterior;~~ *(redação anterior)*
-
 > ~~b) à saída de energia elétrica objeto de furto, praticado por meio da rede de distribuição por ela operada, cujo autor tenha sido identificado no mês imediatamente anterior, observado o disposto no § 1º;~~ *(redação anterior)*
 
 > ~~II - emitir, mensalmente, a Nota Fiscal, modelo 1 ou 1-A, de que trata o inciso I do artigo 124 deste regulamento:~~ *(redação anterior)*
@@ -48252,14 +47515,6 @@ SEÇÃO I - DO LANÇAMENTO E DO PAGAMENTO DO IMPOSTO DEVIDO PELO SUJEITO PASSIVO
 > ~~a) sem destaque do ICMS, relativamente à entrada de energia elétrica ocorrida nos seus estabelecimentos situados no território paulista no mês imediatamente anterior;~~ *(redação anterior)*
 
 > ~~b) com destaque do ICMS, relativamente à saída de energia elétrica objeto de furto ocorrido no mês imediatamente anterior, praticado por meio da rede de distribuição por ela operada, cujo autor não tenha sido identificado, observado o disposto no § 2º;~~ *(redação anterior)*
-
-> ~~III - escriturar as Notas Fiscais de que tratam os incisos I e II observando o disposto no artigo 250-A deste regulamento;~~ *(redação anterior)*
-
-> ~~IV - apurar o saldo do imposto a recolher, se devedor, ou a transferir para o período de apuração subsequente, se credor, observando, no que couber, o disposto nos artigos 85 a 110, 250-A e no inciso I do artigo 430, todos deste regulamento;~~ *(redação anterior)*
-
-> ~~V - recolher o saldo devedor do imposto, quando houver, na forma prevista nos artigos 111, 112 e 114 deste regulamento;~~ *(redação anterior)*
-
-> ~~VI - prestar informações, no interesse da Administração Tributária, conforme disciplina previamente estabelecida pela Secretaria da Fazenda, ou, na ausência de tal disciplina, quando for notificada pela autoridade administrativa competente, observado o disposto nos artigos 490 a 498 deste regulamento.~~ *(redação anterior)*
 
 > ~~§ 1º - Na hipótese da alínea “b” do inciso I, a empresa distribuidora poderá se creditar do montante do ICMS que, por força do cumprimento do disposto na alínea “b” do inciso II, já tiver sido lançado e pago por ela em relação às sucessivas operações antecedentes, decorrentes da circulação da energia elétrica desde a sua importação ou produção, na proporção do valor resultante do produto da quantidade discriminada na Nota Fiscal/Conta de Energia Elétrica que, na hipótese em referência, tiver sido emitida em nome do autor do furto pelo preço médio da energia elétrica correspondente à respectiva entrada dessa mercadoria no seu estabelecimento, conforme discriminado na Nota Fiscal emitida nos termos da referida alínea “b” do inciso II.~~ *(redação anterior)*
 
@@ -48383,11 +47638,7 @@ Artigo 7º - REVOGADO pelo Decreto 65.823, de 25-06-2021; DOE 26-06-2021; em vig
 
 > ~~II - emitir, mensalmente, por meio de um dos seus estabelecimentos inscritos no Cadastro de Contribuintes do ICMS do Estado de São Paulo nos termos do inciso I, Nota Fiscal, modelo 1 ou 1-A, sem destaque do ICMS, em nome do adquirente, a título de simples faturamento da parcela da energia elétrica objeto de alienação que corresponder ao fato gerador ocorrido no mês imediatamente anterior, quando a energia elétrica:~~ *(redação anterior)*
 
-> ~~a) tiver sido destinada a domicílio ou a estabelecimento situado no território paulista para nele ser consumida pelo respectivo adquirente, nas hipóteses previstas nas alíneas “b” e “c” do inciso I do artigo 425 deste regulamento;~~ *(redação anterior)*
-
 > ~~b) deva ser objeto de operação subsequente relativa à sua circulação, praticada por adquirente domiciliado ou estabelecido no território paulista;~~ *(redação anterior)*
-
-> ~~c) tiver sido alienada a adquirente domiciliado ou estabelecido no território de outro Estado;~~ *(redação anterior)*
 
 > ~~III - escriturar a Nota Fiscal de que trata o inciso II observando o disposto no artigo 250-A deste regulamento.~~ *(redação anterior)*
 
@@ -48409,8 +47660,6 @@ Artigo 7º - REVOGADO pelo Decreto 65.823, de 25-06-2021; DOE 26-06-2021; em vig
 
 > ~~Artigo 8º - O contribuinte que, em razão do exercício da atividade de geração de energia elétrica, praticar operações relativas à circulação dessa mercadoria por meio de estabelecimento situado no território paulista deverá, conforme disciplina estabelecida pela Secretaria da Fazenda e sem prejuízo do cumprimento das demais obrigações tributárias a que estiver sujeito nos termos na legislação aplicável: (Redação dada ao artigo pelo Decreto 55.867, de 27-05-2010; DOE 28-05-2010; Efeitos para os fatos geradores ocorridos a partir de 01-01-2010)~~ *(redação anterior)*
 
-> ~~I - antes de iniciar suas atividades, inscrever, no Cadastro de Contribuintes do ICMS do Estado de São Paulo, todos os seus estabelecimentos situados no território paulista, observado o disposto nos artigos 19 a 31 deste regulamento;~~ *(redação anterior)*
-
 > ~~II - quanto à energia elétrica por ele alienada em ambiente de contratação livre ou regulado que deva ser objeto de operação subsequente relativa à sua circulação, praticada pelo respectivo adquirente estabelecido no território paulista, emitir em nome deste, a cada mês, por meio do seu principal estabelecimento situado no Estado de São Paulo, matriz ou filial, Nota Fiscal, modelo 1 ou 1-A, sem destaque do ICMS, relativamente ao faturamento da parcela da energia elétrica objeto de alienação correspondente ao fato gerador ocorrido no mês imediatamente anterior;~~ *(redação anterior)*
 
 > ~~III - quanto à energia elétrica por ele alienada em ambiente de contratação livre nas hipóteses das alíneas “b” e “c” do inciso I do artigo 425 deste regulamento, emitir, por meio do seu principal estabelecimento situado no território paulista, matriz ou filial, a Nota Fiscal de que trata a alínea “a” do inciso II do artigo 7º deste Anexo;~~ *(redação anterior)*
@@ -48421,11 +47670,7 @@ Artigo 7º - REVOGADO pelo Decreto 65.823, de 25-06-2021; DOE 26-06-2021; em vig
 
 > ~~Artigo 8º - O contribuinte que, em razão do exercício da atividade de geração de energia elétrica, praticar operações relativas à circulação dessa mercadoria por meio de estabelecimento situado no território paulista deverá, conforme disciplina estabelecida pela Secretaria da Fazenda e sem prejuízo do cumprimento das demais obrigações tributárias a que estiver sujeito nos termos na legislação aplicável:~~ *(redação anterior)*
 
-> ~~I - antes de iniciar suas atividades, inscrever, no Cadastro de Contribuintes do ICMS do Estado de São Paulo, todos os seus estabelecimentos situados no território paulista, observado o disposto nos artigos 19 a 31 deste regulamento;~~ *(redação anterior)*
-
 > ~~II - quanto à energia elétrica por ele alienada em ambiente de contratação livre ou regulado que deva ser objeto de operação subsequente relativa à sua circulação, praticada pelo respectivo adquirente, emitir em nome deste, a cada mês, por meio do seu principal estabelecimento situado no território paulista, matriz ou filial, Nota Fiscal, modelo 1 ou 1-A, sem destaque do ICMS, relativamente ao faturamento da parcela da energia elétrica objeto de alienação correspondente ao fato gerador ocorrido no mês imediatamente anterior;~~ *(redação anterior)*
-
-> ~~III - quanto à energia elétrica por ele alienada em ambiente de contratação livre nas hipóteses das alíneas “b” e “c” do inciso I do artigo 425 deste regulamento, emitir, por meio do seu principal estabelecimento situado no território paulista, matriz ou filial, a Nota Fiscal de que trata a alínea “a” do inciso II do artigo 7º deste Anexo;~~ *(redação anterior)*
 
 > ~~IV - quanto à energia elétrica que, tendo sido objeto de alienação em ambiente de contratação livre ou regulado, for por ele gerada e fisicamente destinada a empresa transmissora situada no território deste ou de outro Estado, emitir em nome desta, a cada mês, por meio do seu estabelecimento conectado ao respectivo subsistema de transmissão, Nota Fiscal, modelo 1 ou 1-A, sem destaque do ICMS, a título de remessa para industrialização da energia elétrica objeto de saída por ele promovida no mês imediatamente anterior;~~ *(redação anterior)*
 
@@ -48451,12 +47696,6 @@ Artigo 7º - REVOGADO pelo Decreto 65.823, de 25-06-2021; DOE 26-06-2021; em vig
 
 > ~~Artigo 9º - O contribuinte que promover a importação de energia elétrica do exterior para aliená-la a adquirente estabelecido ou domiciliado no território paulista deverá, conforme disciplina estabelecida pela Secretaria da Fazenda e sem prejuízo do cumprimento das demais obrigações tributárias a que estiver sujeito nos termos na legislação aplicável:~~ *(redação anterior)*
 
-> ~~I - antes de iniciar suas atividades, inscrever, no Cadastro de Contribuintes do ICMS do Estado de São Paulo, observado o disposto nos artigos 19 a 31 deste regulamento:~~ *(redação anterior)*
-
-> ~~a) todos os seus estabelecimentos situados no território paulista;~~ *(redação anterior)*
-
-> ~~b) pelo menos um dos seus estabelecimentos localizados fora deste Estado, na hipótese de não possuir estabelecimento situado no território paulista;~~ *(redação anterior)*
-
 > ~~II - quanto à importação de energia elétrica, emitir, mensalmente, por meio do estabelecimento a partir do qual ela tiver sido promovida, Nota Fiscal, modelo 1 ou 1-A, sem destaque do ICMS, relativamente à entrada simbólica da energia elétrica no respectivo estabelecimento importador, correspondente ao fato gerador ocorrido no mês imediatamente anterior;~~ *(redação anterior)*
 
 > ~~III - quanto à energia elétrica por ele alienada em ambiente de contratação livre ou regulado que deva ser objeto de operação subsequente relativa à sua circulação, praticada pelo respectivo adquirente estabelecido no território paulista, emitir em nome deste, a cada mês, por meio do estabelecimento importador de que trata o inciso II, Nota Fiscal, modelo 1 ou 1-A, sem destaque do ICMS, relativamente ao faturamento da parcela da energia elétrica objeto de alienação correspondente ao fato gerador ocorrido no mês imediatamente anterior; (Redação dada ao inciso pelo Decreto 55.867, de 27-05-2010; DOE 28-05-2010; Efeitos para os fatos geradores ocorridos a partir de 01-01-2010)~~ *(redação anterior)*
@@ -48466,8 +47705,6 @@ Artigo 7º - REVOGADO pelo Decreto 65.823, de 25-06-2021; DOE 26-06-2021; em vig
 > ~~IV - quanto à energia elétrica por ele alienada em ambiente de contratação livre nas hipóteses das alíneas “b” e “c” do inciso I do artigo 425 deste regulamento, emitir, por meio do estabelecimento importador de que trata o inciso II, a Nota Fiscal de que trata alínea “a” do inciso II do artigo 7º deste Anexo;~~ *(redação anterior)*
 
 > ~~V - quanto à energia elétrica por ele alienada a adquirente domiciliado ou estabelecido no território de outro Estado, mediante contratos firmados em ambiente de contratação livre ou regulado, emitir, por meio do estabelecimento importador de que trata o inciso II, a Nota Fiscal de que trata a alínea “c” do inciso II do artigo 7º deste Anexo;~~ *(redação anterior)*
-
-> ~~VI - escriturar as Nota Fiscais de que tratam os incisos II, III, IV e V observando o disposto no artigo 250-A deste regulamento.~~ *(redação anterior)*
 
 > ~~§ 1º - O contribuinte de que trata este artigo fica dispensado da emissão de documentos fiscais para acobertar a saída simbólica, ocorrida a partir do estabelecimento importador de que trata o inciso II, da energia elétrica que, tendo sido objeto de importação por ele promovida, for fisicamente destinada, pelo gerador do exterior, diretamente a empresa transmissora situada no território deste ou de outro Estado.~~ *(redação anterior)*
 
@@ -48492,8 +47729,6 @@ Artigo 7º - REVOGADO pelo Decreto 65.823, de 25-06-2021; DOE 26-06-2021; em vig
 > ~~§ 2º - O contribuinte de que trata este artigo fica dispensado da emissão de documentos fiscais para acobertar a entrada e a saída física, ocorridas no seu estabelecimento, de energia elétrica destinada à industrialização correspondente ao processo industrial da transmissão por ele promovida.~~ *(redação anterior)*
 
 > ~~Artigo 10 - O contribuinte que, em razão do exercício da atividade de transmissão de energia elétrica, praticar operações relativas à circulação dessa mercadoria por meio de estabelecimento situado no território paulista deverá, conforme disciplina estabelecida pela Secretaria da Fazenda e sem prejuízo do cumprimento das demais obrigações tributárias a que estiver sujeito nos termos na legislação aplicável:~~ *(redação anterior)*
-
-> ~~I - antes de iniciar suas atividades, inscrever, no Cadastro de Contribuintes do ICMS do Estado de São Paulo, todos os seus estabelecimentos situados no território paulista, observado o disposto nos artigos 19 a 31 deste regulamento;~~ *(redação anterior)*
 
 > ~~II - relativamente ao encargo de conexão, apurado em razão das operações relativas à circulação da energia elétrica por ele praticadas e cobrado de cada pessoa, natural ou jurídica, que, estando conectada ao subsistema de transmissão por ele operado, for remetente ou destinatária da energia elétrica transmitida, emitir em nome desta, no mês subsequente àquele em que tiver ocorrido o fato gerador do imposto, Nota Fiscal, modelo 1 ou 1-A, sem destaque do ICMS, a título da industrialização correspondente ao processo industrial da transmissão de energia elétrica por meio da conexão por ele operada; (Redação dada ao inciso pelo Decreto 55.867, de 27-05-2010; DOE 28-05-2010; Efeitos para os fatos geradores ocorridos a partir de 01-01-2010)~~ *(redação anterior)*
 
@@ -48876,13 +48111,7 @@ ANEXO XVIII - EMPRESAS DE ENERGIA ELÉTRICA~~ *(redação anterior)*
 
 > ~~§ 1º - Para determinação da posição credora ou devedora, excluem-se as parcelas sobre as quais não incide o imposto e as que já tenham sido tributadas em liquidações anteriores.~~ *(redação anterior)*
 
-> ~~§ 2º - É obrigatória a emissão de Nota Fiscal, modelo 1 ou 1-A, na data da liquidação, tanto pela saída como pela entrada de energia elétrica, que:~~ *(redação anterior)*
-
 > ~~1 - deverá ter destaque do ICMS, quando for emitida por consumidor livre ou por autoprodutor enquadrado na hipótese prevista no inciso II, observado o § 1º;~~ *(redação anterior)*
-
-> ~~2 - não deverá ter destaque do imposto nas demais situações;~~ *(redação anterior)*
-
-> ~~3 - deverá conter o seguinte:~~ *(redação anterior)*
 
 > ~~a) a expressão "Relativa à liquidação no Mercado de Curto Prazo", no quadro "Destinatário/Remetente" e as inscrições no CNPJ e no Cadastro de Contribuintes do ICMS do emitente;~~ *(redação anterior)*
 

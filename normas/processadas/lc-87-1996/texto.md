@@ -680,7 +680,7 @@ c) quando seu consumo resultar em operação de saída ou prestação para o ext
 
 > ~~d) a partir de 1o de janeiro de 2007, nas demais hipóteses; (Redação dada pela Lcp 114, de 16.12.2002)~~ *(redação anterior)*
 
-d) a partir de 1o de janeiro de 2011, nas demais hipóteses; (Redação dada pela Lcp nº 122, de 2006)
+> ~~d) a partir de 1o de janeiro de 2011, nas demais hipóteses; (Redação dada pela Lcp nº 122, de 2006)~~ *(redação anterior)*
 
 > ~~d) a partir de 1o de janeiro de 2020 nas demais hipóteses; (Redação dada pela Lcp nº 138, de 2010)~~ *(redação anterior)*
 

@@ -25,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import ler_planalto  # noqa: E402
 import ler_sefaz_sp  # noqa: E402
 from fontes import NORMAS  # noqa: E402
-from trechos import Montador  # noqa: E402
+from trechos import Montador, citar_artigo  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 ORIGINAIS = RAIZ / "normas" / "originais"
@@ -65,8 +65,12 @@ def processar(norma: dict) -> dict | None:
                 montador.titulo(texto)
             elif tipo == "nota":
                 montador.nota(texto, url=arq["url"])
+            elif tipo in ("azul_ini", "azul"):
+                montador.texto(texto, anterior=False, url=arq["url"], azul=tipo)
             else:
                 montador.texto(texto, anterior=(tipo == "anterior"), url=arq["url"])
+
+    remover_repetidos(montador)
 
     saida = PROCESSADAS / norma["id"]
     saida.mkdir(parents=True, exist_ok=True)
@@ -89,7 +93,7 @@ def processar(norma: dict) -> dict | None:
             cit = montador.norma["citacao_curta"]
             if t.anexo:
                 cit += f", Anexo {t.anexo}"
-            cit += f", cláusula {t.artigo}" if not t.artigo[0].isdigit() else f", art. {t.artigo}"
+            cit += ", " + citar_artigo(t.artigo, montador.unidade_artigo)
             artigos[chave] = {
                 "id": t.id.split(":par-")[0].split(":inc-")[0].split(":ali-")[0].split(":item-")[0],
                 "norma_id": t.norma_id, "norma": meta["citacao_curta"], "citacao": cit,
@@ -121,6 +125,22 @@ def processar(norma: dict) -> dict | None:
     }
     print(f"{norma['id']}: {len(montador.trechos)} trechos, {len(artigos)} artigos, {dict(cont)}")
     return resumo
+
+
+def remover_repetidos(montador) -> None:
+    """Remove trechos repetidos idênticos (mesma posição, situação e texto).
+
+    O site da SEFAZ-SP às vezes publica o mesmo bloco duas vezes na página (o
+    Anexo XV do RICMS aparece inteiro duas vezes). Fica só a primeira cópia.
+    """
+    vistos, unicos = set(), []
+    for t in montador.trechos:
+        chave = (t.caminho(), t.situacao, t.texto)
+        if chave in vistos:
+            continue
+        vistos.add(chave)
+        unicos.append(t)
+    montador.trechos = unicos
 
 
 def escrever_markdown(caminho, norma, meta, trechos, manifesto):

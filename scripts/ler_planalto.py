@@ -24,15 +24,26 @@ IGNORAR = re.compile(
 FIM = re.compile(r"^(Bras[íi]lia\s*,|Bras[íi]lia\s*-\s*DF|Presidente do CONFAZ)", re.I)
 
 
+RE_LINHA_RISCADA = re.compile(r"text-decoration[^;]*line-through", re.I)
+
+
+def riscado(tag) -> bool:
+    """O Planalto risca a redação antiga de dois jeitos: com as tags <strike>,
+    <s> ou <del>, ou só com estilo CSS (style="text-decoration:line-through")."""
+    return isinstance(tag, Tag) and (
+        tag.name in TAGS_RISCADO or bool(RE_LINHA_RISCADA.search(tag.get("style") or ""))
+    )
+
+
 def fracao_riscada(el: Tag) -> float:
     total = len(limpar(el.get_text(" ")))
     if not total:
         return 0.0
-    riscado = sum(len(limpar(t.get_text(" "))) for t in el.find_all(TAGS_RISCADO)
-                  if not t.find_parent(TAGS_RISCADO))
-    if el.name in TAGS_RISCADO or el.find_parent(TAGS_RISCADO):
+    if riscado(el) or el.find_parent(riscado):
         return 1.0
-    return riscado / total
+    riscados = sum(len(limpar(t.get_text(" "))) for t in el.find_all(riscado)
+                   if not t.find_parent(riscado))
+    return riscados / total
 
 
 def centralizado(el: Tag) -> bool:
